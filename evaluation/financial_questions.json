@@ -1,0 +1,171 @@
+{
+  "review_status": "Original SEC table cells and Company Facts inspected by Codex; independent human review pending.",
+  "accession": "0000320193-26-000026",
+  "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+  "reference_unit": "USD; original table values in millions multiplied by 1000000",
+  "cases": [
+    {
+      "id": "revenue_2026",
+      "question": "Apple revenue in 2026",
+      "expected_values": [
+        "478834000000"
+      ],
+      "table_index": 14,
+      "row_label": "Total net sales",
+      "reference_ids": [
+        "revenue_2026"
+      ]
+    },
+    {
+      "id": "revenue_2025",
+      "question": "Apple revenue in 2025",
+      "expected_values": [
+        "416161000000"
+      ],
+      "table_index": 14,
+      "row_label": "Total net sales",
+      "reference_ids": [
+        "revenue_2025"
+      ]
+    },
+    {
+      "id": "net_income",
+      "question": "Apple net income in 2026",
+      "expected_values": [
+        "132175000000"
+      ],
+      "table_index": 22,
+      "row_label": "Net income",
+      "reference_ids": [
+        "net_income"
+      ]
+    },
+    {
+      "id": "assets",
+      "question": "Apple assets in 2026",
+      "expected_values": [
+        "404548000000"
+      ],
+      "table_index": 24,
+      "row_label": "Total assets",
+      "reference_ids": [
+        "assets"
+      ]
+    },
+    {
+      "id": "liabilities",
+      "question": "Apple liabilities in 2026",
+      "expected_values": [
+        "292455000000"
+      ],
+      "table_index": 24,
+      "row_label": "Total liabilities",
+      "reference_ids": [
+        "liabilities"
+      ]
+    },
+    {
+      "id": "growth",
+      "question": "Apple revenue growth from 2025 to 2026",
+      "expected_values": [
+        "478834000000",
+        "416161000000"
+      ],
+      "operation": "growth_percent",
+      "expected_percent_2dp": "15.06",
+      "reference_ids": [
+        "revenue_2026",
+        "revenue_2025"
+      ]
+    },
+    {
+      "id": "margin",
+      "question": "Apple net profit margin in 2026",
+      "expected_values": [
+        "132175000000",
+        "478834000000"
+      ],
+      "operation": "margin_percent",
+      "expected_percent_2dp": "27.60",
+      "reference_ids": [
+        "net_income",
+        "revenue_2026"
+      ]
+    }
+  ],
+  "abstentions": [
+    {
+      "question": "Apple stock price today",
+      "status": "unavailable"
+    },
+    {
+      "question": "Apple iPhone revenue 2026",
+      "status": "unavailable"
+    },
+    {
+      "question": "Apple revenue 2030",
+      "status": "unavailable"
+    },
+    {
+      "question": "Apple Q1 revenue 2026",
+      "status": "needs_clarification"
+    },
+    {
+      "question": "Microsoft revenue 2026",
+      "status": "unsupported"
+    },
+    {
+      "question": "Predict Apple revenue next year",
+      "status": "unsupported"
+    },
+    {
+      "question": "Apple revenue 2026",
+      "as_of": "2026-09-26",
+      "status": "unavailable"
+    }
+  ],
+  "filing_date": "2026-11-03",
+  "references": {
+    "revenue_2026": {
+      "inline_id": "f-76",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "value": "478834000000",
+      "start_date": "2025-09-28",
+      "end_date": "2026-09-26",
+      "period_type": "annual"
+    },
+    "revenue_2025": {
+      "inline_id": "f-77",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "value": "416161000000",
+      "start_date": "2024-09-29",
+      "end_date": "2025-09-27",
+      "period_type": "annual"
+    },
+    "net_income": {
+      "inline_id": "f-112",
+      "concept": "NetIncomeLoss",
+      "value": "132175000000",
+      "start_date": "2025-09-28",
+      "end_date": "2026-09-26",
+      "period_type": "annual"
+    },
+    "assets": {
+      "inline_id": "f-181",
+      "concept": "Assets",
+      "value": "404548000000",
+      "start_date": null,
+      "end_date": "2026-09-26",
+      "period_type": "instant"
+    },
+    "liabilities": {
+      "inline_id": "f-201",
+      "concept": "Liabilities",
+      "value": "292455000000",
+      "start_date": null,
+      "end_date": "2026-09-26",
+      "period_type": "instant"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "status": "answered",
+  "route": "financial",
+  "answer": "Apple revenue growth from FY2025 to FY2026: 15.06%. Calculation: (478834000000.000000 - 416161000000.000000) / 416161000000.000000 \u00d7 100.",
+  "sources": [
+    {
+      "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+      "accession": "0000320193-26-000026",
+      "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+      "quote": null,
+      "start_char": null,
+      "end_char": null,
+      "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+    },
+    {
+      "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+      "accession": "0000320193-26-000026",
+      "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2024-09-29 to 2025-09-27 \u00b7 filed 2026-11-03",
+      "quote": null,
+      "start_char": null,
+      "end_char": null,
+      "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+      "metric": "revenue",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "value": "478834000000.000000",
+      "raw_value": "478834000000",
+      "start_date": "2025-09-28",
+      "end_date": "2026-09-26",
+      "period_type": "annual",
+      "filed": "2026-11-03",
+      "accession": "0000320193-26-000026",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+      "cik": "0000320193",
+      "taxonomy": "us-gaap",
+      "fiscal_year": 2026,
+      "fiscal_period": "FY",
+      "form": "10-K",
+      "frame": "CY2026",
+      "retrieved_at": "2026-11-17T03:19:33.674826+05:30",
+      "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+      "has_revisions": false,
+      "selection_policy": "latest filed observation within the exact requested period"
+    },
+    {
+      "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+      "metric": "revenue",
+      "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "value": "416161000000.000000",
+      "raw_value": "416161000000",
+      "start_date": "2024-09-29",
+      "end_date": "2025-09-27",
+      "period_type": "annual",
+      "filed": "2026-11-03",
+      "accession": "0000320193-26-000026",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+      "cik": "0000320193",
+      "taxonomy": "us-gaap",
+      "fiscal_year": 2026,
+      "fiscal_period": "FY",
+      "form": "10-K",
+      "frame": "CY2025",
+      "retrieved_at": "2026-11-17T03:19:33.674826+05:30",
+      "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+      "has_revisions": false,
+      "selection_policy": "latest filed observation within the exact requested period"
+    }
+  ],
+  "calculation": {
+    "operation": "growth_percent",
+    "operands": [
+      "478834000000.000000",
+      "416161000000.000000"
+    ],
+    "formula": "(478834000000.000000 - 416161000000.000000) / 416161000000.000000 \u00d7 100",
+    "value": "15.059796569116279516821614711614014768",
+    "unit": "percent"
+  },
+  "limitations": [],
+  "llm_status": "deterministic calculation; no LLM used"
+}

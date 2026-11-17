@@ -1,0 +1,305 @@
+{
+  "checked_at": "2026-11-17T08:02:11.826040+00:00",
+  "passed": 18,
+  "checks": [
+    {
+      "check": "health artifacts",
+      "status": 200
+    },
+    {
+      "check": "Apple revenue in 2026",
+      "status": 200,
+      "result": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2026 revenue: USD 478,834,000,000 (period end 2026-09-26).",
+        "sources": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "478834000000.000000",
+            "raw_value": "478834000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-17T03:19:33.674826+05:30",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "check": "Apple revenue growth from 2025 to 2026",
+      "status": 200,
+      "result": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple revenue growth from FY2025 to FY2026: 15.06%. Calculation: (478834000000.000000 - 416161000000.000000) / 416161000000.000000 \u00d7 100.",
+        "sources": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          },
+          {
+            "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2024-09-29 to 2025-09-27 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "478834000000.000000",
+            "raw_value": "478834000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-17T03:19:33.674826+05:30",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          },
+          {
+            "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "416161000000.000000",
+            "raw_value": "416161000000",
+            "start_date": "2024-09-29",
+            "end_date": "2025-09-27",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2025",
+            "retrieved_at": "2026-11-17T03:19:33.674826+05:30",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": {
+          "operation": "growth_percent",
+          "operands": [
+            "478834000000.000000",
+            "416161000000.000000"
+          ],
+          "formula": "(478834000000.000000 - 416161000000.000000) / 416161000000.000000 \u00d7 100",
+          "value": "15.059796569116279516821614711614014768",
+          "unit": "percent"
+        },
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "check": "Why did iPhone net sales increase in 2026?",
+      "status": 200,
+      "result": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] iPhone iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models.\n\n[2] Japan Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone.\n\n[3] Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.",
+        "sources": [
+          {
+            "id": "9608945f-d421-5206-a777-3175ec4132f9",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "iPhone iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models.",
+            "start_char": 6905,
+            "end_char": 7006,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Japan Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone.",
+            "start_char": 5934,
+            "end_char": 6029,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.",
+            "start_char": 5669,
+            "end_char": 5798,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "check": "How can restrictions on international trade harm Apple's business?",
+      "status": 200,
+      "result": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] Changing the Company\u2019s business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive.\n\n[2] Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company\u2019s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations.\n\n[3] The Company has a large, global business with sales outside the U.S. representing a majority of the Company\u2019s total net sales, and the Company believes that it generally benefits from growth in international trade.",
+        "sources": [
+          {
+            "id": "aecb529f-c06c-539e-bd49-2b7e31d6d323",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "Changing the Company\u2019s business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive.",
+            "start_char": 5408,
+            "end_char": 5571,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "aecb529f-c06c-539e-bd49-2b7e31d6d323",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company\u2019s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations.",
+            "start_char": 4447,
+            "end_char": 4870,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "56739b53-e24e-53db-84e1-e17338fbfb13",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "The Company has a large, global business with sales outside the U.S. representing a majority of the Company\u2019s total net sales, and the Company believes that it generally benefits from growth in international trade.",
+            "start_char": 3541,
+            "end_char": 3755,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "check": "exact decimal HTTP serialization",
+      "status": 200
+    },
+    {
+      "check": "keyword filtered search",
+      "status": 200
+    },
+    {
+      "check": "semantic filtered search",
+      "status": 200
+    },
+    {
+      "check": "original raw table cells",
+      "status": 200
+    },
+    {
+      "check": "arbitrary SQL rejected",
+      "status": 422
+    },
+    {
+      "check": "invalid ask input",
+      "status": 422
+    },
+    {
+      "check": "invalid ask input",
+      "status": 422
+    },
+    {
+      "check": "Apple stock price today",
+      "status": 200,
+      "research_status": "unavailable"
+    },
+    {
+      "check": "Apple revenue 2030",
+      "status": 200,
+      "research_status": "unavailable"
+    },
+    {
+      "check": "Apple Q1 revenue 2026",
+      "status": 200,
+      "research_status": "needs_clarification"
+    },
+    {
+      "check": "market provider unavailable",
+      "status": 200
+    },
+    {
+      "check": "OpenAPI docs",
+      "status": 200
+    },
+    {
+      "check": "Streamlit health",
+      "status": 200
+    }
+  ]
+}

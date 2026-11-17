@@ -1,0 +1,12 @@
+{
+  "review_status": "Source passages inspected by Codex; independent human review pending.",
+  "accession": "0000320193-26-000026",
+  "cases": [
+    {"id": "manufacturing", "question": "Where does Apple rely on outsourced manufacturing?", "section": "1A", "reference_phrase": "outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam"},
+    {"id": "tariffs", "question": "How can restrictions on international trade harm Apple's business?", "section": "1A", "reference_phrase": "Restrictions on international trade, such as tariffs"},
+    {"id": "iphone", "question": "Why did iPhone net sales increase in 2026?", "section": "7", "reference_phrase": "higher net sales of Pro models"},
+    {"id": "mac", "question": "Why did Mac net sales increase in 2026?", "section": "7", "reference_phrase": "higher net sales of laptops"},
+    {"id": "macro", "question": "Which macroeconomic conditions affected Apple in 2026?", "section": "7", "reference_phrase": "inflation, interest rates, component pricing, supply constraints and currency fluctuations"},
+    {"id": "assembly", "question": "What manufacturing work do Apple's outsourcing partners perform?", "section": "7", "reference_phrase": "to manufacture subassemblies for the Company’s products and to perform final assembly and testing"}
+  ]
+}

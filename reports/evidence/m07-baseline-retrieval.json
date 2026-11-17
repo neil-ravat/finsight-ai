@@ -1,0 +1,138 @@
+{
+  "evaluated_at": "2026-11-16T22:46:21.283744+00:00",
+  "review_status": "Source passages inspected by Codex; independent human review pending.",
+  "metric_definition": "hit@3: top three contain the annotated phrase in its section",
+  "summary": {
+    "semantic": {
+      "hits": 4,
+      "questions": 6
+    },
+    "keyword": {
+      "hits": 6,
+      "questions": 6
+    }
+  },
+  "cases": [
+    {
+      "case": "manufacturing",
+      "backend": "semantic",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "6fc4b9bf-9d65-5a32-8f2b-d7bd9856c3aa",
+        "56bd2dae-c09d-55fb-8ba9-5efeb3ddeefd",
+        "3cbb70aa-e490-5bc5-9802-bfdcaaec69ce"
+      ]
+    },
+    {
+      "case": "manufacturing",
+      "backend": "keyword",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "6fc4b9bf-9d65-5a32-8f2b-d7bd9856c3aa",
+        "780222e4-67fa-59c8-873f-552f78f51988",
+        "3bad5290-5481-5780-9c47-bf7590ecaaa0"
+      ]
+    },
+    {
+      "case": "tariffs",
+      "backend": "semantic",
+      "reference_hit_at_3": false,
+      "chunk_ids": [
+        "780222e4-67fa-59c8-873f-552f78f51988",
+        "56bd2dae-c09d-55fb-8ba9-5efeb3ddeefd",
+        "d83b318b-6b52-5709-a78e-b5a346c622c2"
+      ]
+    },
+    {
+      "case": "tariffs",
+      "backend": "keyword",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "ba8080ef-f829-5505-b19b-a956a5abe9be",
+        "47945ebb-2dec-52ef-a885-779b4ba68613",
+        "3bad5290-5481-5780-9c47-bf7590ecaaa0"
+      ]
+    },
+    {
+      "case": "iphone",
+      "backend": "semantic",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "9b08e8d6-fcb8-5bd5-9a22-2f0e7113ed5d",
+        "701f24eb-2c9c-5736-ae9c-b7bdc917b79e",
+        "e9c9c7fd-5b4a-57e1-b66c-5ba667165f04"
+      ]
+    },
+    {
+      "case": "iphone",
+      "backend": "keyword",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "e67616f6-c7dd-5d39-aaec-37f2dfe766c0",
+        "701f24eb-2c9c-5736-ae9c-b7bdc917b79e",
+        "9b08e8d6-fcb8-5bd5-9a22-2f0e7113ed5d"
+      ]
+    },
+    {
+      "case": "mac",
+      "backend": "semantic",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "9b08e8d6-fcb8-5bd5-9a22-2f0e7113ed5d",
+        "701f24eb-2c9c-5736-ae9c-b7bdc917b79e",
+        "e9c9c7fd-5b4a-57e1-b66c-5ba667165f04"
+      ]
+    },
+    {
+      "case": "mac",
+      "backend": "keyword",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "e67616f6-c7dd-5d39-aaec-37f2dfe766c0",
+        "9b08e8d6-fcb8-5bd5-9a22-2f0e7113ed5d",
+        "701f24eb-2c9c-5736-ae9c-b7bdc917b79e"
+      ]
+    },
+    {
+      "case": "macro",
+      "backend": "semantic",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "db882f99-e1f9-5dae-8b45-0395b7ac189f",
+        "56bd2dae-c09d-55fb-8ba9-5efeb3ddeefd",
+        "e9c9c7fd-5b4a-57e1-b66c-5ba667165f04"
+      ]
+    },
+    {
+      "case": "macro",
+      "backend": "keyword",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "56bd2dae-c09d-55fb-8ba9-5efeb3ddeefd",
+        "db882f99-e1f9-5dae-8b45-0395b7ac189f",
+        "d2c9fec2-3eeb-57ad-a46d-6438e3080654"
+      ]
+    },
+    {
+      "case": "assembly",
+      "backend": "semantic",
+      "reference_hit_at_3": false,
+      "chunk_ids": [
+        "4449b5d7-81b9-57b7-8e08-d3ff50248f4e",
+        "6fc4b9bf-9d65-5a32-8f2b-d7bd9856c3aa",
+        "3cbb70aa-e490-5bc5-9802-bfdcaaec69ce"
+      ]
+    },
+    {
+      "case": "assembly",
+      "backend": "keyword",
+      "reference_hit_at_3": true,
+      "chunk_ids": [
+        "6fc4b9bf-9d65-5a32-8f2b-d7bd9856c3aa",
+        "25814238-a94a-5e07-9576-516a24e52774",
+        "3bad5290-5481-5780-9c47-bf7590ecaaa0"
+      ]
+    }
+  ],
+  "limitations": "Six development questions; not held out. No LLM faithfulness score."
+}

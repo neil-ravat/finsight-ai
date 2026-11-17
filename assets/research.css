@@ -1,0 +1,80 @@
+/* Presentation only. Native widgets keep labels, keyboard behavior, and focus rings. */
+:root { --fs-ink: #20292e; --fs-muted: #58666e; --fs-line: #dce2e5; --fs-accent: #285f55; }
+.stApp { font-family: "Aptos", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; }
+.stMainBlockContainer { max-width: 1320px; padding: 2.5rem 2.5rem 1rem; }
+[data-testid="stHeader"] { background: #ffffff; height: 2rem; min-height: 2rem; }
+[data-testid="stAppDeployButton"] { display: none; }
+[data-testid="stToolbar"] { top: 0; height: 2rem; min-height: 2rem; }
+h1, h2, h3 { color: var(--fs-ink); letter-spacing: -.02em; }
+[data-testid="stHeadingWithActionElements"] h2 { font-size: 1.2rem; padding: .3rem 0; }
+[data-testid="stHeadingWithActionElements"] h3 { font-size: 1.05rem; }
+[data-testid="stCaptionContainer"] { color: var(--fs-muted); opacity: 1; }
+[data-testid="stCaptionContainer"] p { font-size: .81rem; line-height: 1.5; }
+[data-testid="stMarkdownContainer"] p { line-height: 1.6; }
+[data-testid="stForm"] { padding: 0; }
+[data-testid="stExpander"] { border-color: var(--fs-line); border-radius: 5px; }
+[data-testid="stExpander"] summary { min-height: 2.5rem; }
+[data-baseweb="tab-list"] { border-bottom: 1px solid var(--fs-line); gap: 1.6rem; }
+[data-baseweb="tab"] { height: 2.8rem; }
+button, textarea, input, select { font-family: inherit; }
+textarea { line-height: 1.5 !important; }
+a { color: var(--fs-accent); text-underline-offset: 3px; }
+a:focus-visible, .fs-table-scroll:focus-visible { outline: 2px solid var(--fs-accent); outline-offset: 4px; }
+.fs-masthead { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--fs-line); gap: 1rem; }
+.fs-brand { display: flex; align-items: center; font-size: 1.13rem; font-weight: 650; gap: .45rem; letter-spacing: -.03em; }
+.fs-mark { background: var(--fs-accent); color: white; padding: .22rem .53rem; border-radius: 3px; margin-right: .3rem; font-size: 1rem; font-weight: 700; }
+.fs-brand-ai { color: var(--fs-muted); font-weight: 400; }
+.fs-environment { color: var(--fs-muted); font-size: .78rem; }
+.fs-company { padding: .55rem 0 .2rem; }
+.fs-company > div:first-child { display: flex; align-items: baseline; flex-wrap: wrap; gap: .75rem; }
+.fs-company h1 { display: inline; font-size: 1.65rem; font-weight: 600; padding: 0; margin: 0; }
+.fs-ticker { font-size: .8rem; font-weight: 600; padding: .1rem .45rem; background: #f4f6f7; border: 1px solid var(--fs-line); border-radius: 3px; }
+.fs-company-source, .fs-context { color: var(--fs-muted); font-size: .82rem; }
+.fs-context { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .6rem; font-variant-numeric: tabular-nums; }
+.fs-result-question { color: var(--fs-muted); font-size: .85rem; }
+.fs-result-question strong { color: var(--fs-ink); font-weight: 500; margin-left: .4rem; }
+.fs-answer { font-size: 1rem; line-height: 1.7; white-space: pre-wrap; max-width: 76ch; overflow-wrap: anywhere; margin: .1rem 0 .5rem; }
+.fs-calculated-label { display: block; font-size: .94rem; }
+.fs-calculated-value { display: block; margin-top: .15rem; font-size: 1.9rem; line-height: 1.25; font-weight: 600; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+.fs-formula { padding: .85rem 1rem; background: #f4f6f7; border-radius: 4px; font-size: .94rem; line-height: 2; font-variant-numeric: tabular-nums; }
+.fs-formula-term { display: inline-block; max-width: 100%; overflow-wrap: anywhere; vertical-align: bottom; }
+.fs-formula-break { display: none; }
+.fs-table-scroll { width: 100%; overflow-x: auto; margin: .6rem 0 .2rem; }
+.fs-facts { width: 100%; border-collapse: collapse; font-size: .82rem; font-variant-numeric: tabular-nums; }
+.fs-facts caption { text-align: left; font-weight: 600; color: var(--fs-ink); padding-bottom: .65rem; }
+.fs-facts th, .fs-facts td { padding: .7rem .6rem; text-align: left; border-bottom: 1px solid var(--fs-line); vertical-align: top; }
+.fs-facts thead th { background: #f4f6f7; font-weight: 500; color: var(--fs-muted); white-space: nowrap; }
+.fs-facts tbody th { font-weight: 500; }
+.fs-facts .fs-number { text-align: right; white-space: nowrap; }
+.fs-period-mobile { display: none; }
+.fs-ref { text-align: center !important; }
+.fs-source { border-top: 1px solid var(--fs-line); padding: .85rem 0 .55rem; scroll-margin-top: 4rem; }
+.fs-source > a { font-size: .88rem; font-weight: 600; text-decoration: none; line-height: 1.5; }
+.fs-source > a:hover { text-decoration: underline; }
+[data-testid="stMarkdownContainer"] .fs-source > a,
+[data-testid="stMarkdownContainer"] .fs-answer a,
+[data-testid="stMarkdownContainer"] .fs-facts a { color: var(--fs-accent); }
+.fs-source p { color: var(--fs-muted); font-size: .76rem; margin: .4rem 0 0; line-height: 1.5; overflow-wrap: anywhere; }
+.fs-cite { margin-right: .25rem; }
+.fs-accession { font-variant-numeric: tabular-nums; }
+.fs-empty { border-top: 1px solid var(--fs-line); padding: 1.5rem 0 1rem; margin-top: .8rem; max-width: 76ch; }
+.fs-empty h3 { font-size: 1.05rem; padding: 0 0 .65rem; font-weight: 600; }
+.fs-empty p { color: var(--fs-muted); font-size: .9rem; line-height: 1.7; }
+.fs-footer { border-top: 1px solid var(--fs-line); margin-top: 1rem; padding-top: 1rem; font-size: .76rem; color: var(--fs-muted); }
+@media (max-width: 700px) {
+  .stMainBlockContainer { padding: 2.3rem 1rem 1rem; }
+  .fs-environment { max-width: 8rem; text-align: right; line-height: 1.4; }
+  .fs-company h1 { font-size: 1.45rem; }
+  .fs-company-source { flex-basis: 100%; }
+  .fs-context { gap: .35rem .8rem; font-size: .78rem; }
+  .fs-answer { font-size: .94rem; }
+  .fs-calculated-value { font-size: 1.75rem; }
+  .fs-formula { padding: .75rem; font-size: .875rem; line-height: 2.1; }
+  .fs-formula-break { display: initial; }
+  .fs-facts th, .fs-facts td { padding: .6rem .35rem; }
+  .fs-facts .fs-period-column { display: none; }
+  .fs-period-mobile { display: block; font-size: .72rem; font-weight: 400; line-height: 1.5; margin-top: .3rem; color: var(--fs-muted); }
+  [data-testid="stHorizontalBlock"] { flex-wrap: wrap; gap: .75rem; }
+  [data-testid="stColumn"] { flex: 1 1 100%; width: 100%; min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }

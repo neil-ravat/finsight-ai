@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finsight-ai"
+version = "0.1.0"
+description = "Source-grounded Apple research with SEC filings, exact financial facts, and retrieval."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28,<0.29",
+    "pydantic>=2.10,<3",
+    "duckdb>=1.4,<2",
+    "pytz>=2025.2",
+    "beautifulsoup4>=4.13,<5",
+    "qdrant-client>=1.15,<2",
+    "fastembed>=0.7,<1",
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "streamlit>=1.40,<2",
+]
+
+[project.scripts]
+finsight = "finsight.cli:main"
+
+[project.optional-dependencies]
+parse = ["llama-cloud>=2.8,<3"]
+llm = ["openai>=2,<3"]
+eval = ["ragas>=0.4,<1", "openai>=2,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finsight"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
