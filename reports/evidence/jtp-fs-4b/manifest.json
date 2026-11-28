@@ -1,0 +1,27 @@
+{
+  "algorithm": "sha256",
+  "scope": "All evidence artifacts except this manifest",
+  "files": {
+    "AmazonEC2-prices.json": "4ae45d4e35f3023d28d98e6899a65bf5266c52c63f8775bfc75f1ae77308e6d6",
+    "AmazonS3-prices.json": "8e67b53387a41feb4ca0f7ceef3213c0a7d1c348b6df9816f714834c196e21f0",
+    "README.md": "68ee7b68faa306ca74988f1a315b225c3da508a984989abd0248647c55f504f5",
+    "backup-verification.json": "63ef08dc7e763d81a40cd6449aa7424327377ed0348aff64789d0176015416b6",
+    "cache.json": "62165d3b6cb6d2f2802aa8fe07771ba7cc29a69c5893df1e7e914527d034434b",
+    "commands.json": "fa251ff9c9efca365300ad21a1c382f33677f99f83e76efd8fc66f928840155b",
+    "context-security.json": "8b7a8237b9ce3bcf1fdadcdf994ab1fef763ba7ae3c5f3844cc0503d84258beb",
+    "cost-calculation.json": "3e310593073bdfc1840ca460f978148c8ffbc78c3aead98a0e5666dd4f1e8e9c",
+    "deployment-gate.json": "28f954820a1ff31ac3b456e7bd901a74c055b309ee9bcbe10fc8e3d1b4bd0e5c",
+    "docker-ubuntu-packages.json": "14513c74744153132d1dab705e3790a2c6309f45e9b014be2fe80f98fd8be20a",
+    "environment.json": "1df5d36fd974bce96f1793865e570f783a263e5e657418005a9eb7694c7e23d3",
+    "evaluation.json": "748276224eb362b4c5f6c54f4ddc1d03d5c15053cb2926bbc3cf5c6890c73a7b",
+    "handoff-security.json": "c08aac92201242cce509c9d93a539265cbc15dc50820f5746899abe4a9e9b57c",
+    "http.json": "cd113516ac13505e3d8c7e27293611efc611aeb8b27df74c78e7bd24c7749da9",
+    "implementation-security.json": "fb24b2ee3a46674607ac5de99d486222f9a2c2b3bf617735fae1cdcd5ef4e198",
+    "negative-policy-tests.json": "534b77ba8085d1ea7a2ff8d8009931796fe1bc5ddfc4ee2b2d108e510207d7ed",
+    "python-advisories.json": "a3c7eac42a9526462601d3d9531d6e9a8ca22bc54c0f47d31b5f484dab3f6e8d",
+    "repository-safety.json": "1b646dc8b57a8980da1b7a20cea0ef9ece764027525b85f7e39fd93a87e12bca",
+    "runtime-verification.json": "45c0f96b9d090fd3aa7bcc9b66b9966e839ae55281b874004050ce25f928312e",
+    "s3-requests.json": "57c2b205377a6cd988ccbe531cc06a70836ec2527fa40bf001839b3f5fe86f5c",
+    "vulnerability-summary.json": "e10df63aed5ad38810d96e57a5548d15f09d4e3ae7aa866606139d96b664f391"
+  }
+}

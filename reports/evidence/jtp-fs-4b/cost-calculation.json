@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-28T14:56:38.678230+00:00",
+  "region": "ap-south-1",
+  "currency": "USD",
+  "rates": {
+    "t4g_medium_per_hour": "0.0224",
+    "gp3_per_gb_month": "0.0912",
+    "ipv4_per_hour": "0.005",
+    "s3_gb_month": "0.025",
+    "s3_put_request": "0.000005",
+    "s3_get_request": "0.0000004"
+  },
+  "assumptions": {
+    "ebs_gb": 30,
+    "s3_average_gb": 6,
+    "put_requests": 1000,
+    "get_requests": 10000,
+    "full_time_hours": 730,
+    "part_time_hours": 60
+  },
+  "totals": {
+    "730": "22.8970000",
+    "60": "4.5390000"
+  },
+  "excluded": "Tax, currency conversion, unexpected internet transfer, additional services, credit/discount assumptions; no resources created."
+}

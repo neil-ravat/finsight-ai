@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-28T14:45:30.857804+00:00",
+  "source": "https://api.osv.dev/v1/querybatch",
+  "locked_pairs_queried": 137,
+  "installed_app_packages_covered": 66,
+  "findings": [
+    {
+      "package": "diskcache",
+      "version": "5.6.3",
+      "installed_in_app_venv": false,
+      "advisories": [
+        "GHSA-w8v5-vhqr-4h9v",
+        "PYSEC-2026-2447"
+      ]
+    },
+    {
+      "package": "soupsieve",
+      "version": "2.10",
+      "installed_in_app_venv": false,
+      "advisories": [
+        "GHSA-6655-6qjp-jx7x",
+        "GHSA-7g44-g9rc-x53w",
+        "GHSA-mmhr-3c5m-f64f"
+      ]
+    }
+  ],
+  "limitations": "Known PyPI advisories only. System pip, OS and binary findings are covered separately by Trivy."
+}

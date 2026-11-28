@@ -1,0 +1,30 @@
+[
+  {
+    "mutation": "inbound_rule",
+    "rejected": true
+  },
+  {
+    "mutation": "metadata_hop_limit",
+    "rejected": true
+  },
+  {
+    "mutation": "ui_secret",
+    "rejected": true
+  },
+  {
+    "mutation": "api_published",
+    "rejected": true
+  },
+  {
+    "mutation": "writable_root",
+    "rejected": true
+  },
+  {
+    "mutation": "backup_auto_directory",
+    "rejected": true
+  },
+  {
+    "mutation": "session_document_access_check_disabled",
+    "rejected": true
+  }
+]

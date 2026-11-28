@@ -1,0 +1,7 @@
+{
+  "gate": "Cloud deployment blocked pending image vulnerability review/remediation",
+  "app_high_critical_occurrences": 85,
+  "vector_high_critical_occurrences": 62,
+  "exploitation_proven": false,
+  "cloud_provisioning_performed": false
+}

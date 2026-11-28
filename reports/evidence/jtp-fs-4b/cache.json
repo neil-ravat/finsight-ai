@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-28T14:44:13.421293+00:00",
+  "checks": {
+    "original_hash": true,
+    "extraction_replays_exactly": true,
+    "chunks_replay_exactly": true,
+    "index_signature": true,
+    "duckdb_ids": true,
+    "duckdb_values_and_raw_observations": true,
+    "qdrant_point_count_ids": true,
+    "qdrant_payloads": true,
+    "qdrant_vectors": true,
+    "model_hashes_unchanged": true
+  },
+  "passed": true,
+  "observations": 924,
+  "chunks": 144,
+  "collection": "filings_e745d65062e77f96"
+}

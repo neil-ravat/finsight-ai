@@ -1,0 +1,17 @@
+# JTP-FS-4B evidence
+
+These records were collected by Codex on 28 November 2026. They do not claim independent evaluation, deployed AWS resources or a passing vulnerability gate.
+
+`commands.json` records the executed commands, status, duration and terminal results. Native test/lint paths are anonymized; tests used `PYTHONPATH=src`. Compose commands used private `FINSIGHT_SECRETS_DIR`, explicit `FINSIGHT_APP_IMAGE=finsight-ai:4b-arm64`, `FINSIGHT_VECTOR_IMAGE=finsight-qdrant:4b-arm64`, and a private host `FINSIGHT_BACKUP_DIR`. Original UI port was 8510; restored project port was 8511. The backup command's shell quoting is restored from its executed argument list, with the original joined string retained. None of these records contains actual credential values.
+
+`cache.json`, `evaluation.json` and `http.json` come from the disposable restored stack. The corpus is genuine cached SEC evidence; unit tests use synthetic fixtures. `runtime-verification.json` records actual Linux image architecture/layers, security settings and retrieval/evaluation parity with JTP-FS-4A. `backup-verification.json` records permissions, hash and a scan of all regular archive members for known private values. The archive itself stays private and outside Git.
+
+`vulnerability-summary.json` retains every reported package/advisory occurrence with installed/fixed versions, severity and primary URL, grouped by image/component; these are not counts of distinct reachable exploits. Trivy 0.76.2 was release-checksum verified. Raw scanner reports remain in the ignored local audit directory: application SHA-256 `5aa89ce13d8ee6ef575ace6772d8ca4c98957884bef60b2f1fc7586477801cf1`, vector SHA-256 `37f939935b54ebff6c23c38f90129afee5104caff335798d84e222779415e0fe`. `deployment-gate.json` explicitly records the failed high/critical gate. A scanner exit 0 is not a clean result. `python-advisories.json` separately matches the lock against OSV and distinguishes the 66 installed venv distributions from inactive optional/older-Python packages.
+
+AWS regional pricing records preserve original selected SKU/rate rows and sources; `cost-calculation.json` states quantities, arithmetic and exclusions. The first attempted marketing-price JSON URL returned 404; prices were obtained from the official regional CSV feeds instead. No AWS account calls were used to fetch them.
+
+Reproduce local configuration validation by resolving Compose with **`--profile maintenance`** and all three Compose files, then running `python3 deploy/verify.py <private-resolved-json>`. The first validation attempt omitted the profile and correctly found preparation missing; it was corrected. Seven negative checks reject ingress, metadata-hop weakening, UI secrets, API publication, writable root, automatic backup-directory creation and disabled SSM document checking. CloudFormation lint and these checks are not live IAM or SSM validation.
+
+`context-security.json` uses an actual Docker COPY/export, not a filename-only guess. `repository-safety.json` and the M09 audit records distinguish original private-history preservation from source privacy. The M09 `publication_ready` flag does not authorize publication or cloud deployment. No original private hash, contact, workstation path, runtime database/model/archive or scanner cache is included.
+
+`manifest.json` hashes every other evidence file and excludes itself. The final local Git checkpoint is reported in the delivery message to avoid embedding a commit's own hash in its contents. Learner assessments were deferred.

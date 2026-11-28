@@ -1,0 +1,14 @@
+{
+  "base_commit": "715e22765ce2bfa216158a16914979990f3e14be",
+  "sanitized_root": "0fc80a566319c208dedac8d7ffd405c880e31ff3",
+  "branch": "codex/jtp-fs-4b-cloud-preparation",
+  "original_private_head_and_env_unchanged": true,
+  "original_private_tracked_files_unchanged": true,
+  "application_tests_financial_retrieval_frontend_lock_and_base_compose_unchanged": true,
+  "private_commit_objects_imported": 0,
+  "private_value_matches": 0,
+  "all_existing_commit_emails_noreply": true,
+  "tags": 0,
+  "pushed": false,
+  "scope": "Pre-checkpoint working tree and Git objects"
+}

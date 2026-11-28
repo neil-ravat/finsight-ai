@@ -1,0 +1,11 @@
+{
+  "archive_uid": 10001,
+  "archive_mode": "0o600",
+  "directory_mode": "0o700",
+  "bytes": 184135268,
+  "sha256": "73c8c9886b6695e00ba6765e76331c3d1626cfc487285f050dcf1105d5c8ab28",
+  "members": 48,
+  "secret_or_qdrant_paths": 0,
+  "archive_files_content_scanned": 33,
+  "known_private_value_matches": 0
+}

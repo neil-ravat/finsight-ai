@@ -1,0 +1,131 @@
+{
+  "checked_at": "2026-11-28T14:50:04.280309+00:00",
+  "containers": [
+    {
+      "service": "api",
+      "uid": "10001:10001",
+      "read_only": true,
+      "published_ports": {},
+      "networks": [
+        "finsight-4b-restore_research"
+      ],
+      "restart": "unless-stopped",
+      "log_driver": "local",
+      "health": "healthy",
+      "known_secret_log_matches": 0
+    },
+    {
+      "service": "ui",
+      "uid": "10001:10001",
+      "read_only": true,
+      "published_ports": {
+        "8501/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8511"
+          }
+        ]
+      },
+      "networks": [
+        "finsight-4b-restore_frontend",
+        "finsight-4b-restore_research"
+      ],
+      "restart": "unless-stopped",
+      "log_driver": "local",
+      "health": "healthy",
+      "known_secret_log_matches": 0
+    },
+    {
+      "service": "qdrant",
+      "uid": "10001:10001",
+      "read_only": true,
+      "published_ports": {},
+      "networks": [
+        "finsight-4b-restore_research"
+      ],
+      "restart": "unless-stopped",
+      "log_driver": "local",
+      "health": "healthy",
+      "known_secret_log_matches": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "finsight-ai:4b-arm64",
+      "id": "sha256:7e9e0eb8d5691568e4bf9fa33db43958068142a86a4d837fdbb0c6f60bc3da03",
+      "architecture": "arm64",
+      "os": "linux",
+      "size_bytes": 246141476,
+      "rootfs_layers": [
+        "sha256:bd390c4004551b864690350fce7fa25e484463c0fdcf227917cc5ee042c739b0",
+        "sha256:e3e375a22f113dabdeacef77c926ca0c36f20b2bbc192c89f66a2a942af56a6f",
+        "sha256:b348c9d47a0a07d14c5e0b0dd6cd975c77ebd3e1f2158551a03163e2783315b1",
+        "sha256:db772ae88d0b47d46983231321adea997ac03b2e7707bf4b695510d14b23999f",
+        "sha256:b96a4be5acc4aa15ea6cd17576f52f73760cde1df99e7aa647035f3d66c9f45d",
+        "sha256:6a6a96ff8cefeabbb1c7334b3c8d578ba72d0dbd43dda3856dfcf4c96c3808c0",
+        "sha256:81b7d87409549a7f9c4d02db93295d8c371e67c6e3b3c3d88fef35a944789667",
+        "sha256:6ce8d91b8bb63017b8cfc1d422991defabef712890efd98724ea801bc2c5b1b9",
+        "sha256:2e9828d65bb9cd5db0ec756251be7e1293d7cd3589d1a4b93bc1db27ce1cc6d8",
+        "sha256:b3cbc4a335e0ce0d5175fcfe0f8071fd57004560bcbc94694cd7958347803f17",
+        "sha256:4ade636d9b542317b9dfe3b139f34b42daced4c8567e165179334b68d4eb8afc",
+        "sha256:1876d030cb9d1fdddb9947d70fad6d48daa9495d5c9e3e59a1627aa75e922d26",
+        "sha256:3feee4255814cafe1cdcdb200463588b8c02d51c0cebc80ee4a770601013655c",
+        "sha256:223217d213b82947fb3d253c13615f7ada9b163d286511e80d50b797a49c3501",
+        "sha256:a82a75da221a381035f430d3c6514b286956a6851e3efcc3c3f7e82fbc2ffa81"
+      ]
+    },
+    {
+      "name": "finsight-qdrant:4b-arm64",
+      "id": "sha256:4273e23a6a12890e8cc0f4b8891f806d235d77267b878d63a007824f37111100",
+      "architecture": "arm64",
+      "os": "linux",
+      "size_bytes": 71548292,
+      "rootfs_layers": [
+        "sha256:e5593b7179d10a64cfe451e886e3ab13ccd476f906dc670865322ae1dbdf969f",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:8b7e0dee0a6e366f5a188aeaac0dba57fce0adf5bfed1c3c0d8a3297b8291195",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:8a40ae4fbd42c61e0b1261419b3f1ab0171e2544cfa88bae88d9946ad811d6f6",
+        "sha256:cea3c4d3e943ce4e90c1bedf9f831c36c395cd07a0f69d95825a10a39243454d",
+        "sha256:303ef94ab99673d384ac849a48972f9d857c4780e1e18ecd884ade5c72a8880f",
+        "sha256:d76e31682c2e690224312fa52176a0b5a4a8bb5e379b04bc944386709de11c8e",
+        "sha256:9cd86e089b43563961cfe467fb27a7f2f94e5fd2cb12a50eb1f6ced0b3598731",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:e466f3832330a7eb3cf48de6e16803157e32aa73992a40433e1812af3ac7fbf3"
+      ]
+    },
+    {
+      "name": "finsight-ai:4b-test",
+      "id": "sha256:323fd0e9d184f8b3e61b9de549bc880bbe64fb3cfbdcba6ec81c59226bc1abdf",
+      "architecture": "arm64",
+      "os": "linux",
+      "size_bytes": 257917467,
+      "rootfs_layers": [
+        "sha256:bd390c4004551b864690350fce7fa25e484463c0fdcf227917cc5ee042c739b0",
+        "sha256:e3e375a22f113dabdeacef77c926ca0c36f20b2bbc192c89f66a2a942af56a6f",
+        "sha256:b348c9d47a0a07d14c5e0b0dd6cd975c77ebd3e1f2158551a03163e2783315b1",
+        "sha256:db772ae88d0b47d46983231321adea997ac03b2e7707bf4b695510d14b23999f",
+        "sha256:b96a4be5acc4aa15ea6cd17576f52f73760cde1df99e7aa647035f3d66c9f45d",
+        "sha256:6a6a96ff8cefeabbb1c7334b3c8d578ba72d0dbd43dda3856dfcf4c96c3808c0",
+        "sha256:81b7d87409549a7f9c4d02db93295d8c371e67c6e3b3c3d88fef35a944789667",
+        "sha256:6ce8d91b8bb63017b8cfc1d422991defabef712890efd98724ea801bc2c5b1b9",
+        "sha256:2e9828d65bb9cd5db0ec756251be7e1293d7cd3589d1a4b93bc1db27ce1cc6d8",
+        "sha256:b3cbc4a335e0ce0d5175fcfe0f8071fd57004560bcbc94694cd7958347803f17",
+        "sha256:4ade636d9b542317b9dfe3b139f34b42daced4c8567e165179334b68d4eb8afc",
+        "sha256:1876d030cb9d1fdddb9947d70fad6d48daa9495d5c9e3e59a1627aa75e922d26",
+        "sha256:3feee4255814cafe1cdcdb200463588b8c02d51c0cebc80ee4a770601013655c",
+        "sha256:223217d213b82947fb3d253c13615f7ada9b163d286511e80d50b797a49c3501",
+        "sha256:a82a75da221a381035f430d3c6514b286956a6851e3efcc3c3f7e82fbc2ffa81",
+        "sha256:585bacff20f25c7c708185b276a0ae543edc093835372b473dbbd6b92ec4cfc3",
+        "sha256:96df46317b831ef18347418ff065192d2dd347fdf9f604d878dfb419480f911d"
+      ]
+    }
+  ],
+  "application_rootfs_identical_to_scanned_image": true,
+  "retrieval_order_and_evaluation_summary_equal_4a": true,
+  "host_restored_ui_health": 200
+}
