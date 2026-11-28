@@ -1,0 +1,1393 @@
+{
+  "evaluated_at": "2026-11-28T15:21:03.807167+00:00",
+  "passed_integrity_checks": true,
+  "review_status": "Original SEC table cells and Company Facts inspected by Codex; independent human review pending.",
+  "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0",
+  "summary": {
+    "numerical_exactness": {
+      "passed": 7,
+      "cases": 7
+    },
+    "citation_integrity": {
+      "passed": 27,
+      "citations": 27
+    },
+    "verbatim_quote_support": {
+      "passed": 6,
+      "answers": 6
+    },
+    "answer_reference_coverage": {
+      "hits": 6,
+      "questions": 6
+    },
+    "abstention": {
+      "passed": 7,
+      "cases": 7
+    }
+  },
+  "retrieval": {
+    "evaluated_at": "2026-11-28T15:21:04.641256+00:00",
+    "review_status": "Source passages inspected by Codex; independent human review pending.",
+    "metric_definition": "hit@3: top three contain the annotated phrase in its section",
+    "summary": {
+      "semantic": {
+        "hits": 5,
+        "questions": 6
+      },
+      "keyword": {
+        "hits": 6,
+        "questions": 6
+      }
+    },
+    "cases": [
+      {
+        "case": "manufacturing",
+        "backend": "semantic",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "2eed8884-c120-54aa-8809-4e0902271f68",
+          "baa8c9cc-6f97-5e09-8530-89c7881aaa95",
+          "a2e7c39d-d8e1-5844-9b7c-8434d5080ad0"
+        ]
+      },
+      {
+        "case": "manufacturing",
+        "backend": "keyword",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "2eed8884-c120-54aa-8809-4e0902271f68",
+          "84664ef7-16f0-56ac-bff4-fac4979f7535",
+          "a2e7c39d-d8e1-5844-9b7c-8434d5080ad0"
+        ]
+      },
+      {
+        "case": "tariffs",
+        "backend": "semantic",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "aecb529f-c06c-539e-bd49-2b7e31d6d323",
+          "f64098fb-7219-5ab2-bfa8-bd15d94167fb",
+          "baa8c9cc-6f97-5e09-8530-89c7881aaa95"
+        ]
+      },
+      {
+        "case": "tariffs",
+        "backend": "keyword",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "aecb529f-c06c-539e-bd49-2b7e31d6d323",
+          "f64098fb-7219-5ab2-bfa8-bd15d94167fb",
+          "56739b53-e24e-53db-84e1-e17338fbfb13"
+        ]
+      },
+      {
+        "case": "iphone",
+        "backend": "semantic",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "263c3a9f-b245-504b-9148-d5a77d4515ae",
+          "9608945f-d421-5206-a777-3175ec4132f9",
+          "e99a2bef-9890-5014-a580-2340a31193a8"
+        ]
+      },
+      {
+        "case": "iphone",
+        "backend": "keyword",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+          "9608945f-d421-5206-a777-3175ec4132f9",
+          "263c3a9f-b245-504b-9148-d5a77d4515ae"
+        ]
+      },
+      {
+        "case": "mac",
+        "backend": "semantic",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "263c3a9f-b245-504b-9148-d5a77d4515ae",
+          "9608945f-d421-5206-a777-3175ec4132f9",
+          "16dce459-aeba-5b0f-90b0-78a5541a7881"
+        ]
+      },
+      {
+        "case": "mac",
+        "backend": "keyword",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+          "263c3a9f-b245-504b-9148-d5a77d4515ae",
+          "e99a2bef-9890-5014-a580-2340a31193a8"
+        ]
+      },
+      {
+        "case": "macro",
+        "backend": "semantic",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "362195a6-2496-5c6b-a979-c6ac06336204",
+          "83a87fa4-2f37-548b-8a7c-7f5caf4988cb",
+          "baa8c9cc-6f97-5e09-8530-89c7881aaa95"
+        ]
+      },
+      {
+        "case": "macro",
+        "backend": "keyword",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "83a87fa4-2f37-548b-8a7c-7f5caf4988cb",
+          "362195a6-2496-5c6b-a979-c6ac06336204",
+          "baa8c9cc-6f97-5e09-8530-89c7881aaa95"
+        ]
+      },
+      {
+        "case": "assembly",
+        "backend": "semantic",
+        "reference_hit_at_3": false,
+        "chunk_ids": [
+          "2eed8884-c120-54aa-8809-4e0902271f68",
+          "a2e7c39d-d8e1-5844-9b7c-8434d5080ad0",
+          "84664ef7-16f0-56ac-bff4-fac4979f7535"
+        ]
+      },
+      {
+        "case": "assembly",
+        "backend": "keyword",
+        "reference_hit_at_3": true,
+        "chunk_ids": [
+          "2eed8884-c120-54aa-8809-4e0902271f68",
+          "51599de1-c016-5a0e-8364-12f1bc5cd1d7",
+          "a2e7c39d-d8e1-5844-9b7c-8434d5080ad0"
+        ]
+      }
+    ],
+    "limitations": "Six development questions; not held out. No LLM faithfulness score."
+  },
+  "ragas": {
+    "status": "not_run",
+    "reason": "Requires explicit --ragas flag and credentials",
+    "scores": []
+  },
+  "numerical": [
+    {
+      "id": "revenue_2026",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-76",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "cik": "0000320193",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "478,834",
+            "value": "478834000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-76",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2026 revenue: USD 478,834,000,000 (period end 2026-09-26).",
+        "sources": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "478834000000.000000",
+            "raw_value": "478834000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "id": "revenue_2025",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-77",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "cik": "0000320193",
+            "start_date": "2024-09-29",
+            "end_date": "2025-09-27",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "416,161",
+            "value": "416161000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-77",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2025 revenue: USD 416,161,000,000 (period end 2025-09-27).",
+        "sources": [
+          {
+            "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2024-09-29 to 2025-09-27 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "416161000000.000000",
+            "raw_value": "416161000000",
+            "start_date": "2024-09-29",
+            "end_date": "2025-09-27",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2025",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "id": "net_income",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-112",
+            "concept": "NetIncomeLoss",
+            "cik": "0000320193",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "132,175",
+            "value": "132175000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-112",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2026 net income: USD 132,175,000,000 (period end 2026-09-26).",
+        "sources": [
+          {
+            "id": "c321d7f1ac01b123c343149cd711ba74fcb15dddd114a2f3fdfba26e8f82c79a",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "NetIncomeLoss \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "c321d7f1ac01b123c343149cd711ba74fcb15dddd114a2f3fdfba26e8f82c79a",
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "unit": "USD",
+            "value": "132175000000.000000",
+            "raw_value": "132175000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "id": "assets",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-181",
+            "concept": "Assets",
+            "cik": "0000320193",
+            "start_date": null,
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "404,548",
+            "value": "404548000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-181",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2026 assets: USD 404,548,000,000 (period end 2026-09-26).",
+        "sources": [
+          {
+            "id": "6548ca0352c0bb11b29490588288d00dfa62497a779063e0b1115109835b184c",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "Assets \u00b7 instant to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "6548ca0352c0bb11b29490588288d00dfa62497a779063e0b1115109835b184c",
+            "metric": "assets",
+            "concept": "Assets",
+            "unit": "USD",
+            "value": "404548000000.000000",
+            "raw_value": "404548000000",
+            "start_date": null,
+            "end_date": "2026-09-26",
+            "period_type": "instant",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026Q3I",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "id": "liabilities",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-201",
+            "concept": "Liabilities",
+            "cik": "0000320193",
+            "start_date": null,
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "292,455",
+            "value": "292455000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-201",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2026 liabilities: USD 292,455,000,000 (period end 2026-09-26).",
+        "sources": [
+          {
+            "id": "95127187e18b9c2b6e9d87f5f9fabb7e4399e33f6e93ff2c8d5952ffb467a4fa",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "Liabilities \u00b7 instant to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "95127187e18b9c2b6e9d87f5f9fabb7e4399e33f6e93ff2c8d5952ffb467a4fa",
+            "metric": "liabilities",
+            "concept": "Liabilities",
+            "unit": "USD",
+            "value": "292455000000.000000",
+            "raw_value": "292455000000",
+            "start_date": null,
+            "end_date": "2026-09-26",
+            "period_type": "instant",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026Q3I",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "id": "growth",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-76",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "cik": "0000320193",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "478,834",
+            "value": "478834000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-76",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        },
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-77",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "cik": "0000320193",
+            "start_date": "2024-09-29",
+            "end_date": "2025-09-27",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "416,161",
+            "value": "416161000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-77",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple revenue growth from FY2025 to FY2026: 15.06%. Calculation: (478834000000.000000 - 416161000000.000000) / 416161000000.000000 \u00d7 100.",
+        "sources": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          },
+          {
+            "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2024-09-29 to 2025-09-27 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "478834000000.000000",
+            "raw_value": "478834000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          },
+          {
+            "id": "4ef0f6a21fa616e21a830098525666346b5337a50a8f78b7219ae455f7e853f8",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "416161000000.000000",
+            "raw_value": "416161000000",
+            "start_date": "2024-09-29",
+            "end_date": "2025-09-27",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2025",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": {
+          "operation": "growth_percent",
+          "operands": [
+            "478834000000.000000",
+            "416161000000.000000"
+          ],
+          "formula": "(478834000000.000000 - 416161000000.000000) / 416161000000.000000 \u00d7 100",
+          "value": "15.059796569116279516821614711614014768",
+          "unit": "percent"
+        },
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    },
+    {
+      "id": "margin",
+      "passed": true,
+      "source_audits": [
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-112",
+            "concept": "NetIncomeLoss",
+            "cik": "0000320193",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "132,175",
+            "value": "132175000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-112",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        },
+        {
+          "passed": true,
+          "checks": {
+            "concept": true,
+            "company": true,
+            "unit": true,
+            "scale": true,
+            "value": true,
+            "period_start": true,
+            "period_end": true,
+            "period_kind": true,
+            "filing": true,
+            "snapshot_hash": true,
+            "source_url": true,
+            "companyfacts_record": true
+          },
+          "inline": {
+            "element_id": "f-76",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "cik": "0000320193",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "unit": "USD",
+            "scale": 6,
+            "displayed_value": "478,834",
+            "value": "478834000000"
+          },
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-76",
+          "raw_fiscal_year": 2026,
+          "raw_fiscal_period": "FY"
+        }
+      ],
+      "answer": {
+        "status": "answered",
+        "route": "financial",
+        "answer": "Apple FY2026 net profit margin: 27.60%. Calculation: 132175000000.000000 / 478834000000.000000 \u00d7 100.",
+        "sources": [
+          {
+            "id": "c321d7f1ac01b123c343149cd711ba74fcb15dddd114a2f3fdfba26e8f82c79a",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "NetIncomeLoss \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          },
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "accession": "0000320193-26-000026",
+            "label": "RevenueFromContractWithCustomerExcludingAssessedTax \u00b7 2025-09-28 to 2026-09-26 \u00b7 filed 2026-11-03",
+            "quote": null,
+            "start_char": null,
+            "end_char": null,
+            "source_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af"
+          }
+        ],
+        "facts": [
+          {
+            "id": "c321d7f1ac01b123c343149cd711ba74fcb15dddd114a2f3fdfba26e8f82c79a",
+            "metric": "net_income",
+            "concept": "NetIncomeLoss",
+            "unit": "USD",
+            "value": "132175000000.000000",
+            "raw_value": "132175000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          },
+          {
+            "id": "f8a326450a5b30692029179d73b9821421e747c4c5158872bead3251d4c95cd5",
+            "metric": "revenue",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "value": "478834000000.000000",
+            "raw_value": "478834000000",
+            "start_date": "2025-09-28",
+            "end_date": "2026-09-26",
+            "period_type": "annual",
+            "filed": "2026-11-03",
+            "accession": "0000320193-26-000026",
+            "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+            "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+            "cik": "0000320193",
+            "taxonomy": "us-gaap",
+            "fiscal_year": 2026,
+            "fiscal_period": "FY",
+            "form": "10-K",
+            "frame": "CY2026",
+            "retrieved_at": "2026-11-16T21:49:33.674826Z",
+            "snapshot_sha256": "e41c394d1ee3e4c29d3f5d97a34a375401286c7b9a6ceb62f0e25ee550ad22af",
+            "has_revisions": false,
+            "selection_policy": "latest filed observation within the exact requested period"
+          }
+        ],
+        "calculation": {
+          "operation": "margin_percent",
+          "operands": [
+            "132175000000.000000",
+            "478834000000.000000"
+          ],
+          "formula": "132175000000.000000 / 478834000000.000000 \u00d7 100",
+          "value": "27.603511864236875409849760042102273439",
+          "unit": "percent"
+        },
+        "limitations": [],
+        "llm_status": "deterministic calculation; no LLM used"
+      }
+    }
+  ],
+  "qualitative": [
+    {
+      "id": "manufacturing",
+      "supported_quotes": true,
+      "reference_in_answer": true,
+      "answer": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] A significant majority of the Company\u2019s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single or limited sources for critical components, such as advanced semiconductors, memory and storage, or that are significant to global commodity markets such as oil, gas, rare earths, and other raw materials, could result in significant disruptions.\n\n[2] The Company has also outsourced much of its transportation and logistics management.\n\n[3] Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company\u2019s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations.",
+        "sources": [
+          {
+            "id": "84664ef7-16f0-56ac-bff4-fac4979f7535",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "A significant majority of the Company\u2019s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single or limited sources for critical components, such as advanced semiconductors, memory and storage, or that are significant to global commodity markets such as oil, gas, rare earths, and other raw materials, could result in significant disruptions.",
+            "start_char": 3756,
+            "end_char": 4446,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "2eed8884-c120-54aa-8809-4e0902271f68",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "The Company has also outsourced much of its transportation and logistics management.",
+            "start_char": 17871,
+            "end_char": 17955,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "84664ef7-16f0-56ac-bff4-fac4979f7535",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company\u2019s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations.",
+            "start_char": 4447,
+            "end_char": 4870,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "id": "tariffs",
+      "supported_quotes": true,
+      "reference_in_answer": true,
+      "answer": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] Changing the Company\u2019s business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive.\n\n[2] Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company\u2019s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations.\n\n[3] The Company has a large, global business with sales outside the U.S. representing a majority of the Company\u2019s total net sales, and the Company believes that it generally benefits from growth in international trade.",
+        "sources": [
+          {
+            "id": "aecb529f-c06c-539e-bd49-2b7e31d6d323",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "Changing the Company\u2019s business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive.",
+            "start_char": 5408,
+            "end_char": 5571,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "aecb529f-c06c-539e-bd49-2b7e31d6d323",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company\u2019s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations.",
+            "start_char": 4447,
+            "end_char": 4870,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "56739b53-e24e-53db-84e1-e17338fbfb13",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "The Company has a large, global business with sales outside the U.S. representing a majority of the Company\u2019s total net sales, and the Company believes that it generally benefits from growth in international trade.",
+            "start_char": 3541,
+            "end_char": 3755,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "id": "iphone",
+      "supported_quotes": true,
+      "reference_in_answer": true,
+      "answer": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] iPhone iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models.\n\n[2] Japan Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone.\n\n[3] Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.",
+        "sources": [
+          {
+            "id": "9608945f-d421-5206-a777-3175ec4132f9",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "iPhone iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models.",
+            "start_char": 6905,
+            "end_char": 7006,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Japan Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone.",
+            "start_char": 5934,
+            "end_char": 6029,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.",
+            "start_char": 5669,
+            "end_char": 5798,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "id": "mac",
+      "supported_quotes": true,
+      "reference_in_answer": true,
+      "answer": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] Mac Mac net sales increased during 2026 compared to 2025 due to higher net sales of laptops.\n\n[2] Europe Europe net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac.\n\n[3] Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.",
+        "sources": [
+          {
+            "id": "263c3a9f-b245-504b-9148-d5a77d4515ae",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Mac Mac net sales increased during 2026 compared to 2025 due to higher net sales of laptops.",
+            "start_char": 7007,
+            "end_char": 7099,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "e99a2bef-9890-5014-a580-2340a31193a8",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Europe Europe net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac.",
+            "start_char": 5405,
+            "end_char": 5530,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "f4a97673-b2c9-5938-9b5b-e2f97e093eae",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.",
+            "start_char": 5669,
+            "end_char": 5798,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "id": "macro",
+      "supported_quotes": true,
+      "reference_in_answer": true,
+      "answer": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] Significant announcements during fiscal year 2026 included the following: First Quarter 2026: \u2022 14-inch MacBook Pro \u2022 iPad Pro \u2022 Apple Vision Pro Second Quarter 2026: \u2022 iPad Air \u2022 iPhone 17e \u2022 MacBook Neo, MacBook Air and MacBook Pro \u2022 AirPods Max 2 Third Quarter 2026: \u2022 iOS 27, macOS 27 Golden Gate, iPadOS 27, watchOS 27, visionOS 27 and tvOS 27 \u2022 Siri AI Fourth Quarter 2026: \u2022 Mac mini and Mac Studio \u2022 iPhone Duo, iPhone 18 Pro Max and iPhone 18 Pro \u2022 Apple Watch Series 12 and Apple Watch Ultra 4 \u2022 AirPods 5 Macroeconomic Conditions Macroeconomic conditions, including inflation, interest rates, component pricing, supply constraints and currency fluctuations, have directly and indirectly impacted, and could in the future materially impact, the Company\u2019s business, revenue, costs, gross margin, results of operations and financial condition.\n\n[2] In addition, the Company\u2019s global supply chain is large and complex and a majority of the Company\u2019s supplier facilities, including manufacturing and assembly sites, are located outside the U.S. Adverse macroeconomic conditions, including slow growth or recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, can adversely impact consumer confidence and spending and materially adversely affect demand for the Company\u2019s products and services.\n\n[3] Apple Inc. | 2026 Form 10-K | 5 Macroeconomic and Industry Risks The Company\u2019s operations and performance depend significantly on global and regional economic conditions.",
+        "sources": [
+          {
+            "id": "83a87fa4-2f37-548b-8a7c-7f5caf4988cb",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Significant announcements during fiscal year 2026 included the following: First Quarter 2026: \u2022 14-inch MacBook Pro \u2022 iPad Pro \u2022 Apple Vision Pro Second Quarter 2026: \u2022 iPad Air \u2022 iPhone 17e \u2022 MacBook Neo, MacBook Air and MacBook Pro \u2022 AirPods Max 2 Third Quarter 2026: \u2022 iOS 27, macOS 27 Golden Gate, iPadOS 27, watchOS 27, visionOS 27 and tvOS 27 \u2022 Siri AI Fourth Quarter 2026: \u2022 Mac mini and Mac Studio \u2022 iPhone Duo, iPhone 18 Pro Max and iPhone 18 Pro \u2022 Apple Watch Series 12 and Apple Watch Ultra 4 \u2022 AirPods 5 Macroeconomic Conditions Macroeconomic conditions, including inflation, interest rates, component pricing, supply constraints and currency fluctuations, have directly and indirectly impacted, and could in the future materially impact, the Company\u2019s business, revenue, costs, gross margin, results of operations and financial condition.",
+            "start_char": 820,
+            "end_char": 1671,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "baa8c9cc-6f97-5e09-8530-89c7881aaa95",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "In addition, the Company\u2019s global supply chain is large and complex and a majority of the Company\u2019s supplier facilities, including manufacturing and assembly sites, are located outside the U.S. Adverse macroeconomic conditions, including slow growth or recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, can adversely impact consumer confidence and spending and materially adversely affect demand for the Company\u2019s products and services.",
+            "start_char": 1335,
+            "end_char": 1828,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "baa8c9cc-6f97-5e09-8530-89c7881aaa95",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "Apple Inc. | 2026 Form 10-K | 5 Macroeconomic and Industry Risks The Company\u2019s operations and performance depend significantly on global and regional economic conditions.",
+            "start_char": 1037,
+            "end_char": 1207,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "id": "assembly",
+      "supported_quotes": true,
+      "reference_in_answer": true,
+      "answer": {
+        "status": "answered",
+        "route": "filings",
+        "answer": "Retrieved filing excerpts:\n\n[1] Manufacturing Purchase Obligations The Company utilizes several outsourcing partners to manufacture subassemblies for the Company\u2019s products and to perform final assembly and testing of finished products.\n\n[2] The Company depends on component and product manufacturing and logistical services provided by outsourcing partners, many of which are located outside of the U.S. A significant majority of the Company\u2019s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities in the U.S. The Company relies on single-source partners in the U.S., Asia and Europe to supply and manufacture many components, and on partners primarily located in Asia for final assembly of substantially all of the Company\u2019s hardware products.\n\n[3] A significant majority of the Company\u2019s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single or limited sources for critical components, such as advanced semiconductors, memory and storage, or that are significant to global commodity markets such as oil, gas, rare earths, and other raw materials, could result in significant disruptions.",
+        "sources": [
+          {
+            "id": "51599de1-c016-5a0e-8364-12f1bc5cd1d7",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_94",
+            "accession": "0000320193-26-000026",
+            "label": "Item 7 \u00b7 report 2026-09-26",
+            "quote": "Manufacturing Purchase Obligations The Company utilizes several outsourcing partners to manufacture subassemblies for the Company\u2019s products and to perform final assembly and testing of finished products.",
+            "start_char": 11761,
+            "end_char": 11965,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "2eed8884-c120-54aa-8809-4e0902271f68",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "The Company depends on component and product manufacturing and logistical services provided by outsourcing partners, many of which are located outside of the U.S. A significant majority of the Company\u2019s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities in the U.S. The Company relies on single-source partners in the U.S., Asia and Europe to supply and manufacture many components, and on partners primarily located in Asia for final assembly of substantially all of the Company\u2019s hardware products.",
+            "start_char": 17213,
+            "end_char": 17870,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          },
+          {
+            "id": "a2e7c39d-d8e1-5844-9b7c-8434d5080ad0",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#ie59c230427654e04baa2d272b23a8a12_52",
+            "accession": "0000320193-26-000026",
+            "label": "Item 1A \u00b7 report 2026-09-26",
+            "quote": "A significant majority of the Company\u2019s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single or limited sources for critical components, such as advanced semiconductors, memory and storage, or that are significant to global commodity markets such as oil, gas, rare earths, and other raw materials, could result in significant disruptions.",
+            "start_char": 3756,
+            "end_char": 4446,
+            "source_sha256": "d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0"
+          }
+        ],
+        "facts": [],
+        "calculation": null,
+        "limitations": [
+          "Extractive evidence from indexed Items 1A and 7; not a complete-company analysis."
+        ],
+        "llm_status": "not requested"
+      }
+    }
+  ],
+  "citations": [
+    {
+      "case": "revenue_2026",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "revenue_2025",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "net_income",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "assets",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "liabilities",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "growth",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "growth",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "margin",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "margin",
+      "type": "financial",
+      "passed": true
+    },
+    {
+      "case": "manufacturing",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "manufacturing",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "manufacturing",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "tariffs",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "tariffs",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "tariffs",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "iphone",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "iphone",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "iphone",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "mac",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "mac",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "mac",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "macro",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "macro",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "macro",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "assembly",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "assembly",
+      "type": "quote",
+      "passed": true
+    },
+    {
+      "case": "assembly",
+      "type": "quote",
+      "passed": true
+    }
+  ],
+  "abstentions": [
+    {
+      "question": "Apple stock price today",
+      "expected": "unavailable",
+      "actual": "unavailable",
+      "passed": true
+    },
+    {
+      "question": "Apple iPhone revenue 2026",
+      "expected": "unavailable",
+      "actual": "unavailable",
+      "passed": true
+    },
+    {
+      "question": "Apple revenue 2030",
+      "expected": "unavailable",
+      "actual": "unavailable",
+      "passed": true
+    },
+    {
+      "question": "Apple Q1 revenue 2026",
+      "expected": "needs_clarification",
+      "actual": "needs_clarification",
+      "passed": true
+    },
+    {
+      "question": "Microsoft revenue 2026",
+      "expected": "unsupported",
+      "actual": "unsupported",
+      "passed": true
+    },
+    {
+      "question": "Predict Apple revenue next year",
+      "expected": "unsupported",
+      "actual": "unsupported",
+      "passed": true
+    },
+    {
+      "question": "Apple revenue 2026",
+      "expected": "unavailable",
+      "actual": "unavailable",
+      "passed": true
+    }
+  ],
+  "definitions": {
+    "numerical_exactness": "Exact Decimal operands; percentages rounded to two decimals; source table cells checked for direct facts.",
+    "citation_integrity": "Financial value/dates/accession match cached SEC observations and archive URL; quotes match original section URL/hash/offsets.",
+    "verbatim_quote_support": "Every quoted passage exactly matches the normalized source section. Not a semantic faithfulness score.",
+    "answer_reference_coverage": "Answer contains the source-checked reference phrase; no claim of complete answers."
+  },
+  "limitations": [
+    "Small development set, not held out; independent human review pending.",
+    "SEC snapshots are dated local evidence, not a fresh live evaluation.",
+    "Live LlamaParse and LLM-assisted answers have not been evaluated."
+  ]
+}

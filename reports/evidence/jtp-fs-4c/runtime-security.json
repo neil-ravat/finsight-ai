@@ -1,0 +1,62 @@
+{
+  "api": {
+    "image": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+    "runtime_image_id": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+    "uid": "10001:10001",
+    "read_only": true,
+    "caps": [
+      "ALL"
+    ],
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "healthy": true,
+    "host_ports": {},
+    "network_names": [
+      "finsight-4c-restore_research"
+    ]
+  },
+  "ui": {
+    "image": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+    "runtime_image_id": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+    "uid": "10001:10001",
+    "read_only": true,
+    "caps": [
+      "ALL"
+    ],
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "healthy": true,
+    "host_ports": {
+      "8501/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "8513"
+        }
+      ]
+    },
+    "network_names": [
+      "finsight-4c-restore_frontend",
+      "finsight-4c-restore_research"
+    ]
+  },
+  "qdrant": {
+    "image": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+    "runtime_image_id": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+    "uid": "10001:10001",
+    "read_only": true,
+    "caps": [
+      "ALL"
+    ],
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "healthy": true,
+    "host_ports": {},
+    "network_names": [
+      "finsight-4c-restore_research"
+    ]
+  },
+  "log_known_secret_matches": 0
+}

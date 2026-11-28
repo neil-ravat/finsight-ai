@@ -1,0 +1,25 @@
+{
+  "base_commit": "33c755c50e391958a0aa0f2d0e335189ce41226f",
+  "sanitized_root": "0fc80a566319c208dedac8d7ffd405c880e31ff3",
+  "branch": "codex/jtp-fs-4c-security-remediation",
+  "original_private_head_env_and_tracked_files_unchanged": true,
+  "private_history_objects_imported": 0,
+  "all_commit_emails_noreply": true,
+  "tags": 0,
+  "protected_paths_unchanged": [
+    "src",
+    "tests",
+    "streamlit_app.py",
+    "assets",
+    "evaluation",
+    "pyproject.toml",
+    "uv.lock",
+    "compose.yaml",
+    "deploy/aws-stack.json",
+    "deploy/setup-ubuntu.sh"
+  ],
+  "origin_main_tracking_ref_unchanged": true,
+  "pushed": false,
+  "aws_resources_created": false,
+  "scope": "Local objects and tracking refs; no remote network call, no claim of a fresh GitHub fetch."
+}

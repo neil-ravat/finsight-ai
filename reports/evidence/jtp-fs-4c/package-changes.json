@@ -1,0 +1,5357 @@
+{
+  "app": [
+    {
+      "package": "debian/adduser",
+      "before": "3.134",
+      "after": "3.152"
+    },
+    {
+      "package": "debian/apt",
+      "before": "2.6.1",
+      "after": "3.0.4"
+    },
+    {
+      "package": "debian/base-files",
+      "before": "12.4+deb12u13",
+      "after": "13.8+deb13u8"
+    },
+    {
+      "package": "debian/base-passwd",
+      "before": "3.6.1",
+      "after": "3.6.7"
+    },
+    {
+      "package": "debian/bash",
+      "before": "5.2.15",
+      "after": "5.2.37"
+    },
+    {
+      "package": "debian/bsdutils",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/ca-certificates",
+      "before": "20230311+deb12u1",
+      "after": "20250419+deb13u1"
+    },
+    {
+      "package": "debian/coreutils",
+      "before": "9.1",
+      "after": "9.7"
+    },
+    {
+      "package": "debian/debconf",
+      "before": "1.5.82",
+      "after": "1.5.91"
+    },
+    {
+      "package": "debian/debian-archive-keyring",
+      "before": "2023.3+deb12u2",
+      "after": "2025.1"
+    },
+    {
+      "package": "debian/debianutils",
+      "before": "5.7",
+      "after": "5.23.2"
+    },
+    {
+      "package": "debian/diffutils",
+      "before": "3.8",
+      "after": "3.10"
+    },
+    {
+      "package": "debian/dpkg",
+      "before": "1.21.22",
+      "after": "1.22.22"
+    },
+    {
+      "package": "debian/e2fsprogs",
+      "before": "1.47.0",
+      "after": null
+    },
+    {
+      "package": "debian/findutils",
+      "before": "4.9.0",
+      "after": "4.10.0"
+    },
+    {
+      "package": "debian/gcc-12-base",
+      "before": "12.2.0",
+      "after": null
+    },
+    {
+      "package": "debian/gcc-14-base",
+      "before": null,
+      "after": "14.2.0"
+    },
+    {
+      "package": "debian/gpgv",
+      "before": "2.2.40",
+      "after": null
+    },
+    {
+      "package": "debian/grep",
+      "before": "3.8",
+      "after": "3.11"
+    },
+    {
+      "package": "debian/gzip",
+      "before": "1.12",
+      "after": "1.13"
+    },
+    {
+      "package": "debian/hostname",
+      "before": "3.23+nmu1",
+      "after": "3.25"
+    },
+    {
+      "package": "debian/init-system-helpers",
+      "before": "1.65.2+deb12u1",
+      "after": "1.69~deb13u1"
+    },
+    {
+      "package": "debian/libacl1",
+      "before": "2.3.1",
+      "after": "2.3.2"
+    },
+    {
+      "package": "debian/libapt-pkg6.0",
+      "before": "2.6.1",
+      "after": null
+    },
+    {
+      "package": "debian/libapt-pkg7.0",
+      "before": null,
+      "after": "3.0.4"
+    },
+    {
+      "package": "debian/libattr1",
+      "before": "2.5.1",
+      "after": "2.5.2"
+    },
+    {
+      "package": "debian/libaudit-common",
+      "before": "3.0.9",
+      "after": "4.0.2"
+    },
+    {
+      "package": "debian/libaudit1",
+      "before": "3.0.9",
+      "after": "4.0.2"
+    },
+    {
+      "package": "debian/libblkid1",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/libbsd0",
+      "before": null,
+      "after": "0.12.2"
+    },
+    {
+      "package": "debian/libc-bin",
+      "before": "2.36",
+      "after": "2.41"
+    },
+    {
+      "package": "debian/libc6",
+      "before": "2.36",
+      "after": "2.41"
+    },
+    {
+      "package": "debian/libcap-ng0",
+      "before": "0.8.3",
+      "after": "0.8.5"
+    },
+    {
+      "package": "debian/libcap2",
+      "before": "2.66",
+      "after": "2.75"
+    },
+    {
+      "package": "debian/libcom-err2",
+      "before": "1.47.0",
+      "after": null
+    },
+    {
+      "package": "debian/libcrypt1",
+      "before": "4.4.33",
+      "after": "4.4.38"
+    },
+    {
+      "package": "debian/libdb5.3",
+      "before": "5.3.28+dfsg2",
+      "after": null
+    },
+    {
+      "package": "debian/libdb5.3t64",
+      "before": null,
+      "after": "5.3.28+dfsg2"
+    },
+    {
+      "package": "debian/libdebconfclient0",
+      "before": "0.270",
+      "after": "0.280"
+    },
+    {
+      "package": "debian/libext2fs2",
+      "before": "1.47.0",
+      "after": null
+    },
+    {
+      "package": "debian/libffi8",
+      "before": "3.4.4",
+      "after": "3.4.8"
+    },
+    {
+      "package": "debian/libgcc-s1",
+      "before": "12.2.0",
+      "after": "14.2.0"
+    },
+    {
+      "package": "debian/libgcrypt20",
+      "before": "1.10.1",
+      "after": null
+    },
+    {
+      "package": "debian/libgdbm6",
+      "before": "1.23",
+      "after": null
+    },
+    {
+      "package": "debian/libgdbm6t64",
+      "before": null,
+      "after": "1.24"
+    },
+    {
+      "package": "debian/libgmp10",
+      "before": "6.2.1+dfsg1",
+      "after": "6.3.0+dfsg"
+    },
+    {
+      "package": "debian/libgnutls30",
+      "before": "3.7.9",
+      "after": null
+    },
+    {
+      "package": "debian/libgpg-error0",
+      "before": "1.46",
+      "after": null
+    },
+    {
+      "package": "debian/libhogweed6",
+      "before": "3.8.1",
+      "after": null
+    },
+    {
+      "package": "debian/libhogweed6t64",
+      "before": null,
+      "after": "3.10.1"
+    },
+    {
+      "package": "debian/libidn2-0",
+      "before": "2.3.3",
+      "after": null
+    },
+    {
+      "package": "debian/liblastlog2-2",
+      "before": null,
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/liblz4-1",
+      "before": "1.9.4",
+      "after": "1.10.0"
+    },
+    {
+      "package": "debian/liblzma5",
+      "before": "5.4.1",
+      "after": "5.8.1"
+    },
+    {
+      "package": "debian/libmd0",
+      "before": "1.0.4",
+      "after": "1.1.0"
+    },
+    {
+      "package": "debian/libmount1",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/libncursesw6",
+      "before": "6.4",
+      "after": "6.5+20250216"
+    },
+    {
+      "package": "debian/libnettle8",
+      "before": "3.8.1",
+      "after": null
+    },
+    {
+      "package": "debian/libnettle8t64",
+      "before": null,
+      "after": "3.10.1"
+    },
+    {
+      "package": "debian/libp11-kit0",
+      "before": "0.24.1",
+      "after": null
+    },
+    {
+      "package": "debian/libpam-modules",
+      "before": "1.5.2",
+      "after": "1.7.0"
+    },
+    {
+      "package": "debian/libpam-modules-bin",
+      "before": "1.5.2",
+      "after": "1.7.0"
+    },
+    {
+      "package": "debian/libpam-runtime",
+      "before": "1.5.2",
+      "after": "1.7.0"
+    },
+    {
+      "package": "debian/libpam0g",
+      "before": "1.5.2",
+      "after": "1.7.0"
+    },
+    {
+      "package": "debian/libpcre2-8-0",
+      "before": "10.42",
+      "after": "10.46"
+    },
+    {
+      "package": "debian/libreadline8",
+      "before": "8.2",
+      "after": null
+    },
+    {
+      "package": "debian/libreadline8t64",
+      "before": null,
+      "after": "8.2"
+    },
+    {
+      "package": "debian/libseccomp2",
+      "before": "2.5.4",
+      "after": "2.6.0"
+    },
+    {
+      "package": "debian/libselinux1",
+      "before": "3.4",
+      "after": "3.8.1"
+    },
+    {
+      "package": "debian/libsemanage-common",
+      "before": "3.4",
+      "after": "3.8.1"
+    },
+    {
+      "package": "debian/libsemanage2",
+      "before": "3.4",
+      "after": "3.8.1"
+    },
+    {
+      "package": "debian/libsepol2",
+      "before": "3.4",
+      "after": "3.8.1"
+    },
+    {
+      "package": "debian/libsmartcols1",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/libsqlite3-0",
+      "before": "3.40.1",
+      "after": "3.46.1"
+    },
+    {
+      "package": "debian/libss2",
+      "before": "1.47.0",
+      "after": null
+    },
+    {
+      "package": "debian/libssl3",
+      "before": "3.0.18",
+      "after": null
+    },
+    {
+      "package": "debian/libssl3t64",
+      "before": null,
+      "after": "3.5.9"
+    },
+    {
+      "package": "debian/libstdc++6",
+      "before": "12.2.0",
+      "after": "14.2.0"
+    },
+    {
+      "package": "debian/libsystemd0",
+      "before": "252.39",
+      "after": "257.13"
+    },
+    {
+      "package": "debian/libtasn1-6",
+      "before": "4.19.0",
+      "after": null
+    },
+    {
+      "package": "debian/libtinfo6",
+      "before": "6.4",
+      "after": "6.5+20250216"
+    },
+    {
+      "package": "debian/libudev1",
+      "before": "252.39",
+      "after": "257.13"
+    },
+    {
+      "package": "debian/libunistring2",
+      "before": "1.0",
+      "after": null
+    },
+    {
+      "package": "debian/libuuid1",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/libxxhash0",
+      "before": "0.8.1",
+      "after": "0.8.3"
+    },
+    {
+      "package": "debian/libzstd1",
+      "before": "1.5.4+dfsg2",
+      "after": "1.5.7+dfsg"
+    },
+    {
+      "package": "debian/login",
+      "before": "4.13+dfsg1",
+      "after": "4.16.0-2+really2.41.5"
+    },
+    {
+      "package": "debian/login.defs",
+      "before": null,
+      "after": "4.17.4"
+    },
+    {
+      "package": "debian/logsave",
+      "before": "1.47.0",
+      "after": null
+    },
+    {
+      "package": "debian/mawk",
+      "before": "1.3.4.20200120",
+      "after": "1.3.4.20250131"
+    },
+    {
+      "package": "debian/mount",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/ncurses-base",
+      "before": "6.4",
+      "after": "6.5+20250216"
+    },
+    {
+      "package": "debian/ncurses-bin",
+      "before": "6.4",
+      "after": "6.5+20250216"
+    },
+    {
+      "package": "debian/netbase",
+      "before": "6.4",
+      "after": "6.5"
+    },
+    {
+      "package": "debian/openssl",
+      "before": "3.0.18",
+      "after": "3.5.9"
+    },
+    {
+      "package": "debian/openssl-provider-legacy",
+      "before": null,
+      "after": "3.5.9"
+    },
+    {
+      "package": "debian/passwd",
+      "before": "4.13+dfsg1",
+      "after": "4.17.4"
+    },
+    {
+      "package": "debian/perl-base",
+      "before": "5.36.0",
+      "after": "5.40.1"
+    },
+    {
+      "package": "debian/sqv",
+      "before": null,
+      "after": "1.3.0"
+    },
+    {
+      "package": "debian/sysvinit-utils",
+      "before": "3.06",
+      "after": "3.14"
+    },
+    {
+      "package": "debian/tar",
+      "before": "1.34+dfsg",
+      "after": "1.35+dfsg"
+    },
+    {
+      "package": "debian/tzdata",
+      "before": "2025b",
+      "after": "2026f"
+    },
+    {
+      "package": "debian/usr-is-merged",
+      "before": "37~deb12u1",
+      "after": null
+    },
+    {
+      "package": "debian/util-linux",
+      "before": "2.38.1",
+      "after": "2.41.5"
+    },
+    {
+      "package": "debian/util-linux-extra",
+      "before": "2.38.1",
+      "after": null
+    },
+    {
+      "package": "debian/zlib1g",
+      "before": "1.2.13.dfsg",
+      "after": "1.3.dfsg+really1.3.1"
+    },
+    {
+      "package": "python-pkg/pip",
+      "before": "25.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/adler2",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/aes",
+      "before": "0.8.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/aho-corasick",
+      "before": "1.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/allocator-api2",
+      "before": "0.2.21",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ambient-id",
+      "before": "0.0.11",
+      "after": null
+    },
+    {
+      "package": "rustbinary/anstream",
+      "before": "1.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/anstyle",
+      "before": "1.0.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/anstyle-parse",
+      "before": "1.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/anstyle-query",
+      "before": "1.1.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/anyhow",
+      "before": "1.0.102",
+      "after": null
+    },
+    {
+      "package": "rustbinary/arcstr",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/assert-json-diff",
+      "before": "2.0.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/assert_cmd",
+      "before": "2.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/assert_fs",
+      "before": "1.1.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral-pubgrub",
+      "before": "0.3.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral-reqwest-middleware",
+      "before": "0.5.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral-reqwest-retry",
+      "before": "0.9.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral-tl",
+      "before": "0.7.11",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral-tokio-tar",
+      "before": "0.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral-version-ranges",
+      "before": "0.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral_async_http_range_reader",
+      "before": "0.10.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/astral_async_zip",
+      "before": "0.0.17",
+      "after": null
+    },
+    {
+      "package": "rustbinary/async-broadcast",
+      "before": "0.7.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/async-channel",
+      "before": "2.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/async-compression",
+      "before": "0.4.19",
+      "after": null
+    },
+    {
+      "package": "rustbinary/async-recursion",
+      "before": "1.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/async-trait",
+      "before": "0.1.89",
+      "after": null
+    },
+    {
+      "package": "rustbinary/atomic-waker",
+      "before": "1.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/aws-lc-rs",
+      "before": "1.16.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/aws-lc-sys",
+      "before": "0.39.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/base64",
+      "before": "0.22.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/base64ct",
+      "before": "1.8.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bisection",
+      "before": "0.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bitflags",
+      "before": "2.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/blake2",
+      "before": "0.10.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/block-buffer",
+      "before": "0.10.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/block-padding",
+      "before": "0.3.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/boxcar",
+      "before": "0.2.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bstr",
+      "before": "1.12.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bumpalo",
+      "before": "3.20.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bytecheck",
+      "before": "0.8.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bytes",
+      "before": "1.11.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bzip2",
+      "before": "0.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/bzip2-sys",
+      "before": "0.1.13+1.0.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cargo-util",
+      "before": "0.2.27",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cbc",
+      "before": "0.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cfg-if",
+      "before": "1.0.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/charset",
+      "before": "0.1.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cipher",
+      "before": "0.4.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/clap",
+      "before": "4.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/clap_builder",
+      "before": "4.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/clap_complete",
+      "before": "4.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/clap_complete_command",
+      "before": "0.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/clap_complete_nushell",
+      "before": "4.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/clap_lex",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/colorchoice",
+      "before": "1.0.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/concurrent-queue",
+      "before": "2.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/configparser",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/console",
+      "before": "0.16.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/const-oid",
+      "before": "0.9.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/const-random",
+      "before": "0.1.18",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cpufeatures",
+      "before": "0.2.17",
+      "after": null
+    },
+    {
+      "package": "rustbinary/crc32fast",
+      "before": "1.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/crossbeam-channel",
+      "before": "0.5.15",
+      "after": null
+    },
+    {
+      "package": "rustbinary/crossbeam-deque",
+      "before": "0.8.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/crossbeam-epoch",
+      "before": "0.9.18",
+      "after": null
+    },
+    {
+      "package": "rustbinary/crossbeam-utils",
+      "before": "0.8.21",
+      "after": null
+    },
+    {
+      "package": "rustbinary/crypto-common",
+      "before": "0.1.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/csv",
+      "before": "1.4.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/csv-core",
+      "before": "0.1.13",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ctrlc",
+      "before": "3.5.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cyclonedx-bom",
+      "before": "0.8.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/cyclonedx-bom-macros",
+      "before": "0.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dashmap",
+      "before": "6.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/data-encoding",
+      "before": "2.10.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/deadpool",
+      "before": "0.12.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/deadpool-runtime",
+      "before": "0.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/der",
+      "before": "0.7.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/deranged",
+      "before": "0.5.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/difflib",
+      "before": "0.4.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/digest",
+      "before": "0.10.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dirs",
+      "before": "6.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dirs-sys",
+      "before": "0.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/diskus",
+      "before": "0.9.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/displaydoc",
+      "before": "0.2.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dlv-list",
+      "before": "0.5.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/doc-comment",
+      "before": "0.3.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dotenvy",
+      "before": "0.15.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dunce",
+      "before": "1.0.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/dyn-clone",
+      "before": "1.0.20",
+      "after": null
+    },
+    {
+      "package": "rustbinary/either",
+      "before": "1.15.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/encoding_rs",
+      "before": "0.8.35",
+      "after": null
+    },
+    {
+      "package": "rustbinary/encoding_rs_io",
+      "before": "0.1.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/endi",
+      "before": "1.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/enumflags2",
+      "before": "0.7.12",
+      "after": null
+    },
+    {
+      "package": "rustbinary/equivalent",
+      "before": "1.0.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/erased-serde",
+      "before": "0.4.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/errno",
+      "before": "0.3.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/etcetera",
+      "before": "0.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/event-listener",
+      "before": "5.4.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/event-listener-strategy",
+      "before": "0.5.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/fastrand",
+      "before": "2.3.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/filetime",
+      "before": "0.2.27",
+      "after": null
+    },
+    {
+      "package": "rustbinary/fixedbitset",
+      "before": "0.5.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/flate2",
+      "before": "1.1.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/float-cmp",
+      "before": "0.10.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/fluent-uri",
+      "before": "0.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/fnv",
+      "before": "1.0.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/foldhash",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/form_urlencoded",
+      "before": "1.2.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/fs-err",
+      "before": "3.3.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-channel",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-core",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-executor",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-io",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-lite",
+      "before": "2.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-sink",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-task",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/futures-util",
+      "before": "0.3.32",
+      "after": null
+    },
+    {
+      "package": "rustbinary/generic-array",
+      "before": "0.14.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/getrandom",
+      "before": "0.4.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/glob",
+      "before": "0.3.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/globset",
+      "before": "0.4.18",
+      "after": null
+    },
+    {
+      "package": "rustbinary/globwalk",
+      "before": "0.9.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/goblin",
+      "before": "0.10.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/h2",
+      "before": "0.4.13",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hashbrown",
+      "before": "0.16.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hex",
+      "before": "0.4.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hkdf",
+      "before": "0.12.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hmac",
+      "before": "0.12.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/html-escape",
+      "before": "0.2.13",
+      "after": null
+    },
+    {
+      "package": "rustbinary/http",
+      "before": "1.4.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/http-body",
+      "before": "1.0.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/http-body-util",
+      "before": "0.1.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/http-content-range",
+      "before": "0.2.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/httparse",
+      "before": "1.10.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/httpdate",
+      "before": "1.0.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hyper",
+      "before": "1.8.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hyper-rustls",
+      "before": "0.27.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/hyper-util",
+      "before": "0.1.20",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_collections",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_locale_core",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_normalizer",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_normalizer_data",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_properties",
+      "before": "2.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_properties_data",
+      "before": "2.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/icu_provider",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/idna",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/idna_adapter",
+      "before": "1.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ignore",
+      "before": "0.4.25",
+      "after": null
+    },
+    {
+      "package": "rustbinary/indexmap",
+      "before": "2.13.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/indicatif",
+      "before": "0.18.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/indoc",
+      "before": "2.0.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/inout",
+      "before": "0.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/insta",
+      "before": "1.46.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ipnet",
+      "before": "2.12.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/iri-string",
+      "before": "0.7.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/is-docker",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/is-wsl",
+      "before": "0.4.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/is_ci",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/is_terminal_polyfill",
+      "before": "1.70.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/itertools",
+      "before": "0.14.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/itoa",
+      "before": "1.0.17",
+      "after": null
+    },
+    {
+      "package": "rustbinary/jiff",
+      "before": "0.2.23",
+      "after": null
+    },
+    {
+      "package": "rustbinary/jobserver",
+      "before": "0.1.34",
+      "after": null
+    },
+    {
+      "package": "rustbinary/jsonwebtoken",
+      "before": "10.3.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/lazy_static",
+      "before": "1.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/libbz2-rs-sys",
+      "before": "0.2.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/libc",
+      "before": "0.2.183",
+      "after": null
+    },
+    {
+      "package": "rustbinary/libm",
+      "before": "0.2.16",
+      "after": null
+    },
+    {
+      "package": "rustbinary/linux-raw-sys",
+      "before": "0.12.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/litemap",
+      "before": "0.8.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/lock_api",
+      "before": "0.4.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/log",
+      "before": "0.4.29",
+      "after": null
+    },
+    {
+      "package": "rustbinary/lru-slab",
+      "before": "0.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/lzma-rust2",
+      "before": "0.16.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/lzma-sys",
+      "before": "0.1.20",
+      "after": null
+    },
+    {
+      "package": "rustbinary/mailparse",
+      "before": "0.16.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/matchers",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/md-5",
+      "before": "0.10.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/memchr",
+      "before": "2.8.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/memmap2",
+      "before": "0.9.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/miette",
+      "before": "7.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/mime",
+      "before": "0.3.17",
+      "after": null
+    },
+    {
+      "package": "rustbinary/mime_guess",
+      "before": "2.0.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/miniz_oxide",
+      "before": "0.8.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/mio",
+      "before": "1.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/munge",
+      "before": "0.4.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/nanoid",
+      "before": "0.4.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/nix",
+      "before": "0.31.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/normalize-line-endings",
+      "before": "0.3.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/nu-ansi-term",
+      "before": "0.50.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num",
+      "before": "0.4.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-bigint",
+      "before": "0.4.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-bigint-dig",
+      "before": "0.8.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-complex",
+      "before": "0.4.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-conv",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-integer",
+      "before": "0.1.46",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-iter",
+      "before": "0.1.45",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-rational",
+      "before": "0.4.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num-traits",
+      "before": "0.2.19",
+      "after": null
+    },
+    {
+      "package": "rustbinary/num_cpus",
+      "before": "1.17.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/once_cell",
+      "before": "1.21.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/open",
+      "before": "5.3.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/openssl-probe",
+      "before": "0.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/option-ext",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ordered-float",
+      "before": "4.6.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ordered-multimap",
+      "before": "0.7.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ordered-stream",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/os_str_bytes",
+      "before": "6.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/owo-colors",
+      "before": "4.3.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/parking",
+      "before": "2.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/parking_lot",
+      "before": "0.12.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/parking_lot_core",
+      "before": "0.9.12",
+      "after": null
+    },
+    {
+      "package": "rustbinary/path-slash",
+      "before": "0.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pathdiff",
+      "before": "0.2.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pbkdf2",
+      "before": "0.12.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pem",
+      "before": "3.0.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pem-rfc7468",
+      "before": "0.7.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/percent-encoding",
+      "before": "2.3.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pest",
+      "before": "2.8.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pest_derive",
+      "before": "2.8.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pest_generator",
+      "before": "2.8.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pest_meta",
+      "before": "2.8.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/petgraph",
+      "before": "0.8.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pin-project",
+      "before": "1.1.11",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pin-project-lite",
+      "before": "0.2.17",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pin-utils",
+      "before": "0.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pkcs1",
+      "before": "0.7.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pkcs5",
+      "before": "0.7.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/pkcs8",
+      "before": "0.10.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/plain",
+      "before": "0.2.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/portable-atomic",
+      "before": "1.13.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/potential_utf",
+      "before": "0.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/powerfmt",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ppv-lite86",
+      "before": "0.2.21",
+      "after": null
+    },
+    {
+      "package": "rustbinary/predicates",
+      "before": "3.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/predicates-core",
+      "before": "1.0.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/predicates-tree",
+      "before": "1.0.13",
+      "after": null
+    },
+    {
+      "package": "rustbinary/priority-queue",
+      "before": "2.7.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/proc-macro-crate",
+      "before": "3.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/proc-macro2",
+      "before": "1.0.106",
+      "after": null
+    },
+    {
+      "package": "rustbinary/procfs",
+      "before": "0.18.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/procfs-core",
+      "before": "0.18.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ptr_meta",
+      "before": "0.3.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/purl",
+      "before": "0.1.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/quick-xml",
+      "before": "0.39.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/quinn",
+      "before": "0.11.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/quinn-proto",
+      "before": "0.11.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/quinn-udp",
+      "before": "0.5.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/quote",
+      "before": "1.0.45",
+      "after": null
+    },
+    {
+      "package": "rustbinary/quoted_printable",
+      "before": "0.5.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rancor",
+      "before": "0.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rand",
+      "before": "0.9.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rand_chacha",
+      "before": "0.9.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rand_core",
+      "before": "0.9.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rayon",
+      "before": "1.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rayon-core",
+      "before": "1.13.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ref-cast",
+      "before": "1.0.25",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reflink-copy",
+      "before": "0.1.29",
+      "after": null
+    },
+    {
+      "package": "rustbinary/regex",
+      "before": "1.12.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/regex-automata",
+      "before": "0.4.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/regex-syntax",
+      "before": "0.8.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rend",
+      "before": "0.5.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign",
+      "before": "0.20.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign-aws-v4",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign-command-execute-tokio",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign-core",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign-file-read-tokio",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign-google",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqsign-http-send-reqwest",
+      "before": "4.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/reqwest",
+      "before": "0.13.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/retry-policies",
+      "before": "0.5.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ring",
+      "before": "0.17.14",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rkyv",
+      "before": "0.8.15",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rmp",
+      "before": "0.8.15",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rmp-serde",
+      "before": "1.3.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rsa",
+      "before": "0.9.10",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rust-ini",
+      "before": "0.21.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rust-netrc",
+      "before": "0.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustc-hash",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustix",
+      "before": "1.1.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustls",
+      "before": "0.23.37",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustls-native-certs",
+      "before": "0.8.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustls-pki-types",
+      "before": "1.14.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustls-platform-verifier",
+      "before": "0.6.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/rustls-webpki",
+      "before": "0.103.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ryu",
+      "before": "1.0.23",
+      "after": null
+    },
+    {
+      "package": "rustbinary/salsa20",
+      "before": "0.10.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/same-file",
+      "before": "1.0.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/schemars",
+      "before": "1.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/scopeguard",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/scroll",
+      "before": "0.13.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/scrypt",
+      "before": "0.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/seahash",
+      "before": "4.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/secrecy",
+      "before": "0.10.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/secret-service",
+      "before": "5.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde",
+      "before": "1.0.228",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde-untagged",
+      "before": "0.1.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde_core",
+      "before": "1.0.228",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde_json",
+      "before": "1.0.149",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde_repr",
+      "before": "0.1.20",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde_spanned",
+      "before": "1.0.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/serde_urlencoded",
+      "before": "0.7.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/sha1",
+      "before": "0.10.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/sha2",
+      "before": "0.10.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/sharded-slab",
+      "before": "0.1.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/shell-escape",
+      "before": "0.1.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/shellexpand",
+      "before": "3.1.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/signal-hook-registry",
+      "before": "1.4.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/signature",
+      "before": "2.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/simd-adler32",
+      "before": "0.3.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/simdutf8",
+      "before": "0.1.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/similar",
+      "before": "2.7.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/simple_asn1",
+      "before": "0.6.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/slab",
+      "before": "0.4.12",
+      "after": null
+    },
+    {
+      "package": "rustbinary/smallvec",
+      "before": "1.15.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/smawk",
+      "before": "0.3.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/socket2",
+      "before": "0.6.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/spdx",
+      "before": "0.13.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/spin",
+      "before": "0.9.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/spki",
+      "before": "0.7.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/stable_deref_trait",
+      "before": "1.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/strsim",
+      "before": "0.11.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/strum",
+      "before": "0.26.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/subtle",
+      "before": "2.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/supports-color",
+      "before": "3.0.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/supports-hyperlinks",
+      "before": "3.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/supports-unicode",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/syn",
+      "before": "2.0.117",
+      "after": null
+    },
+    {
+      "package": "rustbinary/sync_wrapper",
+      "before": "1.0.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/synstructure",
+      "before": "0.13.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tar",
+      "before": "0.4.45",
+      "after": null
+    },
+    {
+      "package": "rustbinary/target-lexicon",
+      "before": "0.13.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/temp-env",
+      "before": "0.3.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tempfile",
+      "before": "3.27.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/terminal_size",
+      "before": "0.4.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/termtree",
+      "before": "0.5.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/textwrap",
+      "before": "0.16.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/thiserror",
+      "before": "2.0.18",
+      "after": null
+    },
+    {
+      "package": "rustbinary/thread_local",
+      "before": "1.1.9",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tikv-jemalloc-sys",
+      "before": "0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tikv-jemallocator",
+      "before": "0.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/time",
+      "before": "0.3.47",
+      "after": null
+    },
+    {
+      "package": "rustbinary/time-core",
+      "before": "0.1.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tinystr",
+      "before": "0.8.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tinyvec",
+      "before": "1.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tinyvec_macros",
+      "before": "0.1.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tokio",
+      "before": "1.50.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tokio-rustls",
+      "before": "0.26.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tokio-stream",
+      "before": "0.1.18",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tokio-util",
+      "before": "0.7.18",
+      "after": null
+    },
+    {
+      "package": "rustbinary/toml",
+      "before": "0.9.10+spec-1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/toml_datetime",
+      "before": "1.0.0+spec-1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/toml_edit",
+      "before": "0.25.4+spec-1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/toml_parser",
+      "before": "1.0.9+spec-1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/toml_writer",
+      "before": "1.0.6+spec-1.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tower",
+      "before": "0.5.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tower-http",
+      "before": "0.6.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tower-layer",
+      "before": "0.3.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tower-service",
+      "before": "0.3.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing",
+      "before": "0.1.44",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing-attributes",
+      "before": "0.1.31",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing-core",
+      "before": "0.1.36",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing-log",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing-serde",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing-subscriber",
+      "before": "0.3.23",
+      "after": null
+    },
+    {
+      "package": "rustbinary/tracing-tree",
+      "before": "0.4.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/try-lock",
+      "before": "0.2.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/typed-path",
+      "before": "0.12.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/typeid",
+      "before": "1.0.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/typenum",
+      "before": "1.19.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/ucd-trie",
+      "before": "0.1.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/unicase",
+      "before": "2.9.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/unicode-ident",
+      "before": "1.0.24",
+      "after": null
+    },
+    {
+      "package": "rustbinary/unicode-linebreak",
+      "before": "0.1.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/unicode-width",
+      "before": "0.2.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/unit-prefix",
+      "before": "0.5.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/unscanny",
+      "before": "0.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/untrusted",
+      "before": "0.9.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/url",
+      "before": "2.5.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/utf8-width",
+      "before": "0.1.8",
+      "after": null
+    },
+    {
+      "package": "rustbinary/utf8_iter",
+      "before": "1.0.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/utf8parse",
+      "before": "0.2.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uuid",
+      "before": "1.22.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv",
+      "before": "0.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-audit",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-auth",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-bin-install",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-build-backend",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-build-frontend",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-cache",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-cache-info",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-cache-key",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-cli",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-client",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-configuration",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-console",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-dirs",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-dispatch",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-distribution",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-distribution-filename",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-distribution-types",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-extract",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-flags",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-fs",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-git",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-git-types",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-globfilter",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-install-wheel",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-installer",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-keyring",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-logging",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-metadata",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-normalize",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-once-map",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-options-metadata",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-pep440",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-pep508",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-performance-memory-allocator",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-platform",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-platform-tags",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-preview",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-publish",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-pypi-types",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-python",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-redacted",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-requirements",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-requirements-txt",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-resolver",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-scripts",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-settings",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-shell",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-small-str",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-state",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-static",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-test",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-tool",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-torch",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-trampoline-builder",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-types",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-unix",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-version",
+      "before": "0.11.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-virtualenv",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-warnings",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/uv-workspace",
+      "before": "0.0.33",
+      "after": null
+    },
+    {
+      "package": "rustbinary/wait-timeout",
+      "before": "0.2.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/walkdir",
+      "before": "2.5.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/want",
+      "before": "0.3.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/webpki-root-certs",
+      "before": "1.0.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/which",
+      "before": "8.0.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/winnow",
+      "before": "0.7.15",
+      "after": null
+    },
+    {
+      "package": "rustbinary/wiremock",
+      "before": "0.6.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/writeable",
+      "before": "0.6.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/xattr",
+      "before": "1.6.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/xml-rs",
+      "before": "0.8.28",
+      "after": null
+    },
+    {
+      "package": "rustbinary/xz2",
+      "before": "0.1.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/yoke",
+      "before": "0.8.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/yoke-derive",
+      "before": "0.8.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zbus",
+      "before": "5.14.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zbus_macros",
+      "before": "5.14.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zbus_names",
+      "before": "4.3.1",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerocopy",
+      "before": "0.8.42",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerocopy-derive",
+      "before": "0.8.42",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerofrom",
+      "before": "0.1.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerofrom-derive",
+      "before": "0.1.6",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zeroize",
+      "before": "1.8.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerotrie",
+      "before": "0.2.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerovec",
+      "before": "0.11.5",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zerovec-derive",
+      "before": "0.11.2",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zip",
+      "before": "8.1.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zlib-rs",
+      "before": "0.6.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zmij",
+      "before": "1.0.21",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zopfli",
+      "before": "0.8.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zstd",
+      "before": "0.13.3",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zstd-safe",
+      "before": "7.2.4",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zstd-sys",
+      "before": "2.0.16+zstd.1.5.7",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zvariant",
+      "before": "5.10.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zvariant_derive",
+      "before": "5.10.0",
+      "after": null
+    },
+    {
+      "package": "rustbinary/zvariant_utils",
+      "before": "3.3.0",
+      "after": null
+    }
+  ],
+  "vector": [
+    {
+      "package": "cargo/actix-files",
+      "before": "0.7.0",
+      "after": "0.7.4"
+    },
+    {
+      "package": "cargo/actix-http",
+      "before": "3.13.3",
+      "after": "3.21.0"
+    },
+    {
+      "package": "cargo/actix-multipart",
+      "before": "0.8.2",
+      "after": "0.8.8"
+    },
+    {
+      "package": "cargo/actix-multipart-derive",
+      "before": "0.8.0",
+      "after": "0.8.2"
+    },
+    {
+      "package": "cargo/actix-web",
+      "before": "4.15.0",
+      "after": "4.19.0"
+    },
+    {
+      "package": "cargo/actix-web-codegen",
+      "before": "4.3.0",
+      "after": "4.5.0"
+    },
+    {
+      "package": "cargo/alloc-no-stdlib",
+      "before": "2.0.4",
+      "after": "3.0.0"
+    },
+    {
+      "package": "cargo/alloc-stdlib",
+      "before": "0.2.2",
+      "after": "0.3.0"
+    },
+    {
+      "package": "cargo/arc-swap",
+      "before": "1.9.2",
+      "after": "1.9.5"
+    },
+    {
+      "package": "cargo/bincode",
+      "before": "2.0.1",
+      "after": "1.3.3"
+    },
+    {
+      "package": "cargo/bincode_derive",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "cargo/brotli",
+      "before": "8.0.2",
+      "after": "9.1.1"
+    },
+    {
+      "package": "cargo/brotli-decompressor",
+      "before": "5.0.0",
+      "after": "6.3.1"
+    },
+    {
+      "package": "cargo/cobs",
+      "before": null,
+      "after": "0.3.0"
+    },
+    {
+      "package": "cargo/config",
+      "before": "0.15.25",
+      "after": "0.15.27"
+    },
+    {
+      "package": "cargo/constant_time_eq",
+      "before": "0.6.0",
+      "after": "0.6.1"
+    },
+    {
+      "package": "cargo/crc32c",
+      "before": "0.6.8",
+      "after": "0.6.9"
+    },
+    {
+      "package": "cargo/daachorse",
+      "before": "1.0.0",
+      "after": "5.1.0"
+    },
+    {
+      "package": "cargo/dial9",
+      "before": "0.5.1",
+      "after": "0.5.8"
+    },
+    {
+      "package": "cargo/dial9-core",
+      "before": "0.5.1",
+      "after": "0.5.7"
+    },
+    {
+      "package": "cargo/dial9-macro",
+      "before": "0.5.0",
+      "after": "0.5.1"
+    },
+    {
+      "package": "cargo/dial9-metrique",
+      "before": "0.5.1",
+      "after": "0.5.7"
+    },
+    {
+      "package": "cargo/dial9-perf-self-profile",
+      "before": "0.5.1",
+      "after": "0.5.7"
+    },
+    {
+      "package": "cargo/dial9-tokio-telemetry",
+      "before": "0.5.1",
+      "after": "0.5.8"
+    },
+    {
+      "package": "cargo/dial9-trace-format",
+      "before": "0.5.0",
+      "after": "0.5.4"
+    },
+    {
+      "package": "cargo/dial9-trace-format-derive",
+      "before": "0.5.0",
+      "after": "0.5.4"
+    },
+    {
+      "package": "cargo/embedded-io",
+      "before": null,
+      "after": "0.6.1"
+    },
+    {
+      "package": "cargo/fearless_simd",
+      "before": null,
+      "after": "1.2.0"
+    },
+    {
+      "package": "cargo/fearless_simd_macros",
+      "before": null,
+      "after": "0.1.0"
+    },
+    {
+      "package": "cargo/fixedbitset",
+      "before": "0.4.2",
+      "after": "0.5.7"
+    },
+    {
+      "package": "cargo/flate2",
+      "before": "1.1.10",
+      "after": "1.1.11"
+    },
+    {
+      "package": "cargo/fs-err",
+      "before": "3.3.1",
+      "after": "3.3.2"
+    },
+    {
+      "package": "cargo/hashring",
+      "before": "0.3.6",
+      "after": "0.3.7"
+    },
+    {
+      "package": "cargo/http-range",
+      "before": "0.1.5",
+      "after": "0.1.6"
+    },
+    {
+      "package": "cargo/io-uring",
+      "before": "0.7.15",
+      "after": "0.7.16"
+    },
+    {
+      "package": "cargo/jsonwebtoken",
+      "before": "11.0.0",
+      "after": "11.1.0"
+    },
+    {
+      "package": "cargo/libc",
+      "before": "0.2.186",
+      "after": "0.2.191"
+    },
+    {
+      "package": "cargo/lock_api",
+      "before": "0.4.14",
+      "after": "0.5.0"
+    },
+    {
+      "package": "cargo/log",
+      "before": "0.4.34",
+      "after": "0.4.35"
+    },
+    {
+      "package": "cargo/memmap2",
+      "before": "0.9.11",
+      "after": "0.9.12"
+    },
+    {
+      "package": "cargo/object",
+      "before": "0.39.1",
+      "after": "0.40.0"
+    },
+    {
+      "package": "cargo/ordered-float",
+      "before": "5.5.0",
+      "after": "5.5.1"
+    },
+    {
+      "package": "cargo/parking_lot",
+      "before": "0.12.5",
+      "after": "0.13.0"
+    },
+    {
+      "package": "cargo/petgraph",
+      "before": "0.6.5",
+      "after": "0.8.3"
+    },
+    {
+      "package": "cargo/postcard",
+      "before": null,
+      "after": "1.1.3"
+    },
+    {
+      "package": "cargo/pyo3",
+      "before": "0.29.3",
+      "after": "0.30.1"
+    },
+    {
+      "package": "cargo/pyo3-ffi",
+      "before": "0.29.3",
+      "after": "0.30.1"
+    },
+    {
+      "package": "cargo/pyo3-macros",
+      "before": "0.29.3",
+      "after": "0.30.1"
+    },
+    {
+      "package": "cargo/pyo3-macros-backend",
+      "before": "0.29.3",
+      "after": "0.30.1"
+    },
+    {
+      "package": "cargo/pyroscope",
+      "before": "2.1.1",
+      "after": "2.1.5"
+    },
+    {
+      "package": "cargo/qdrant-rust-stemmers",
+      "before": "1.2.2",
+      "after": "1.2.3"
+    },
+    {
+      "package": "cargo/redox_syscall",
+      "before": "0.7.3",
+      "after": "0.9.5"
+    },
+    {
+      "package": "cargo/roaring",
+      "before": "0.11.5",
+      "after": "0.12.0"
+    },
+    {
+      "package": "cargo/rustix",
+      "before": "1.1.5",
+      "after": "1.1.6"
+    },
+    {
+      "package": "cargo/rustls",
+      "before": "0.23.45",
+      "after": "0.23.46"
+    },
+    {
+      "package": "cargo/ruzstd",
+      "before": "0.8.3",
+      "after": "0.9.1"
+    },
+    {
+      "package": "cargo/serde_json",
+      "before": "1.0.151",
+      "after": "1.0.154"
+    },
+    {
+      "package": "cargo/serde_with",
+      "before": "3.23.0",
+      "after": "3.24.0"
+    },
+    {
+      "package": "cargo/serde_with_macros",
+      "before": "3.23.0",
+      "after": "3.24.0"
+    },
+    {
+      "package": "cargo/sha2",
+      "before": "0.11.0",
+      "after": "0.11.1"
+    },
+    {
+      "package": "cargo/smallvec",
+      "before": "1.16.2",
+      "after": "1.16.5"
+    },
+    {
+      "package": "cargo/syn",
+      "before": "3.0.6",
+      "after": "3.0.10"
+    },
+    {
+      "package": "cargo/sysinfo",
+      "before": "0.39.6",
+      "after": "0.40.1"
+    },
+    {
+      "package": "cargo/tokio",
+      "before": "1.53.1",
+      "after": "1.54.1"
+    },
+    {
+      "package": "cargo/tokio-util",
+      "before": "0.7.19",
+      "after": "0.7.20"
+    },
+    {
+      "package": "cargo/uniffi_build",
+      "before": "0.32.2",
+      "after": null
+    },
+    {
+      "package": "cargo/unty",
+      "before": "0.0.4",
+      "after": null
+    },
+    {
+      "package": "cargo/uuid",
+      "before": "1.26.1",
+      "after": "1.29.2"
+    },
+    {
+      "package": "cargo/vaporetto",
+      "before": "0.6.5",
+      "after": "0.7.0"
+    },
+    {
+      "package": "cargo/virtue",
+      "before": "0.0.18",
+      "after": null
+    },
+    {
+      "package": "cargo/xxhash-rust",
+      "before": "0.8.15",
+      "after": "0.8.19"
+    },
+    {
+      "package": "cargo/zerocopy",
+      "before": "0.8.59",
+      "after": "0.8.63"
+    },
+    {
+      "package": "cargo/zerocopy-derive",
+      "before": "0.8.59",
+      "after": "0.8.63"
+    },
+    {
+      "package": "cargo/zstd",
+      "before": "0.13.3",
+      "after": "0.14.3"
+    },
+    {
+      "package": "cargo/zstd-safe",
+      "before": "7.2.4",
+      "after": "8.2.0"
+    },
+    {
+      "package": "cargo/zstd-sys",
+      "before": "2.0.16+zstd.1.5.7",
+      "after": "2.1.2+zstd.1.5.7"
+    },
+    {
+      "package": "debian/apt",
+      "before": "3.0.3",
+      "after": "3.0.4"
+    },
+    {
+      "package": "debian/libapt-pkg7.0",
+      "before": "3.0.3",
+      "after": "3.0.4"
+    },
+    {
+      "package": "debian/tzdata",
+      "before": "2026c",
+      "after": "2026f"
+    },
+    {
+      "package": "node-pkg/@adobe/css-tools",
+      "before": "4.4.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@ampproject/remapping",
+      "before": "2.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/code-frame",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/compat-data",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/core",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/generator",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-compilation-targets",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-globals",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-module-imports",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-module-transforms",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-plugin-utils",
+      "before": "7.27.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-string-parser",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-validator-identifier",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helper-validator-option",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/helpers",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/parser",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/plugin-transform-react-jsx-self",
+      "before": "7.27.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/plugin-transform-react-jsx-source",
+      "before": "7.27.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/runtime",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/template",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/traverse",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@babel/types",
+      "before": "7.29.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/babel-plugin",
+      "before": "11.13.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/cache",
+      "before": "11.14.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/css",
+      "before": "11.13.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/hash",
+      "before": "0.9.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/is-prop-valid",
+      "before": "1.3.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/memoize",
+      "before": "0.9.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/react",
+      "before": "11.14.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/serialize",
+      "before": "1.3.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/sheet",
+      "before": "1.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/styled",
+      "before": "11.14.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/unitless",
+      "before": "0.10.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/use-insertion-effect-with-fallbacks",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/utils",
+      "before": "1.4.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@emotion/weak-memoize",
+      "before": "0.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@isaacs/fs-minipass",
+      "before": "4.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jest/diff-sequences",
+      "before": "30.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jest/expect-utils",
+      "before": "30.5.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jest/get-type",
+      "before": "30.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jest/pattern",
+      "before": "30.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jest/schemas",
+      "before": "30.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jest/types",
+      "before": "30.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jridgewell/gen-mapping",
+      "before": "0.3.12",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@jridgewell/remapping",
+      "before": "2.3.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@kurkle/color",
+      "before": "0.3.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mdx-js/mdx",
+      "before": "2.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mdx-js/react",
+      "before": "2.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mdx-js/rollup",
+      "before": "2.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@monaco-editor/loader",
+      "before": "1.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@monaco-editor/react",
+      "before": "4.7.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/core-downloads-tracker",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/icons-material",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/material",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/private-theming",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/styled-engine",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/system",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/types",
+      "before": "7.4.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/utils",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/x-data-grid",
+      "before": "7.29.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@mui/x-internals",
+      "before": "7.29.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@parcel/watcher",
+      "before": "2.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@parcel/watcher-linux-x64-glibc",
+      "before": "2.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@parcel/watcher-linux-x64-musl",
+      "before": "2.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@popperjs/core",
+      "before": "2.11.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@qdrant/graph-layout-wasm",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@qdrant/js-client-rest",
+      "before": "1.15.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@qdrant/openapi-typescript-fetch",
+      "before": "1.2.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@rolldown/pluginutils",
+      "before": "1.0.0-beta.19",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@rollup/pluginutils",
+      "before": "5.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@sevinf/maybe",
+      "before": "0.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@sinclair/typebox",
+      "before": "0.34.37",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-add-jsx-attribute",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-remove-jsx-attribute",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-remove-jsx-empty-expression",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-replace-jsx-attribute-value",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-svg-dynamic-title",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-svg-em-dimensions",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-transform-react-native-svg",
+      "before": "8.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-plugin-transform-svg-component",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/babel-preset",
+      "before": "8.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/core",
+      "before": "8.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/hast-util-to-babel-ast",
+      "before": "8.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@svgr/plugin-jsx",
+      "before": "8.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@tailwindcss/cli",
+      "before": "4.1.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@tailwindcss/node",
+      "before": "4.1.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@tailwindcss/oxide",
+      "before": "4.1.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@tailwindcss/oxide-linux-x64-gnu",
+      "before": "4.1.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@tailwindcss/oxide-linux-x64-musl",
+      "before": "4.1.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@testing-library/dom",
+      "before": "10.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@testing-library/jest-dom",
+      "before": "5.17.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@testing-library/react",
+      "before": "16.3.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@testing-library/user-event",
+      "before": "13.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@transloadit/prettier-bytes",
+      "before": "0.3.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@tweenjs/tween.js",
+      "before": "25.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/acorn",
+      "before": "4.0.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/aria-query",
+      "before": "5.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/babel__core",
+      "before": "7.20.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/babel__generator",
+      "before": "7.27.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/babel__template",
+      "before": "7.4.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/babel__traverse",
+      "before": "7.20.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/debug",
+      "before": "4.1.12",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/estree-jsx",
+      "before": "1.0.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/hast",
+      "before": "3.0.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/istanbul-lib-coverage",
+      "before": "2.0.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/istanbul-lib-report",
+      "before": "3.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/istanbul-reports",
+      "before": "3.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/jest",
+      "before": "30.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/mdast",
+      "before": "3.0.15",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/mdx",
+      "before": "2.0.13",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/ms",
+      "before": "2.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/parse-json",
+      "before": "4.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/prismjs",
+      "before": "1.26.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/prop-types",
+      "before": "15.7.15",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/react",
+      "before": "18.3.23",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/react-transition-group",
+      "before": "4.4.12",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/retry",
+      "before": "0.12.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/stack-utils",
+      "before": "2.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/testing-library__jest-dom",
+      "before": "5.14.9",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/unist",
+      "before": "3.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/yargs",
+      "before": "17.0.35",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@types/yargs-parser",
+      "before": "21.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uiw/react-json-view",
+      "before": "2.0.0-alpha.43",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/companion-client",
+      "before": "4.4.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/components",
+      "before": "0.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/core",
+      "before": "4.4.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/dashboard",
+      "before": "4.3.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/drag-drop",
+      "before": "4.1.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/informer",
+      "before": "4.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/progress-bar",
+      "before": "4.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/provider-views",
+      "before": "4.4.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/react",
+      "before": "4.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/status-bar",
+      "before": "4.1.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/store-default",
+      "before": "4.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/thumbnail-generator",
+      "before": "4.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/utils",
+      "before": "6.1.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@uppy/xhr-upload",
+      "before": "4.3.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@vitejs/plugin-react",
+      "before": "4.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/@webcam/core",
+      "before": "1.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/accessor-fn",
+      "before": "1.5.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/agent-base",
+      "before": "6.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/ansi-styles",
+      "before": "5.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/aria-query",
+      "before": "5.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/astring",
+      "before": "1.9.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/asynckit",
+      "before": "0.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/autocomplete-openapi",
+      "before": "0.1.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/axios",
+      "before": "1.20.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/babel-plugin-macros",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/bail",
+      "before": "2.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/baseline-browser-mapping",
+      "before": "2.11.20",
+      "after": null
+    },
+    {
+      "package": "node-pkg/bath-es5",
+      "before": "3.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/bezier-js",
+      "before": "6.1.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/browserslist",
+      "before": "4.28.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/camelcase",
+      "before": "6.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/caniuse-lite",
+      "before": "1.0.30001810",
+      "after": null
+    },
+    {
+      "package": "node-pkg/canvas-color-tracker",
+      "before": "1.3.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/ccount",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/chalk",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/character-entities",
+      "before": "2.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/character-entities-html4",
+      "before": "2.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/character-entities-legacy",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/character-reference-invalid",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/chart.js",
+      "before": "4.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/chownr",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/chroma-js",
+      "before": "2.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/ci-info",
+      "before": "4.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/classnames",
+      "before": "2.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/clsx",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/combined-stream",
+      "before": "1.0.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/comma-separated-tokens",
+      "before": "2.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/convert-source-map",
+      "before": "2.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/cookie-es",
+      "before": "3.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/cosmiconfig",
+      "before": "8.3.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/create-collection-form",
+      "before": "0.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/css.escape",
+      "before": "1.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/csstype",
+      "before": "3.1.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-array",
+      "before": "3.2.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-binarytree",
+      "before": "1.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-color",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-dispatch",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-drag",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-ease",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-force-3d",
+      "before": "3.0.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-format",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-interpolate",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-octree",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-quadtree",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-scale",
+      "before": "4.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-scale-chromatic",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-selection",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-time",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-time-format",
+      "before": "4.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-timer",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-transition",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/d3-zoom",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/decode-named-character-reference",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/delayed-stream",
+      "before": "1.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/dequal",
+      "before": "2.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/dereference-json-schema",
+      "before": "0.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/diff",
+      "before": "9.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/dom-accessibility-api",
+      "before": "0.5.16",
+      "after": null
+    },
+    {
+      "package": "node-pkg/dom-helpers",
+      "before": "5.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/dot-case",
+      "before": "3.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/electron-to-chromium",
+      "before": "1.5.420",
+      "after": null
+    },
+    {
+      "package": "node-pkg/enhanced-resolve",
+      "before": "5.18.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/entities",
+      "before": "4.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/error-ex",
+      "before": "1.3.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/escape-string-regexp",
+      "before": "2.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/estree-util-attach-comments",
+      "before": "2.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/estree-util-build-jsx",
+      "before": "2.2.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/estree-util-is-identifier-name",
+      "before": "2.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/estree-util-to-js",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/estree-util-visit",
+      "before": "1.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/estree-walker",
+      "before": "2.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/eventemitter3",
+      "before": "5.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/exifr",
+      "before": "7.1.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/expect",
+      "before": "30.5.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/extend",
+      "before": "3.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/find-root",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/float-tooltip",
+      "before": "1.7.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/follow-redirects",
+      "before": "1.16.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/force-graph",
+      "before": "1.50.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/form-data",
+      "before": "4.0.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/gensync",
+      "before": "1.0.0-beta.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/goober",
+      "before": "2.1.16",
+      "after": null
+    },
+    {
+      "package": "node-pkg/graceful-fs",
+      "before": "4.2.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/hast-util-parse-selector",
+      "before": "4.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/hast-util-to-estree",
+      "before": "2.3.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/hast-util-whitespace",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/hastscript",
+      "before": "9.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/hoist-non-react-statics",
+      "before": "3.3.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/https-proxy-agent",
+      "before": "5.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/indent-string",
+      "before": "4.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/index-array-by",
+      "before": "1.4.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/inline-style-parser",
+      "before": "0.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/internmap",
+      "before": "2.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-alphabetical",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-alphanumerical",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-arrayish",
+      "before": "0.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-buffer",
+      "before": "2.0.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-decimal",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-hexadecimal",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-network-error",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-plain-obj",
+      "before": "4.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/is-reference",
+      "before": "3.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jest-diff",
+      "before": "30.5.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jest-matcher-utils",
+      "before": "30.5.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jest-message-util",
+      "before": "30.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jest-mock",
+      "before": "30.5.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jest-regex-util",
+      "before": "30.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jest-util",
+      "before": "30.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jose",
+      "before": "6.1.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jsesc",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/json-parse-even-better-errors",
+      "before": "2.3.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/json5",
+      "before": "2.2.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jsonc-parser",
+      "before": "3.3.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/jtd",
+      "before": "0.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/kapsule",
+      "before": "1.16.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/kleur",
+      "before": "4.1.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lines-and-columns",
+      "before": "1.2.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lodash",
+      "before": "4.18.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lodash-es",
+      "before": "4.18.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/longest-streak",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lower-case",
+      "before": "2.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lru-cache",
+      "before": "5.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lucide-react",
+      "before": "0.545.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/lz-string",
+      "before": "1.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/magic-string",
+      "before": "0.30.17",
+      "after": null
+    },
+    {
+      "package": "node-pkg/markdown-extensions",
+      "before": "1.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-definitions",
+      "before": "5.1.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-from-markdown",
+      "before": "1.3.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-mdx",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-mdx-expression",
+      "before": "1.3.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-mdx-jsx",
+      "before": "2.1.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-mdxjs-esm",
+      "before": "1.3.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-phrasing",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-to-hast",
+      "before": "12.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-to-markdown",
+      "before": "1.5.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mdast-util-to-string",
+      "before": "3.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/memoize-one",
+      "before": "6.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark",
+      "before": "3.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-core-commonmark",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-extension-mdx-expression",
+      "before": "1.0.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-extension-mdx-jsx",
+      "before": "1.0.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-extension-mdx-md",
+      "before": "1.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-extension-mdxjs",
+      "before": "1.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-extension-mdxjs-esm",
+      "before": "1.0.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-factory-destination",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-factory-label",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-factory-mdx-expression",
+      "before": "1.0.9",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-factory-space",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-factory-title",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-factory-whitespace",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-character",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-chunked",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-classify-character",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-combine-extensions",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-decode-numeric-character-reference",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-decode-string",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-encode",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-events-to-acorn",
+      "before": "1.2.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-html-tag-name",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-normalize-identifier",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-resolve-all",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-sanitize-uri",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-subtokenize",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-symbol",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/micromark-util-types",
+      "before": "1.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mime-db",
+      "before": "1.52.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mime-match",
+      "before": "1.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mime-types",
+      "before": "2.1.35",
+      "after": null
+    },
+    {
+      "package": "node-pkg/min-indent",
+      "before": "1.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/minipass",
+      "before": "7.1.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/minizlib",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/monaco-editor",
+      "before": "0.44.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mri",
+      "before": "1.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/mui-chips-input",
+      "before": "7.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/namespace-emitter",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/nanoid",
+      "before": "5.1.16",
+      "after": null
+    },
+    {
+      "package": "node-pkg/no-case",
+      "before": "3.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/node-addon-api",
+      "before": "7.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/node-releases",
+      "before": "2.0.54",
+      "after": null
+    },
+    {
+      "package": "node-pkg/notistack",
+      "before": "3.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/openapi-client-axios",
+      "before": "7.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/openapi-types",
+      "before": "12.1.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/p-queue",
+      "before": "8.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/p-retry",
+      "before": "6.2.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/p-timeout",
+      "before": "6.1.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/parse-entities",
+      "before": "4.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/parse-json",
+      "before": "5.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/path-type",
+      "before": "4.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/periscopic",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/preact",
+      "before": "10.28.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/pretty-bytes",
+      "before": "6.1.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/pretty-format",
+      "before": "30.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/prism-react-renderer",
+      "before": "2.4.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/prismjs",
+      "before": "1.30.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/property-information",
+      "before": "7.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/proxy-from-env",
+      "before": "2.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/qdrant-web-ui",
+      "before": "0.2.20",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react",
+      "before": "19.2.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-archer",
+      "before": "5.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-compiler-runtime",
+      "before": "1.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-diff-viewer-continued",
+      "before": "4.4.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-dom",
+      "before": "19.2.8",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-fast-compare",
+      "before": "3.2.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-is",
+      "before": "19.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-refresh",
+      "before": "0.17.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-resizable-panels",
+      "before": "3.0.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-router",
+      "before": "8.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-simple-code-editor",
+      "before": "0.13.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/react-transition-group",
+      "before": "4.4.5",
+      "after": null
+    },
+    {
+      "package": "node-pkg/redent",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/refractor",
+      "before": "5.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/remark-mdx",
+      "before": "2.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/remark-parse",
+      "before": "10.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/remark-rehype",
+      "before": "10.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/reselect",
+      "before": "5.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/resize-observer-polyfill",
+      "before": "1.5.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/resolve",
+      "before": "1.22.10",
+      "after": null
+    },
+    {
+      "package": "node-pkg/retry",
+      "before": "0.13.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/sade",
+      "before": "1.8.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/scheduler",
+      "before": "0.27.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/shallow-equal",
+      "before": "3.1.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/slash",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/snake-case",
+      "before": "3.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/source-map",
+      "before": "0.7.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/space-separated-tokens",
+      "before": "2.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/stack-utils",
+      "before": "2.0.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/state-local",
+      "before": "1.0.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/stringify-entities",
+      "before": "4.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/strip-indent",
+      "before": "3.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/style-to-object",
+      "before": "0.4.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/stylis",
+      "before": "4.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/svg-parser",
+      "before": "2.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/tailwindcss",
+      "before": "4.1.11",
+      "after": null
+    },
+    {
+      "package": "node-pkg/tapable",
+      "before": "2.2.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/tar",
+      "before": "7.5.22",
+      "after": null
+    },
+    {
+      "package": "node-pkg/tinycolor2",
+      "before": "1.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/trim-lines",
+      "before": "3.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/trough",
+      "before": "2.2.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/tslib",
+      "before": "2.8.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/undici",
+      "before": "6.29.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unified",
+      "before": "10.1.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-generated",
+      "before": "2.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-is",
+      "before": "6.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-position",
+      "before": "4.0.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-position-from-estree",
+      "before": "1.1.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-remove-position",
+      "before": "4.0.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-stringify-position",
+      "before": "3.0.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-visit",
+      "before": "5.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/unist-util-visit-parents",
+      "before": "6.0.1",
+      "after": null
+    },
+    {
+      "package": "node-pkg/update-browserslist-db",
+      "before": "1.3.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/use-sync-external-store",
+      "before": "1.6.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/uvu",
+      "before": "0.5.6",
+      "after": null
+    },
+    {
+      "package": "node-pkg/vfile",
+      "before": "5.3.7",
+      "after": null
+    },
+    {
+      "package": "node-pkg/vfile-message",
+      "before": "3.1.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/vite-plugin-svgr",
+      "before": "4.3.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/web-vitals",
+      "before": "2.1.4",
+      "after": null
+    },
+    {
+      "package": "node-pkg/wildcard",
+      "before": "1.1.2",
+      "after": null
+    },
+    {
+      "package": "node-pkg/yallist",
+      "before": "5.0.0",
+      "after": null
+    },
+    {
+      "package": "node-pkg/yaml",
+      "before": "1.10.3",
+      "after": null
+    },
+    {
+      "package": "node-pkg/zwitch",
+      "before": "2.0.4",
+      "after": null
+    }
+  ],
+  "installed_application_packages_unchanged": 66
+}

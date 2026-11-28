@@ -1,0 +1,41 @@
+{
+  "passed": 9,
+  "cases": [
+    {
+      "case": "mutable_tag",
+      "rejected": true
+    },
+    {
+      "case": "automatic_pull",
+      "rejected": true
+    },
+    {
+      "case": "amd64",
+      "rejected": true
+    },
+    {
+      "case": "writable_root",
+      "rejected": true
+    },
+    {
+      "case": "public_ui_bind",
+      "rejected": true
+    },
+    {
+      "case": "qdrant_host_port",
+      "rejected": true
+    },
+    {
+      "case": "unencrypted_ebs",
+      "rejected": true
+    },
+    {
+      "case": "inbound_security_group",
+      "rejected": true
+    },
+    {
+      "case": "ui_secret",
+      "rejected": true
+    }
+  ]
+}

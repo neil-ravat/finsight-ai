@@ -43,8 +43,12 @@ def verify(template, compose):
     operator = resources["UiOperatorPolicy"]["Properties"]["PolicyDocument"]["Statement"][0]
     assert operator["Condition"]["BoolIfExists"]["ssm:SessionDocumentAccessCheck"] == "true"
     services = compose["services"]
+    release = json.loads(Path(__file__).with_name("release-images.json").read_text())
     assert set(services) == {"api", "ui", "qdrant", "prepare"}
     for name, service in services.items():
+        role = "qdrant" if name == "qdrant" else "application"
+        assert service["image"] == release[role]["reference"], "Use the scanned image digest"
+        assert service["pull_policy"] == "never", "Only locally loaded audited images are allowed"
         assert service["platform"] == "linux/arm64"
         assert service["read_only"] and service["cap_drop"] == ["ALL"]
         assert "no-new-privileges:true" in service["security_opt"]

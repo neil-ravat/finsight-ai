@@ -1,0 +1,9 @@
+{
+  "bytes": 297614336,
+  "sha256": "f0e082c04f01187507aa9bcc4fdb7b6202d101029210f75514858c2a65cc379a",
+  "index_and_config_digests_verified": true,
+  "layer_count": 23,
+  "layer_regular_files_scanned": 16076,
+  "known_private_value_matches": 0,
+  "scope": "Every non-layer archive member, image config and regular file in every saved layer; exact known private values, not a universal secret scan. No archive uploaded."
+}

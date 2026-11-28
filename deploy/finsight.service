@@ -9,6 +9,7 @@ ConditionPathExists=/etc/finsight/deployment.env
 Type=oneshot
 RemainAfterExit=yes
 WorkingDirectory=/opt/finsight/current
+ExecStartPre=/usr/bin/python3 deploy/verify_images.py
 ExecStart=/usr/bin/docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml up -d --no-build --wait api ui
 ExecStop=/usr/bin/docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml stop ui api qdrant
 TimeoutStartSec=180

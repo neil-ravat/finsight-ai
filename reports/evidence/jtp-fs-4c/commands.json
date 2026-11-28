@@ -1,0 +1,554 @@
+[
+  {
+    "phase": "refresh-vulnerability-db",
+    "checked_at": "2026-11-28T15:06:03.138995+00:00",
+    "command": ".private/jtp-fs-4b/trivy image --download-db-only --cache-dir .private/jtp-fs-4c/trivy-cache",
+    "exit_code": 0,
+    "elapsed_seconds": 23.94,
+    "output": "2026-11-28T20:35:39+05:30\tINFO\t[vulndb] Need to update DB\n2026-11-28T20:35:39+05:30\tINFO\t[vulndb] Downloading vulnerability DB...\n2026-11-28T20:35:39+05:30\tINFO\t[vulndb] Downloading artifact...\trepo=\"mirror.gcr.io/aquasec/trivy-db:2\"\n191.25 KiB / 138.76 MiB [>___________________________________________________________] 0.13% ? p/s ?1.37 MiB / 138.76 MiB [>_____________________________________________________________] 0.99% ? p/s ?3.59 MiB / 138.76 MiB [->____________________________________________________________] 2.59% ? p/s ?5.75 MiB / 138.76 MiB [-->______________________________________________] 4.14% 9.27 MiB p/s ETA 14s7.87 MiB / 138.76 MiB [-->______________________________________________] 5.67% 9.27 MiB p/s ETA 14s9.62 MiB / 138.76 MiB [--->_____________________________________________] 6.94% 9.27 MiB p/s ETA 13s11.56 MiB / 138.76 MiB [--->____________________________________________] 8.33% 9.30 MiB p/s ETA 13s13.62 MiB / 138.76 MiB [---->___________________________________________] 9.82% 9.30 MiB p/s ETA 13s15.69 MiB / 138.76 MiB [----->_________________________________________] 11.30% 9.30 MiB p/s ETA 13s17.87 MiB / 138.76 MiB [------>________________________________________] 12.88% 9.38 MiB p/s ETA 12s19.56 MiB / 138.76 MiB [------>________________________________________] 14.10% 9.38 MiB p/s ETA 12s21.69 MiB / 138.76 MiB [------->_______________________________________] 15.63% 9.38 MiB p/s ETA 12s23.44 MiB / 138.76 MiB [------->_______________________________________] 16.89% 9.37 MiB p/s ETA 12s24.59 MiB / 138.76 MiB [-------->______________________________________] 17.72% 9.37 MiB p/s ETA 12s25.84 MiB / 138.76 MiB [-------->______________________________________] 18.62% 9.37 MiB p/s ETA 12s26.94 MiB / 138.76 MiB [--------->_____________________________________] 19.41% 9.14 MiB p/s ETA 12s28.15 MiB / 138.76 MiB [--------->_____________________________________] 20.29% 9.14 MiB p/s ETA 12s30.31 MiB / 138.76 MiB [---------->____________________________________] 21.84% 9.14 MiB p/s ETA 11s31.72 MiB / 138.76 MiB [---------->____________________________________] 22.86% 9.07 MiB p/s ETA 11s33.84 MiB / 138.76 MiB [----------->___________________________________] 24.39% 9.07 MiB p/s ETA 11s35.00 MiB / 138.76 MiB [----------->___________________________________] 25.22% 9.07 MiB p/s ETA 11s35.97 MiB / 138.76 MiB [------------>__________________________________] 25.92% 8.94 MiB p/s ETA 11s37.40 MiB / 138.76 MiB [------------>__________________________________] 26.96% 8.94 MiB p/s ETA 11s38.50 MiB / 138.76 MiB [------------->_________________________________] 27.74% 8.94 MiB p/s ETA 11s39.56 MiB / 138.76 MiB [------------->_________________________________] 28.51% 8.75 MiB p/s ETA 11s40.34 MiB / 138.76 MiB [------------->_________________________________] 29.07% 8.75 MiB p/s ETA 11s40.78 MiB / 138.76 MiB [------------->_________________________________] 29.39% 8.75 MiB p/s ETA 11s41.53 MiB / 138.76 MiB [-------------->________________________________] 29.93% 8.40 MiB p/s ETA 11s42.59 MiB / 138.76 MiB [-------------->________________________________] 30.69% 8.40 MiB p/s ETA 11s43.59 MiB / 138.76 MiB [-------------->________________________________] 31.42% 8.40 MiB p/s ETA 11s44.56 MiB / 138.76 MiB [--------------->_______________________________] 32.11% 8.18 MiB p/s ETA 11s45.37 MiB / 138.76 MiB [--------------->_______________________________] 32.70% 8.18 MiB p/s ETA 11s46.03 MiB / 138.76 MiB [--------------->_______________________________] 33.17% 8.18 MiB p/s ETA 11s46.62 MiB / 138.76 MiB [--------------->_______________________________] 33.60% 7.87 MiB p/s ETA 11s47.47 MiB / 138.76 MiB [---------------->______________________________] 34.21% 7.87 MiB p/s ETA 11s48.37 MiB / 138.76 MiB [---------------->______________________________] 34.86% 7.87 MiB p/s ETA 11s50.09 MiB / 138.76 MiB [---------------->______________________________] 36.10% 7.74 MiB p/s ETA 11s51.78 MiB / 138.76 MiB [----------------->_____________________________] 37.32% 7.74 MiB p/s ETA 11s53.62 MiB / 138.76 MiB [------------------>____________________________] 38.64% 7.74 MiB p/s ETA 11s55.19 MiB / 138.76 MiB [------------------>____________________________] 39.77% 7.79 MiB p/s ETA 10s57.09 MiB / 138.76 MiB [------------------->___________________________] 41.14% 7.79 MiB p/s ETA 10s59.12 MiB / 138.76 MiB [-------------------->__________________________] 42.61% 7.79 MiB p/s ETA 10s61.19 MiB / 138.76 MiB [--------------------->__________________________] 44.09% 7.93 MiB p/s ETA 9s63.28 MiB / 138.76 MiB [--------------------->__________________________] 45.60% 7.93 MiB p/s ETA 9s65.44 MiB / 138.76 MiB [---------------------->_________________________] 47.16% 7.93 MiB p/s ETA 9s67.56 MiB / 138.76 MiB [----------------------->________________________] 48.69% 8.10 MiB p/s ETA 8s69.72 MiB / 138.76 MiB [------------------------>_______________________] 50.24% 8.10 MiB p/s ETA 8s71.87 MiB / 138.76 MiB [------------------------>_______________________] 51.80% 8.10 MiB p/s ETA 8s73.81 MiB / 138.76 MiB [------------------------->______________________] 53.19% 8.25 MiB p/s ETA 7s75.65 MiB / 138.76 MiB [-------------------------->_____________________] 54.52% 8.25 MiB p/s ETA 7s77.75 MiB / 138.76 MiB [-------------------------->_____________________] 56.03% 8.25 MiB p/s ETA 7s79.81 MiB / 138.76 MiB [--------------------------->____________________] 57.52% 8.37 MiB p/s ETA 7s81.78 MiB / 138.76 MiB [---------------------------->___________________] 58.94% 8.37 MiB p/s ETA 6s83.56 MiB / 138.76 MiB [---------------------------->___________________] 60.22% 8.37 MiB p/s ETA 6s85.47 MiB / 138.76 MiB [----------------------------->__________________] 61.59% 8.43 MiB p/s ETA 6s87.25 MiB / 138.76 MiB [------------------------------>_________________] 62.88% 8.43 MiB p/s ETA 6s89.09 MiB / 138.76 MiB [------------------------------>_________________] 64.21% 8.43 MiB p/s ETA 5s90.87 MiB / 138.76 MiB [------------------------------->________________] 65.49% 8.47 MiB p/s ETA 5s92.25 MiB / 138.76 MiB [------------------------------->________________] 66.48% 8.47 MiB p/s ETA 5s93.97 MiB / 138.76 MiB [-------------------------------->_______________] 67.72% 8.47 MiB p/s ETA 5s94.69 MiB / 138.76 MiB [-------------------------------->_______________] 68.24% 8.34 MiB p/s ETA 5s96.44 MiB / 138.76 MiB [--------------------------------->______________] 69.50% 8.34 MiB p/s ETA 5s98.28 MiB / 138.76 MiB [--------------------------------->______________] 70.83% 8.34 MiB p/s ETA 4s100.12 MiB / 138.76 MiB [--------------------------------->_____________] 72.16% 8.38 MiB p/s ETA 4s101.40 MiB / 138.76 MiB [---------------------------------->____________] 73.08% 8.38 MiB p/s ETA 4s103.28 MiB / 138.76 MiB [---------------------------------->____________] 74.43% 8.38 MiB p/s ETA 4s105.03 MiB / 138.76 MiB [----------------------------------->___________] 75.69% 8.37 MiB p/s ETA 4s106.90 MiB / 138.76 MiB [------------------------------------>__________] 77.04% 8.37 MiB p/s ETA 3s108.81 MiB / 138.76 MiB [------------------------------------>__________] 78.42% 8.37 MiB p/s ETA 3s110.59 MiB / 138.76 MiB [------------------------------------->_________] 79.70% 8.43 MiB p/s ETA 3s112.47 MiB / 138.76 MiB [-------------------------------------->________] 81.05% 8.43 MiB p/s ETA 3s114.22 MiB / 138.76 MiB [-------------------------------------->________] 82.31% 8.43 MiB p/s ETA 2s116.06 MiB / 138.76 MiB [--------------------------------------->_______] 83.64% 8.47 MiB p/s ETA 2s117.87 MiB / 138.76 MiB [--------------------------------------->_______] 84.95% 8.47 MiB p/s ETA 2s119.78 MiB / 138.76 MiB [---------------------------------------->______] 86.32% 8.47 MiB p/s ETA 2s121.62 MiB / 138.76 MiB [----------------------------------------->_____] 87.65% 8.52 MiB p/s ETA 2s123.56 MiB / 138.76 MiB [----------------------------------------->_____] 89.05% 8.52 MiB p/s ETA 1s125.37 MiB / 138.76 MiB [------------------------------------------>____] 90.35% 8.52 MiB p/s ETA 1s127.25 MiB / 138.76 MiB [------------------------------------------->___] 91.70% 8.58 MiB p/s ETA 1s129.15 MiB / 138.76 MiB [------------------------------------------->___] 93.08% 8.58 MiB p/s ETA 1s131.12 MiB / 138.76 MiB [-------------------------------------------->__] 94.50% 8.58 MiB p/s ETA 0s132.94 MiB / 138.76 MiB [--------------------------------------------->_] 95.80% 8.64 MiB p/s ETA 0s134.78 MiB / 138.76 MiB [--------------------------------------------->_] 97.13% 8.64 MiB p/s ETA 0s136.72 MiB / 138.76 MiB [---------------------------------------------->] 98.53% 8.64 MiB p/s ETA 0s138.53 MiB / 138.76 MiB [---------------------------------------------->] 99.83% 8.68 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 8.68 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 8.68 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 8.15 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 8.15 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 8.15 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 7.62 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 7.62 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 7.62 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 7.13 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 7.13 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 7.13 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 6.67 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 6.67 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 6.67 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 6.24 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 6.24 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 6.24 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.84 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.84 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.84 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.46 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.46 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.46 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.11 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.11 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [--------------------------------------------->] 100.00% 5.11 MiB p/s ETA 0s138.76 MiB / 138.76 MiB [-------------------------------------------------] 100.00% 6.30 MiB p/s 22s2026-11-28T20:36:03+05:30\tINFO\t[vulndb] Artifact successfully downloaded\trepo=\"mirror.gcr.io/aquasec/trivy-db:2\"\n"
+  },
+  {
+    "phase": "build-vector",
+    "checked_at": "2026-11-28T15:10:52.384362+00:00",
+    "command": "docker build --platform linux/arm64 --target vector-server -t finsight-qdrant:4c-arm64 .",
+    "exit_code": 0,
+    "elapsed_seconds": 7.99,
+    "output": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183\n#1 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done\n#1 CACHED\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 2.51kB done\n#2 DONE 0.0s\n\n#3 resolve image config for docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183\n#3 DONE 0.0s\n\n#4 [internal] load metadata for docker.io/qdrant/qdrant:v1.20.2@sha256:d277592721d2e3b73f9b797b53cf05e6a5bb2134f6d13fdbda4ca51782afbcac\n#4 DONE 1.5s\n\n#5 [internal] load .dockerignore\n#5 transferring context: 346B done\n#5 DONE 0.0s\n\n#6 [vector-server 1/2] FROM docker.io/qdrant/qdrant:v1.20.2@sha256:d277592721d2e3b73f9b797b53cf05e6a5bb2134f6d13fdbda4ca51782afbcac\n#6 resolve docker.io/qdrant/qdrant:v1.20.2@sha256:d277592721d2e3b73f9b797b53cf05e6a5bb2134f6d13fdbda4ca51782afbcac done\n#6 DONE 0.1s\n\n#7 [vector-server 2/2] RUN sed -i 's|http://deb.debian.org|https://deb.debian.org|g' /etc/apt/sources.list.d/debian.sources     && apt-get update     && apt-get install -y --no-install-recommends         libzstd1=1.5.7+dfsg-1+deb13u1 zlib1g=1:1.3.dfsg+really1.3.1-1+deb13u1     && rm -rf /var/lib/apt/lists/* /qdrant/static     && mkdir -p /qdrant/storage && chown 10001:10001 /qdrant/storage\n#7 0.334 Get:1 https://deb.debian.org/debian trixie InRelease [140 kB]\n#7 0.482 Get:2 https://deb.debian.org/debian trixie-updates InRelease [47.3 kB]\n#7 0.538 Get:3 https://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]\n#7 0.592 Get:4 https://deb.debian.org/debian trixie/main arm64 Packages [9615 kB]\n#7 2.344 Get:5 https://deb.debian.org/debian trixie-updates/main arm64 Packages [1108 B]\n#7 2.365 Get:6 https://deb.debian.org/debian-security trixie-security/main arm64 Packages [312 kB]\n#7 3.128 Fetched 10.2 MB in 3s (3402 kB/s)\n#7 3.128 Reading package lists...\n#7 3.546 Reading package lists...\n#7 3.963 Building dependency tree...\n#7 4.083 Reading state information...\n#7 4.262 The following packages will be upgraded:\n#7 4.262   libzstd1 zlib1g\n#7 4.375 2 upgraded, 0 newly installed, 0 to remove and 8 not upgraded.\n#7 4.375 Need to get 351 kB of archives.\n#7 4.375 After this operation, 1024 B disk space will be freed.\n#7 4.375 Get:1 https://deb.debian.org/debian-security trixie-security/main arm64 libzstd1 arm64 1.5.7+dfsg-1+deb13u1 [266 kB]\n#7 4.509 Get:2 https://deb.debian.org/debian trixie/main arm64 zlib1g arm64 1:1.3.dfsg+really1.3.1-1+deb13u1 [85.0 kB]\n#7 4.629 debconf: unable to initialize frontend: Dialog\n#7 4.629 debconf: (TERM is not set, so the dialog frontend is not usable.)\n#7 4.629 debconf: falling back to frontend: Readline\n#7 4.629 debconf: unable to initialize frontend: Readline\n#7 4.629 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/aarch64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/aarch64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/aarch64-linux-gnu/perl-base /usr/lib/aarch64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 2.)\n#7 4.629 debconf: falling back to frontend: Teletype\n#7 4.631 debconf: unable to initialize frontend: Teletype\n#7 4.631 debconf: (This frontend requires a controlling tty.)\n#7 4.631 debconf: falling back to frontend: Noninteractive\n#7 5.050 Fetched 351 kB in 0s (1397 kB/s)\n#7 5.063 (Reading database ... \n(Reading database ... 5%\n(Reading database ... 10%\n(Reading database ... 15%\n(Reading database ... 20%\n(Reading database ... 25%\n(Reading database ... 30%\n(Reading database ... 35%\n(Reading database ... 40%\n(Reading database ... 45%\n(Reading database ... 50%\n(Reading database ... 55%\n(Reading database ... 60%\n(Reading database ... 65%\n(Reading database ... 70%\n(Reading database ... 75%\n(Reading database ... 80%\n(Reading database ... 85%\n(Reading database ... 90%\n(Reading database ... 95%\n(Reading database ... 100%\n(Reading database ... 5522 files and directories currently installed.)\n#7 5.080 Preparing to unpack .../libzstd1_1.5.7+dfsg-1+deb13u1_arm64.deb ...\n#7 5.088 Unpacking libzstd1:arm64 (1.5.7+dfsg-1+deb13u1) over (1.5.7+dfsg-1) ...\n#7 5.122 Setting up libzstd1:arm64 (1.5.7+dfsg-1+deb13u1) ...\n#7 5.131 (Reading database ... \n(Reading database ... 5%\n(Reading database ... 10%\n(Reading database ... 15%\n(Reading database ... 20%\n(Reading database ... 25%\n(Reading database ... 30%\n(Reading database ... 35%\n(Reading database ... 40%\n(Reading database ... 45%\n(Reading database ... 50%\n(Reading database ... 55%\n(Reading database ... 60%\n(Reading database ... 65%\n(Reading database ... 70%\n(Reading database ... 75%\n(Reading database ... 80%\n(Reading database ... 85%\n(Reading database ... 90%\n(Reading database ... 95%\n(Reading database ... 100%\n(Reading database ... 5522 files and directories currently installed.)\n#7 5.134 Preparing to unpack .../zlib1g_1%3a1.3.dfsg+really1.3.1-1+deb13u1_arm64.deb ...\n#7 5.136 Unpacking zlib1g:arm64 (1:1.3.dfsg+really1.3.1-1+deb13u1) over (1:1.3.dfsg+really1.3.1-1+b1) ...\n#7 5.154 Setting up zlib1g:arm64 (1:1.3.dfsg+really1.3.1-1+deb13u1) ...\n#7 5.160 Processing triggers for libc-bin (2.41-12+deb13u4) ...\n#7 DONE 5.5s\n\n#8 exporting to image\n#8 exporting layers 0.1s done\n#8 exporting manifest sha256:3a69be074fa52e32f957d69da6803ed63db07497f8cb8d30784bb6e97c2ce12a done\n#8 exporting config sha256:704c902db8c55b2a5baa849f2c12e946f604c833381f85072c3c8506e0000541 done\n#8 exporting attestation manifest sha256:d06634a4f99f9f88c3e19e9e8509781a7969e4e9f6a60278544338d560e44975 done\n#8 exporting manifest list sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4 done\n#8 naming to docker.io/library/finsight-qdrant:4c-arm64 done\n#8 unpacking to docker.io/library/finsight-qdrant:4c-arm64 0.0s done\n#8 DONE 0.1s\n"
+  },
+  {
+    "phase": "native-regression",
+    "checked_at": "2026-11-28T15:10:56.754689+00:00",
+    "command": "../../.venv/bin/python -m pytest -q",
+    "exit_code": 2,
+    "elapsed_seconds": 2.67,
+    "output": "\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/test_container_runtime.py _______________\nImportError while importing test module '<public-development>/tests/test_container_runtime.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n<user-home>/.local/share/uv/python/cpython-3.14.2-macos-aarch64-none/lib/python3.14/importlib/__init__.py:88: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/test_container_runtime.py:12: in <module>\n    from finsight.lifecycle import storage_lock\nE   ModuleNotFoundError: No module named 'finsight.lifecycle'\n=============================== warnings summary ===============================\n../../.venv/lib/python3.14/site-packages/fastapi/testclient.py:1\n  <private-repository>/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nERROR tests/test_container_runtime.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.38s\n<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected <private-repository>/.venv, got <public-development>/../../.venv\n<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected <private-repository>/.venv, got <public-development>/../../.venv\n"
+  },
+  {
+    "phase": "rescan-baseline-app",
+    "checked_at": "2026-11-28T15:11:17.456083+00:00",
+    "command": ".private/jtp-fs-4b/trivy image --scanners vuln --image-src docker --timeout 5m --cache-dir .private/jtp-fs-4c/trivy-cache --format json --output .private/jtp-fs-4c/baseline-app.json finsight-ai:4b-arm64",
+    "exit_code": 0,
+    "elapsed_seconds": 6.78,
+    "output": "2026-11-28T20:41:11+05:30\tINFO\t[vuln] Vulnerability scanning is enabled\n2026-11-28T20:41:16+05:30\tINFO\t[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.\n2026-11-28T20:41:16+05:30\tINFO\tDetected OS\tfamily=\"debian\" version=\"12.13\"\n2026-11-28T20:41:16+05:30\tINFO\t[debian] Detecting vulnerabilities...\tos_version=\"12\" pkg_num=97\n2026-11-28T20:41:17+05:30\tINFO\tNumber of language-specific files\tnum=2\n2026-11-28T20:41:17+05:30\tINFO\t[python-pkg] Detecting vulnerabilities...\n2026-11-28T20:41:17+05:30\tINFO\t[rustbinary] Detecting vulnerabilities...\n2026-11-28T20:41:17+05:30\tWARN\tUsing severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.\n"
+  },
+  {
+    "phase": "build-app",
+    "checked_at": "2026-11-28T15:11:21.791123+00:00",
+    "command": "docker build --platform linux/arm64 --target runtime -t finsight-ai:4c-arm64 .",
+    "exit_code": 0,
+    "elapsed_seconds": 49.18,
+    "output": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 2.51kB done\n#1 DONE 0.0s\n\n#2 resolve image config for docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183\n#2 DONE 1.4s\n\n#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183\n#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done\n#3 CACHED\n\n#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f\n#4 DONE 0.8s\n\n#5 [internal] load metadata for docker.io/library/python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604\n#5 DONE 1.2s\n\n#6 [internal] load .dockerignore\n#6 transferring context: 346B done\n#6 DONE 0.0s\n\n#7 [base 1/3] FROM docker.io/library/python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604\n#7 resolve docker.io/library/python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604 done\n#7 CACHED\n\n#8 [uv 1/1] FROM ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f\n#8 resolve ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f done\n#8 DONE 0.0s\n\n#9 [internal] load build context\n#9 transferring context: 1.87kB done\n#9 DONE 0.0s\n\n#10 [base 2/3] RUN sed -i 's|http://deb.debian.org|https://deb.debian.org|g' /etc/apt/sources.list.d/debian.sources     && apt-get update     && apt-get install -y --no-install-recommends libzstd1=1.5.7+dfsg-1+deb13u1     && rm -rf /var/lib/apt/lists/*     && python -m pip uninstall -y pip     && rm -rf /usr/local/lib/python3.14/ensurepip\n#10 0.190 Hit:1 https://deb.debian.org/debian trixie InRelease\n#10 0.190 Get:2 https://deb.debian.org/debian trixie-updates InRelease [47.3 kB]\n#10 0.203 Get:3 https://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]\n#10 0.216 Get:4 https://deb.debian.org/debian trixie/main arm64 Packages [9615 kB]\n#10 1.158 Get:5 https://deb.debian.org/debian trixie-updates/main arm64 Packages [1108 B]\n#10 1.172 Get:6 https://deb.debian.org/debian-security trixie-security/main arm64 Packages [312 kB]\n#10 1.877 Fetched 10.0 MB in 2s (5687 kB/s)\n#10 1.877 Reading package lists...\n#10 2.246 Reading package lists...\n#10 2.679 Building dependency tree...\n#10 2.776 Reading state information...\n#10 2.937 The following packages will be upgraded:\n#10 2.937   libzstd1\n#10 2.976 1 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.\n#10 2.976 Need to get 266 kB of archives.\n#10 2.976 After this operation, 0 B of additional disk space will be used.\n#10 2.976 Get:1 https://deb.debian.org/debian-security trixie-security/main arm64 libzstd1 arm64 1.5.7+dfsg-1+deb13u1 [266 kB]\n#10 3.082 debconf: unable to initialize frontend: Dialog\n#10 3.082 debconf: (TERM is not set, so the dialog frontend is not usable.)\n#10 3.082 debconf: falling back to frontend: Readline\n#10 3.082 debconf: unable to initialize frontend: Readline\n#10 3.082 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/aarch64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/aarch64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/aarch64-linux-gnu/perl-base /usr/lib/aarch64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 1.)\n#10 3.082 debconf: falling back to frontend: Teletype\n#10 3.084 debconf: unable to initialize frontend: Teletype\n#10 3.084 debconf: (This frontend requires a controlling tty.)\n#10 3.084 debconf: falling back to frontend: Noninteractive\n#10 3.495 Fetched 266 kB in 0s (4251 kB/s)\n#10 3.506 (Reading database ... \n(Reading database ... 5%\n(Reading database ... 10%\n(Reading database ... 15%\n(Reading database ... 20%\n(Reading database ... 25%\n(Reading database ... 30%\n(Reading database ... 35%\n(Reading database ... 40%\n(Reading database ... 45%\n(Reading database ... 50%\n(Reading database ... 55%\n(Reading database ... 60%\n(Reading database ... 65%\n(Reading database ... 70%\n(Reading database ... 75%\n(Reading database ... 80%\n(Reading database ... 85%\n(Reading database ... 90%\n(Reading database ... 95%\n(Reading database ... 100%\n(Reading database ... 5654 files and directories currently installed.)\n#10 3.510 Preparing to unpack .../libzstd1_1.5.7+dfsg-1+deb13u1_arm64.deb ...\n#10 3.514 Unpacking libzstd1:arm64 (1.5.7+dfsg-1+deb13u1) over (1.5.7+dfsg-1) ...\n#10 3.547 Setting up libzstd1:arm64 (1.5.7+dfsg-1+deb13u1) ...\n#10 3.555 Processing triggers for libc-bin (2.41-12+deb13u5) ...\n#10 4.358 Found existing installation: pip 26.2.2\n#10 4.375 Uninstalling pip-26.2.2:\n#10 4.448   Successfully uninstalled pip-26.2.2\n#10 4.454 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\n#10 DONE 4.5s\n\n#11 [base 3/3] WORKDIR /app\n#11 DONE 0.0s\n\n#12 [dependencies 1/3] COPY --from=uv /uv /usr/local/bin/uv\n#12 DONE 0.1s\n\n#13 [dependencies 2/3] COPY pyproject.toml uv.lock ./\n#13 DONE 0.0s\n\n#14 [dependencies 3/3] RUN uv sync --frozen --no-dev --no-install-project\n#14 0.145 Using CPython 3.14.10 interpreter at: /usr/local/bin/python3\n#14 0.145 Creating virtual environment at: .venv\n#14 0.342 Downloading tokenizers (3.4MiB)\n#14 0.342 Downloading numpy (14.6MiB)\n#14 0.344 Downloading onnxruntime (22.1MiB)\n#14 0.345 Downloading streamlit (10.7MiB)\n#14 0.345 Downloading pillow (6.2MiB)\n#14 0.345 Downloading grpcio (6.9MiB)\n#14 0.346 Downloading pydeck (10.9MiB)\n#14 0.347 Downloading pydantic-core (2.0MiB)\n#14 0.347 Downloading pyarrow (49.5MiB)\n#14 0.347 Downloading hf-xet (3.9MiB)\n#14 0.347 Downloading duckdb (18.6MiB)\n#14 0.348 Downloading pandas (11.0MiB)\n#14 3.864  Downloaded pydantic-core\n#14 5.366  Downloaded tokenizers\n#14 5.847  Downloaded hf-xet\n#14 9.275  Downloaded pillow\n#14 9.841  Downloaded grpcio\n#14 12.79  Downloaded streamlit\n#14 12.90  Downloaded pydeck\n#14 13.06  Downloaded pandas\n#14 14.50  Downloaded numpy\n#14 15.93  Downloaded duckdb\n#14 16.89  Downloaded onnxruntime\n#14 19.70  Downloaded pyarrow\n#14 19.70 Prepared 66 packages in 19.55s\n#14 20.46 Installed 66 packages in 752ms\n#14 20.46  + altair==6.3.0\n#14 20.46  + annotated-doc==0.0.6\n#14 20.46  + annotated-types==0.8.0\n#14 20.46  + anyio==4.16.0\n#14 20.46  + attrs==26.1.0\n#14 20.46  + beautifulsoup4==4.15.0\n#14 20.46  + certifi==2026.10.23\n#14 20.46  + charset-normalizer==3.5.2\n#14 20.46  + click==8.5.1\n#14 20.46  + duckdb==1.5.6\n#14 20.46  + fastapi==0.163.1\n#14 20.46  + fastembed==0.9.1\n#14 20.46  + filelock==4.2.10\n#14 20.46  + flatbuffers==25.12.19\n#14 20.46  + fsspec==2026.9.0\n#14 20.46  + grpcio==1.85.1\n#14 20.46  + h11==0.16.0\n#14 20.46  + h2==4.4.1\n#14 20.46  + hf-xet==1.8.0\n#14 20.46  + hpack==4.2.0\n#14 20.46  + httpcore==1.0.9\n#14 20.46  + httpx==0.28.1\n#14 20.46  + huggingface-hub==1.33.0\n#14 20.46  + hyperframe==6.1.0\n#14 20.46  + idna==3.20\n#14 20.46  + itsdangerous==2.2.0\n#14 20.46  + jinja2==3.1.6\n#14 20.46  + jsonschema==4.26.0\n#14 20.46  + jsonschema-specifications==2025.9.1\n#14 20.46  + loguru==0.7.3\n#14 20.46  + markupsafe==3.0.4\n#14 20.46  + mmh3==5.3.1\n#14 20.46  + narwhals==2.28.0\n#14 20.46  + numpy==2.5.5\n#14 20.46  + onnxruntime==1.32.0\n#14 20.46  + opentelemetry-api==1.45.2\n#14 20.46  + packaging==26.3\n#14 20.46  + pandas==3.1.1\n#14 20.46  + pillow==13.0.0\n#14 20.46  + portalocker==4.4.2\n#14 20.46  + protobuf==7.36.2\n#14 20.46  + py-rust-stemmers==0.1.8\n#14 20.46  + pyarrow==26.0.1\n#14 20.46  + pydantic==2.14.3\n#14 20.46  + pydantic-core==2.50.4\n#14 20.46  + pydeck==0.9.3\n#14 20.46  + python-dateutil==4.0.0\n#14 20.46  + python-multipart==0.0.34\n#14 20.46  + pytz==2026.6\n#14 20.46  + pyyaml==6.0.3\n#14 20.46  + qdrant-client==1.20.0\n#14 20.46  + referencing==0.37.0\n#14 20.46  + requests==2.34.2\n#14 20.46  + rpds-py==2026.9.1\n#14 20.46  + soupsieve==4.1.1\n#14 20.46  + starlette==1.10.0\n#14 20.46  + streamlit==1.67.0\n#14 20.46  + tokenizers==0.23.3\n#14 20.46  + tqdm==4.70.1\n#14 20.46  + typing-extensions==4.16.0\n#14 20.46  + typing-inspection==0.4.5\n#14 20.46  + tzdata==2026.6\n#14 20.46  + urllib3==2.8.0\n#14 20.46  + uvicorn==0.54.0\n#14 20.46  + watchdog==7.1.0\n#14 20.46  + websockets==17.4\n#14 DONE 21.0s\n\n#15 [application 1/8] COPY --from=dependencies /app/.venv /app/.venv\n#15 DONE 1.3s\n\n#16 [application 2/8] COPY src ./src\n#16 DONE 0.1s\n\n#17 [application 3/8] COPY streamlit_app.py ./\n#17 DONE 0.0s\n\n#18 [application 4/8] COPY assets ./assets\n#18 DONE 0.0s\n\n#19 [application 5/8] COPY evaluation ./evaluation\n#19 DONE 0.0s\n\n#20 [application 6/8] COPY scripts ./scripts\n#20 DONE 0.0s\n\n#21 [application 7/8] COPY reports/evidence/m04-retrieval.json ./reports/evidence/m04-retrieval.json\n#21 DONE 0.0s\n\n#22 [application 8/8] RUN mkdir -p /data && chown 10001:10001 /data\n#22 DONE 0.2s\n\n#23 exporting to image\n#23 exporting layers\n#23 exporting layers 14.9s done\n#23 exporting manifest sha256:40b99cc04fefee7589396531d8f4672ac104c4ba46a6dd9411a464c9d2d06f5f 0.0s done\n#23 exporting config sha256:7aa1eb7a6471e35891e92918c2f7ebe091454890c01f53dcde533fb6130658d6 done\n#23 exporting attestation manifest sha256:171f4f80ce6e31cff9901e196d76fdba11a33460df38c2506bfa084a4318fcf8 0.0s done\n#23 exporting manifest list sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751 done\n#23 naming to docker.io/library/finsight-ai:4c-arm64 done\n#23 unpacking to docker.io/library/finsight-ai:4c-arm64\n#23 unpacking to docker.io/library/finsight-ai:4c-arm64 2.9s done\n#23 DONE 17.9s\n"
+  },
+  {
+    "phase": "rescan-baseline-vector",
+    "checked_at": "2026-11-28T15:11:26.176418+00:00",
+    "command": ".private/jtp-fs-4b/trivy image --scanners vuln --image-src docker --timeout 5m --cache-dir .private/jtp-fs-4c/trivy-cache --format json --output .private/jtp-fs-4c/baseline-vector.json finsight-qdrant:4b-arm64",
+    "exit_code": 0,
+    "elapsed_seconds": 1.56,
+    "output": "2026-11-28T20:41:24+05:30\tINFO\t[vuln] Vulnerability scanning is enabled\n2026-11-28T20:41:26+05:30\tINFO\tDetected OS\tfamily=\"debian\" version=\"13.7\"\n2026-11-28T20:41:26+05:30\tINFO\t[debian] Detecting vulnerabilities...\tos_version=\"13\" pkg_num=81\n2026-11-28T20:41:26+05:30\tINFO\tNumber of language-specific files\tnum=2\n2026-11-28T20:41:26+05:30\tINFO\t[cargo] Detecting vulnerabilities...\n2026-11-28T20:41:26+05:30\tINFO\t[node-pkg] Detecting vulnerabilities...\n2026-11-28T20:41:26+05:30\tWARN\tUsing severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.\n"
+  },
+  {
+    "phase": "build-test",
+    "checked_at": "2026-11-28T15:11:48.818932+00:00",
+    "command": "docker build --platform linux/arm64 --target test -t finsight-ai:4c-test .",
+    "exit_code": 0,
+    "elapsed_seconds": 3.72,
+    "output": "#0 building with \"desktop-linux\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 2.51kB done\n#1 DONE 0.0s\n\n#2 resolve image config for docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183\n#2 DONE 0.0s\n\n#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183\n#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 done\n#3 CACHED\n\n#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f\n#4 DONE 0.0s\n\n#5 [internal] load metadata for docker.io/library/python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604\n#5 DONE 0.0s\n\n#6 [internal] load .dockerignore\n#6 transferring context: 346B done\n#6 DONE 0.0s\n\n#7 [internal] load build context\n#7 transferring context: 80.21kB 0.0s done\n#7 DONE 0.0s\n\n#8 [base 1/3] FROM docker.io/library/python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604\n#8 resolve docker.io/library/python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604 0.0s done\n#8 DONE 0.0s\n\n#9 [base 2/3] RUN sed -i 's|http://deb.debian.org|https://deb.debian.org|g' /etc/apt/sources.list.d/debian.sources     && apt-get update     && apt-get install -y --no-install-recommends libzstd1=1.5.7+dfsg-1+deb13u1     && rm -rf /var/lib/apt/lists/*     && python -m pip uninstall -y pip     && rm -rf /usr/local/lib/python3.14/ensurepip\n#9 CACHED\n\n#10 [dependencies 3/3] RUN uv sync --frozen --no-dev --no-install-project\n#10 CACHED\n\n#11 [application 1/8] COPY --from=dependencies /app/.venv /app/.venv\n#11 CACHED\n\n#12 [application 2/8] COPY src ./src\n#12 CACHED\n\n#13 [application 7/8] COPY reports/evidence/m04-retrieval.json ./reports/evidence/m04-retrieval.json\n#13 CACHED\n\n#14 [application 6/8] COPY scripts ./scripts\n#14 CACHED\n\n#15 [application 5/8] COPY evaluation ./evaluation\n#15 CACHED\n\n#16 [base 3/3] WORKDIR /app\n#16 CACHED\n\n#17 [application 3/8] COPY streamlit_app.py ./\n#17 CACHED\n\n#18 [dependencies 2/3] COPY pyproject.toml uv.lock ./\n#18 CACHED\n\n#19 [application 4/8] COPY assets ./assets\n#19 CACHED\n\n#20 [dependencies 1/3] COPY --from=uv /uv /usr/local/bin/uv\n#20 CACHED\n\n#21 [uv 1/1] FROM ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f\n#21 resolve ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f 0.0s done\n#21 CACHED\n\n#22 [application 8/8] RUN mkdir -p /data && chown 10001:10001 /data\n#22 CACHED\n\n#23 [test 1/4] COPY --from=uv /uv /usr/local/bin/uv\n#23 DONE 0.1s\n\n#24 [test 2/4] COPY pyproject.toml uv.lock ./\n#24 DONE 0.0s\n\n#25 [test 3/4] RUN uv sync --frozen --no-install-project\n#25 0.233 Downloading pygments (1.2MiB)\n#25 0.242 Downloading ruff (9.7MiB)\n#25 0.484  Downloaded pygments\n#25 1.292  Downloaded ruff\n#25 1.293 Prepared 5 packages in 1.14s\n#25 1.331 Installed 5 packages in 37ms\n#25 1.331  + iniconfig==2.3.1\n#25 1.331  + pluggy==1.7.0\n#25 1.331  + pygments==2.21.0\n#25 1.331  + pytest==9.2.0\n#25 1.331  + ruff==0.17.5\n#25 DONE 1.4s\n\n#26 [test 4/4] COPY tests ./tests\n#26 DONE 0.0s\n\n#27 exporting to image\n#27 exporting layers\n#27 exporting layers 1.0s done\n#27 exporting manifest sha256:3baffcd029d486d3960d77c54ba5d62a3bf6fff5059b5e990a1425ef4577fa5d done\n#27 exporting config sha256:d3b72a082f712fabd5b39c9ce7751d80e812496c1d25ad29cd83a80d4c457b89 done\n#27 exporting attestation manifest sha256:dcae516da71bfd9cffa94b0e4e076fbbaae0f4a2a4cae323015b62c7089aa4cc done\n#27 exporting manifest list sha256:aea9911793d2f55491ddfe9f69a5369bad2989df1dbfa336ecca94a83e710196 done\n#27 naming to docker.io/library/finsight-ai:4c-test done\n#27 unpacking to docker.io/library/finsight-ai:4c-test\n#27 unpacking to docker.io/library/finsight-ai:4c-test 0.3s done\n#27 DONE 1.4s\n"
+  },
+  {
+    "phase": "native-regression-corrected",
+    "checked_at": "2026-11-28T15:11:52.361114+00:00",
+    "command": "'<private-repository>/.venv/bin/python' -m pytest -q",
+    "exit_code": 0,
+    "elapsed_seconds": 6.13,
+    "output": "........................................................................ [ 40%]\n........................................................................ [ 80%]\n...................................                                      [100%]\n=============================== warnings summary ===============================\n../../.venv/lib/python3.14/site-packages/fastapi/testclient.py:1\n  <private-repository>/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n179 passed, 1 warning in 3.80s\n",
+    "required_environment": {
+      "PYTHONPATH": "src"
+    }
+  },
+  {
+    "phase": "scan-final-app",
+    "checked_at": "2026-11-28T15:11:55.216970+00:00",
+    "command": ".private/jtp-fs-4b/trivy image --scanners vuln --image-src docker --timeout 5m --cache-dir .private/jtp-fs-4c/trivy-cache --format json --output .private/jtp-fs-4c/final-app.json finsight-ai:4c-arm64",
+    "exit_code": 0,
+    "elapsed_seconds": 5.64,
+    "output": "2026-11-28T20:41:50+05:30\tINFO\t[vuln] Vulnerability scanning is enabled\n2026-11-28T20:41:55+05:30\tINFO\t[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.\n2026-11-28T20:41:55+05:30\tINFO\tDetected OS\tfamily=\"debian\" version=\"13.8\"\n2026-11-28T20:41:55+05:30\tINFO\t[debian] Detecting vulnerabilities...\tos_version=\"13\" pkg_num=87\n2026-11-28T20:41:55+05:30\tINFO\tNumber of language-specific files\tnum=1\n2026-11-28T20:41:55+05:30\tINFO\t[python-pkg] Detecting vulnerabilities...\n2026-11-28T20:41:55+05:30\tWARN\tUsing severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.\n"
+  },
+  {
+    "phase": "image-identities",
+    "checked_at": "2026-11-28T15:12:02.877721+00:00",
+    "command": "docker image inspect finsight-ai:4c-arm64 finsight-qdrant:4c-arm64 --format '{{json .}}'",
+    "exit_code": 0,
+    "elapsed_seconds": 0.11,
+    "output": "{\"Id\":\"sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751\",\"RepoTags\":[\"finsight-ai:4c-arm64\"],\"RepoDigests\":[\"finsight-ai@sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751\"],\"Comment\":\"buildkit.dockerfile.v0\",\"Created\":\"2026-11-28T15:11:03.716508385Z\",\"Config\":{\"User\":\"10001:10001\",\"Env\":[\"PATH=/app/.venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\"LANG=C.UTF-8\",\"PYTHON_VERSION=3.14.10\",\"PYTHON_SHA256=de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032\",\"UV_NO_CACHE=1\",\"UV_PYTHON_DOWNLOADS=never\",\"UV_LINK_MODE=copy\",\"PYTHONDONTWRITEBYTECODE=1\",\"PYTHONUNBUFFERED=1\",\"PYTHONPATH=/app/src\",\"HOME=/tmp\"],\"Cmd\":[\"python\",\"-m\",\"finsight.serve\",\"api\"],\"WorkingDir\":\"/app\",\"ArgsEscaped\":true},\"Architecture\":\"arm64\",\"Os\":\"linux\",\"Size\":224765752,\"RootFS\":{\"Type\":\"layers\",\"Layers\":[\"sha256:1f75ccad0a0d377a87a5f8c58b8a254a5dcfb680fe54cc9cce526208b85968ea\",\"sha256:32cd810282966864db4a9682260acd23fe216cac3165bbd3a0b933d7bfd78cf3\",\"sha256:7396ad62fdc7a19d93e0cc631d27d1334158e4b994cd23fb4e8d5023a66ee381\",\"sha256:c4e08eaf66e502b08e8f93969f9f26fc1bc1fcd2ca755dd2a0ebe2c323be6686\",\"sha256:83deeecbbef2cdc6544eb605cef8ef7974823c3a442b0cae38142817ef3e86fa\",\"sha256:7a5f02e06f8af4fbf514790517316e262917babc17bcb0b8920d9e1870004871\",\"sha256:2394a2df79fe47d51b747254993d56c3d3db977671a95d6714ba79fbd3575946\",\"sha256:2fa64189e660039ede1159f5125dccc39f2a44b08e2b903d0199b7fb71b9d116\",\"sha256:64d33763850f63bac52ffda10b9bea33416dc138bf4ab6170311ebe66c7ac1e3\",\"sha256:358f7fb018fa5f2e318a042040a72117c9e80ab2ab7402738fb7d235fc55428f\",\"sha256:7a8bc7b74e4826594fe561ba058a3df23c61d28ac5b534a84316c1ec61563b55\",\"sha256:be29373c11ef1ea8ac85322c4e6471db05ecea903a0494403382cc089330ed16\",\"sha256:d83147c93244b22d9fa7ece7eaf5786d0013047738075dcc243783fca00ed60b\",\"sha256:eed002b197543a72b8e8c64badcb4d6c918ccc8be68e9b6d1edd0ed9f9ee8cf4\"]},\"Metadata\":{\"LastTagTime\":\"2026-11-28T15:11:18.69050942Z\"},\"Descriptor\":{\"mediaType\":\"application/vnd.oci.image.index.v1+json\",\"digest\":\"sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751\",\"size\":856},\"Identity\":{\"Build\":[{\"Ref\":\"tlsino1rasyxx3hb3kvsiwss7\",\"CreatedAt\":\"2026-11-28T15:11:21.563402504Z\"}]}}\n{\"Id\":\"sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4\",\"RepoTags\":[\"finsight-qdrant:4c-arm64\"],\"RepoDigests\":[\"finsight-qdrant@sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4\"],\"Comment\":\"buildkit.dockerfile.v0\",\"Created\":\"2026-11-28T15:10:52.13074238Z\",\"Config\":{\"User\":\"10001:10001\",\"ExposedPorts\":{\"6333/tcp\":{},\"6334/tcp\":{}},\"Env\":[\"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\"DIR=\",\"TZ=Etc/UTC\",\"RUN_MODE=production\"],\"Cmd\":[\"./entrypoint.sh\"],\"WorkingDir\":\"/qdrant\",\"Labels\":{\"org.opencontainers.image.description\":\"Official Qdrant image\",\"org.opencontainers.image.documentation\":\"https://qdrant.com/docs\",\"org.opencontainers.image.source\":\"https://github.com/qdrant/qdrant\",\"org.opencontainers.image.title\":\"Qdrant\",\"org.opencontainers.image.url\":\"https://qdrant.com/\",\"org.opencontainers.image.vendor\":\"Qdrant\",\"org.opencontainers.image.version\":\"v1.20.2\"},\"ArgsEscaped\":true},\"Architecture\":\"arm64\",\"Os\":\"linux\",\"Size\":72809659,\"RootFS\":{\"Type\":\"layers\",\"Layers\":[\"sha256:04e61ff9ed2c84e88795bf7562d69d0980188e2bb6d6152d6fe721383e10db9e\",\"sha256:21cfd985ae377d939ceb06a66151e683ecb9cb9217fe00628201bacaf879518a\",\"sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\",\"sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\",\"sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\",\"sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\",\"sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\",\"sha256:d06c830210d26cc659510437c419d593c9a79f39c67def1f35eefce1dbf47540\",\"sha256:a9fdf9b20dcf653665fd1722a2913619e79bfe76794df472644ca6fc3299a397\",\"sha256:db4ee5da74fa7f2978e6a82b06c56df2e19309e674dce3e80537a34298c0bc90\",\"sha256:74b09f2cb80011ece028aa400af5fdde31646a02338d12609eecdcde195755b5\",\"sha256:aa73b983cebb275880420d89ac3e0de8a4f394e24ae00bf79ad3208d85383e43\",\"sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef\",\"sha256:206290c6fecee105b5efdd9ed411cc222a06f2be2ff5186afc6b761796f8db1a\"]},\"Metadata\":{\"LastTagTime\":\"2026-11-28T15:10:52.221698046Z\"},\"Descriptor\":{\"mediaType\":\"application/vnd.oci.image.index.v1+json\",\"digest\":\"sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4\",\"size\":856},\"Identity\":{\"Build\":[{\"Ref\":\"l2r2k524oza8ls05vhhgk97zp\",\"CreatedAt\":\"2026-11-28T15:10:52.244177338Z\"}]}}\n"
+  },
+  {
+    "phase": "scan-final-vector",
+    "checked_at": "2026-11-28T15:12:38.731030+00:00",
+    "command": ".private/jtp-fs-4b/trivy image --scanners vuln --image-src docker --timeout 5m --cache-dir .private/jtp-fs-4c/trivy-cache --format json --output .private/jtp-fs-4c/final-vector.json finsight-qdrant:4c-arm64",
+    "exit_code": 0,
+    "elapsed_seconds": 1.55,
+    "output": "2026-11-28T20:42:37+05:30\tINFO\t[vuln] Vulnerability scanning is enabled\n2026-11-28T20:42:38+05:30\tINFO\tDetected OS\tfamily=\"debian\" version=\"13.7\"\n2026-11-28T20:42:38+05:30\tINFO\t[debian] Detecting vulnerabilities...\tos_version=\"13\" pkg_num=81\n2026-11-28T20:42:38+05:30\tINFO\tNumber of language-specific files\tnum=1\n2026-11-28T20:42:38+05:30\tINFO\t[cargo] Detecting vulnerabilities...\n2026-11-28T20:42:38+05:30\tWARN\tUsing severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.\n"
+  },
+  {
+    "phase": "regression-arm64",
+    "checked_at": "2026-11-28T15:12:40.471615+00:00",
+    "command": "docker run --rm --network none --platform linux/arm64 finsight-ai:4c-test",
+    "exit_code": 0,
+    "elapsed_seconds": 7.75,
+    "output": "........................................................................ [ 40%]\n........................................................................ [ 80%]\n...................................                                      [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.14/site-packages/fastapi/testclient.py:1\n  /app/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n179 passed, 1 warning in 5.19s\n"
+  },
+  {
+    "phase": "release-qdrant-start",
+    "checked_at": "2026-11-28T15:13:09.429967+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml up -d --no-build --wait qdrant",
+    "exit_code": 0,
+    "elapsed_seconds": 5.87,
+    "output": " Network finsight-4c-release_research Creating \n Network finsight-4c-release_research Created \n Volume finsight-4c-release_vectors Creating \n Volume finsight-4c-release_vectors Created \n Container finsight-4c-release-qdrant-1 Creating \n Container finsight-4c-release-qdrant-1 Created \n Container finsight-4c-release-qdrant-1 Starting \n Container finsight-4c-release-qdrant-1 Started \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n"
+  },
+  {
+    "phase": "backup-directory-permissions",
+    "checked_at": "2026-11-28T15:13:23.574803+00:00",
+    "command": "docker run --rm --network none --user 0 --mount 'type=bind,source=<public-development>/.private/jtp-fs-4c/off-volume-backups,target=/backups' finsight-ai:4c-arm64 python -c 'import os; os.chown(\"/backups\",10001,10001); os.chown(\"/backups/bootstrap.tar.gz\",10001,10001)'",
+    "exit_code": 0,
+    "elapsed_seconds": 0.21,
+    "output": ""
+  },
+  {
+    "phase": "release-restore",
+    "checked_at": "2026-11-28T15:13:35.897629+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm --no-build prepare python -m finsight.backup restore /backups/bootstrap.tar.gz",
+    "exit_code": 1,
+    "elapsed_seconds": 0.11,
+    "output": "unknown flag: --no-build\n"
+  },
+  {
+    "phase": "release-restore-corrected",
+    "checked_at": "2026-11-28T15:13:50.474327+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm prepare python -m finsight.backup restore /backups/bootstrap.tar.gz",
+    "exit_code": 0,
+    "elapsed_seconds": 4.91,
+    "output": "Files restored. Run verified preparation before starting the API.\n Volume finsight-4c-release_data Creating \n Volume finsight-4c-release_data Created \n Container finsight-4c-release-qdrant-1 Running \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n Container finsight-4c-release-prepare-run-58f7d81d03ea Creating \n Container finsight-4c-release-prepare-run-58f7d81d03ea Created \n"
+  },
+  {
+    "phase": "release-prepare",
+    "checked_at": "2026-11-28T15:14:38.935905+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml run --rm prepare python -m finsight.lifecycle",
+    "exit_code": 0,
+    "elapsed_seconds": 24.81,
+    "output": "{\n  \"accession\": \"0000320193-26-000026\",\n  \"facts\": {\n    \"observations_seen\": 924,\n    \"inserted\": 0,\n    \"total\": 924,\n    \"available_metrics\": [\n      \"assets\",\n      \"liabilities\",\n      \"net_income\",\n      \"revenue\"\n    ]\n  },\n  \"index\": {\n    \"collection\": \"filings_e745d65062e77f96\",\n    \"signature\": \"e745d65062e77f9690e3df0016314d459f6fd92b35eda4f743aa81d2c67a21cf\",\n    \"chunks\": 144,\n    \"embedding_model\": \"BAAI/bge-small-en-v1.5\",\n    \"dimensions\": 384,\n    \"fastembed_version\": \"0.9.1\",\n    \"qdrant_version\": \"1.20.0\",\n    \"source_hashes\": [\n      \"d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0\"\n    ],\n    \"chunk_words\": 180,\n    \"overlap_words\": 30,\n    \"chunk_version\": \"sentence-spans-v2\",\n    \"query_instruction\": \"Represent this sentence for searching relevant passages: \",\n    \"cache_hit\": false\n  }\n}\n{\n  \"checked_at\": \"2026-11-28T15:14:34.723109+00:00\",\n  \"checks\": {\n    \"original_hash\": true,\n    \"extraction_replays_exactly\": true,\n    \"chunks_replay_exactly\": true,\n    \"index_signature\": true,\n    \"duckdb_ids\": true,\n    \"duckdb_values_and_raw_observations\": true,\n    \"qdrant_point_count_ids\": true,\n    \"qdrant_payloads\": true,\n    \"qdrant_vectors\": true,\n    \"model_hashes_unchanged\": true\n  },\n  \"passed\": true,\n  \"observations\": 924,\n  \"chunks\": 144,\n  \"collection\": \"filings_e745d65062e77f96\"\n}\n{\n  \"summary\": {\n    \"numerical_exactness\": {\n      \"passed\": 7,\n      \"cases\": 7\n    },\n    \"citation_integrity\": {\n      \"passed\": 27,\n      \"citations\": 27\n    },\n    \"verbatim_quote_support\": {\n      \"passed\": 6,\n      \"answers\": 6\n    },\n    \"answer_reference_coverage\": {\n      \"hits\": 6,\n      \"questions\": 6\n    },\n    \"abstention\": {\n      \"passed\": 7,\n      \"cases\": 7\n    }\n  },\n  \"retrieval\": {\n    \"semantic\": {\n      \"hits\": 5,\n      \"questions\": 6\n    },\n    \"keyword\": {\n      \"hits\": 6,\n      \"questions\": 6\n    }\n  },\n  \"ragas\": {\n    \"status\": \"not_run\",\n    \"reason\": \"Requires explicit --ragas flag and credentials\",\n    \"scores\": []\n  }\n}\nValidated generation published.\n Container finsight-4c-release-qdrant-1 Running \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n Container finsight-4c-release-prepare-run-952bd21f9253 Creating \n Container finsight-4c-release-prepare-run-952bd21f9253 Created \n/app/src/finsight/vector_store.py:20: UserWarning: Api key is used with an insecure connection.\n  client = factory(\n/app/src/finsight/vector_store.py:20: UserWarning: Api key is used with an insecure connection.\n  client = factory(\n/app/src/finsight/vector_store.py:20: UserWarning: Api key is used with an insecure connection.\n  client = factory(\n"
+  },
+  {
+    "phase": "component-exposure-app",
+    "checked_at": "2026-11-28T15:14:39.350828+00:00",
+    "command": "docker run --rm --network none finsight-ai:4c-arm64 python -c 'import json,sys,sqlite3,importlib.util,shutil,pathlib,subprocess; print(json.dumps({\"python\":sys.version.split()[0],\"sqlite\":sqlite3.sqlite_version,\"sqlite_compile_options\":[r[0] for r in sqlite3.connect(\":memory:\").execute(\"pragma compile_options\")],\"uv_present\":bool(shutil.which(\"uv\")),\"pip_present\":importlib.util.find_spec(\"pip\") is not None,\"ensurepip_present\":importlib.util.find_spec(\"ensurepip\") is not None,\"pytest_present\":importlib.util.find_spec(\"pytest\") is not None,\"compiler_present\":bool(shutil.which(\"gcc\")),\"systemd_homed_present\":pathlib.Path(\"/usr/lib/systemd/systemd-homed\").exists(),\"perl_archive_tar_loadable\":subprocess.run([\"perl\",\"-MArchive::Tar\",\"-e\",\"1\"],capture_output=True).returncode==0}))'",
+    "exit_code": 0,
+    "elapsed_seconds": 0.2,
+    "output": "{\"python\": \"3.14.10\", \"sqlite\": \"3.46.1\", \"sqlite_compile_options\": [\"ALLOW_ROWID_IN_VIEW\", \"ATOMIC_INTRINSICS=1\", \"COMPILER=gcc-14.2.0\", \"DEFAULT_AUTOVACUUM\", \"DEFAULT_CACHE_SIZE=-2000\", \"DEFAULT_FILE_FORMAT=4\", \"DEFAULT_JOURNAL_SIZE_LIMIT=-1\", \"DEFAULT_MMAP_SIZE=0\", \"DEFAULT_PAGE_SIZE=4096\", \"DEFAULT_PCACHE_INITSZ=20\", \"DEFAULT_RECURSIVE_TRIGGERS\", \"DEFAULT_SECTOR_SIZE=4096\", \"DEFAULT_SYNCHRONOUS=2\", \"DEFAULT_WAL_AUTOCHECKPOINT=1000\", \"DEFAULT_WAL_SYNCHRONOUS=2\", \"DEFAULT_WORKER_THREADS=0\", \"DIRECT_OVERFLOW_READ\", \"ENABLE_COLUMN_METADATA\", \"ENABLE_DBPAGE_VTAB\", \"ENABLE_DBSTAT_VTAB\", \"ENABLE_FTS3\", \"ENABLE_FTS3_PARENTHESIS\", \"ENABLE_FTS3_TOKENIZER\", \"ENABLE_FTS4\", \"ENABLE_FTS5\", \"ENABLE_LOAD_EXTENSION\", \"ENABLE_MATH_FUNCTIONS\", \"ENABLE_PREUPDATE_HOOK\", \"ENABLE_RTREE\", \"ENABLE_SESSION\", \"ENABLE_STMTVTAB\", \"ENABLE_UNLOCK_NOTIFY\", \"ENABLE_UPDATE_DELETE_LIMIT\", \"HAVE_ISNAN\", \"LIKE_DOESNT_MATCH_BLOBS\", \"MALLOC_SOFT_LIMIT=1024\", \"MAX_ATTACHED=10\", \"MAX_COLUMN=2000\", \"MAX_COMPOUND_SELECT=500\", \"MAX_DEFAULT_PAGE_SIZE=32768\", \"MAX_EXPR_DEPTH=1000\", \"MAX_FUNCTION_ARG=127\", \"MAX_LENGTH=1000000000\", \"MAX_LIKE_PATTERN_LENGTH=50000\", \"MAX_MMAP_SIZE=0x7fff0000\", \"MAX_PAGE_COUNT=0xfffffffe\", \"MAX_PAGE_SIZE=65536\", \"MAX_SCHEMA_RETRY=25\", \"MAX_SQL_LENGTH=1000000000\", \"MAX_TRIGGER_DEPTH=1000\", \"MAX_VARIABLE_NUMBER=250000\", \"MAX_VDBE_OP=250000000\", \"MAX_WORKER_THREADS=8\", \"MUTEX_PTHREADS\", \"SECURE_DELETE\", \"SOUNDEX\", \"SYSTEM_MALLOC\", \"TEMP_STORE=1\", \"THREADSAFE=1\", \"USE_URI\"], \"uv_present\": false, \"pip_present\": false, \"ensurepip_present\": false, \"pytest_present\": false, \"compiler_present\": false, \"systemd_homed_present\": false, \"perl_archive_tar_loadable\": false}\n"
+  },
+  {
+    "phase": "component-exposure-vector",
+    "checked_at": "2026-11-28T15:15:00.808706+00:00",
+    "command": "docker run --rm --network none --entrypoint sh finsight-qdrant:4c-arm64 -c 'test ! -d /qdrant/static && echo dashboard_absent; test -f /qdrant/qdrant.spdx.json && echo rust_sbom_preserved; test ! -f /usr/lib/systemd/systemd-homed && echo homed_absent; if perl -MArchive::Tar -e 1 2>/dev/null; then echo archive_tar_present; else echo archive_tar_absent; fi; ldd /qdrant/qdrant; dpkg-query -W libzstd1 zlib1g libssl3t64 libsqlite3-0; ./qdrant --version'",
+    "exit_code": 0,
+    "elapsed_seconds": 0.42,
+    "output": "dashboard_absent\nrust_sbom_preserved\nhomed_absent\narchive_tar_absent\n\tlinux-vdso.so.1 (0x0000ffff83e9b000)\n\tlibunwind-ptrace.so.0 => /lib/aarch64-linux-gnu/libunwind-ptrace.so.0 (0x0000ffff7fd30000)\n\tlibunwind-aarch64.so.8 => /lib/aarch64-linux-gnu/libunwind-aarch64.so.8 (0x0000ffff7fcd0000)\n\tlibgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000ffff7fc90000)\n\tlibm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000ffff7fbe0000)\n\tlibc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000ffff7fa20000)\n\tliblzma.so.5 => /lib/aarch64-linux-gnu/liblzma.so.5 (0x0000ffff7f9d0000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000ffff83e50000)\nlibsqlite3-0:arm64\t3.46.1-7+deb13u2\nlibssl3t64:arm64\t3.5.7-1~deb13u3\nlibzstd1:arm64\t1.5.7+dfsg-1+deb13u1\nzlib1g:arm64\t1:1.3.dfsg+really1.3.1-1+deb13u1\nqdrant 1.20.2\n"
+  },
+  {
+    "phase": "release-start",
+    "checked_at": "2026-11-28T15:15:14.000959+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml up -d --no-build --wait api ui",
+    "exit_code": 0,
+    "elapsed_seconds": 17.12,
+    "output": " Network finsight-4c-release_frontend Creating \n Network finsight-4c-release_frontend Created \n Container finsight-4c-release-qdrant-1 Running \n Container finsight-4c-release-api-1 Creating \n Container finsight-4c-release-api-1 Created \n Container finsight-4c-release-ui-1 Creating \n Container finsight-4c-release-ui-1 Created \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n Container finsight-4c-release-api-1 Starting \n Container finsight-4c-release-api-1 Started \n Container finsight-4c-release-api-1 Waiting \n Container finsight-4c-release-api-1 Healthy \n Container finsight-4c-release-ui-1 Starting \n Container finsight-4c-release-ui-1 Started \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-api-1 Waiting \n Container finsight-4c-release-ui-1 Waiting \n Container finsight-4c-release-api-1 Healthy \n Container finsight-4c-release-qdrant-1 Healthy \n Container finsight-4c-release-ui-1 Healthy \n"
+  },
+  {
+    "phase": "release-http",
+    "checked_at": "2026-11-28T15:15:53.039420+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml exec -T ui python scripts/smoke_demo.py --api-url http://api:8000 --ui-url http://127.0.0.1:8501 --output /tmp/http-4c.json",
+    "exit_code": 0,
+    "elapsed_seconds": 1.46,
+    "output": "18 local HTTP checks passed. Evidence: /tmp/http-4c.json\n"
+  },
+  {
+    "phase": "verify-images",
+    "checked_at": "2026-11-28T15:15:55.205654+00:00",
+    "command": "python3 deploy/verify_images.py --project finsight-4c-release",
+    "exit_code": 0,
+    "elapsed_seconds": 0.18,
+    "output": "{\n  \"loaded_release_images\": \"verified\",\n  \"running_project\": \"finsight-4c-release\"\n}\n"
+  },
+  {
+    "phase": "release-auth",
+    "checked_at": "2026-11-28T15:16:16.048931+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml exec -T api python - ready",
+    "exit_code": 0,
+    "elapsed_seconds": 0.51,
+    "output": "{\n  \"phase\": \"ready\",\n  \"readiness_http\": 200,\n  \"readiness\": {\n    \"status\": \"ready\",\n    \"capabilities\": {\n      \"financial\": true,\n      \"keyword\": true,\n      \"semantic\": true\n    },\n    \"failures\": [],\n    \"observations\": 924,\n    \"chunks\": 144\n  },\n  \"qdrant_auth\": {\n    \"no_key\": 401,\n    \"read_key_read\": 200,\n    \"read_key_write\": 403,\n    \"points\": 144\n  },\n  \"uid_nonroot_capabilities_dropped_no_new_privileges\": true\n}\n",
+    "stdin_source": "deploy/check_runtime.py"
+  },
+  {
+    "phase": "context-export",
+    "checked_at": "2026-11-28T15:16:19.418878+00:00",
+    "command": "python3 .private/jtp-fs-4c/export_context.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.8,
+    "output": "{\"method\": \"Docker build using stdin FROM scratch / COPY . and local output, with the actual .dockerignore\", \"exit_code\": 0, \"private_file_or_known_secret_matches\": 0, \"file_count\": 53}\n"
+  },
+  {
+    "phase": "stop-vector-for-outage",
+    "checked_at": "2026-11-28T15:16:38.775246+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml stop qdrant",
+    "exit_code": 0,
+    "elapsed_seconds": 0.31,
+    "output": " Container finsight-4c-release-qdrant-1 Stopping \n Container finsight-4c-release-qdrant-1 Stopped \n"
+  },
+  {
+    "phase": "export-release-images",
+    "checked_at": "2026-11-28T15:16:45.137735+00:00",
+    "command": "docker save --output .private/jtp-fs-4c/release-images.tar finsight-ai:4c-arm64 finsight-qdrant:4c-arm64",
+    "exit_code": 0,
+    "elapsed_seconds": 3.0,
+    "output": ""
+  },
+  {
+    "phase": "readiness-outage",
+    "checked_at": "2026-11-28T15:16:57.388117+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml exec -T api python - outage",
+    "exit_code": 0,
+    "elapsed_seconds": 0.61,
+    "output": "{\n  \"phase\": \"outage\",\n  \"readiness_http\": 503,\n  \"readiness\": {\n    \"status\": \"degraded\",\n    \"capabilities\": {\n      \"financial\": true,\n      \"keyword\": true,\n      \"semantic\": false\n    },\n    \"failures\": [\n      \"vector_service_unavailable\"\n    ],\n    \"observations\": 924,\n    \"chunks\": 144\n  },\n  \"outage_fails_closed\": true,\n  \"uid_nonroot_capabilities_dropped_no_new_privileges\": true\n}\n",
+    "stdin_source": "deploy/check_runtime.py"
+  },
+  {
+    "phase": "restart-vector",
+    "checked_at": "2026-11-28T15:17:26.657065+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml up -d --no-build --wait qdrant",
+    "exit_code": 0,
+    "elapsed_seconds": 5.83,
+    "output": " Container finsight-4c-release-qdrant-1 Starting \n Container finsight-4c-release-qdrant-1 Started \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n"
+  },
+  {
+    "phase": "reload-release-images",
+    "checked_at": "2026-11-28T15:17:27.811508+00:00",
+    "command": "docker load --input .private/jtp-fs-4c/release-images.tar",
+    "exit_code": 0,
+    "elapsed_seconds": 2.71,
+    "output": "Loaded image: finsight-ai:4c-arm64\nLoaded image: finsight-qdrant:4c-arm64\n"
+  },
+  {
+    "phase": "readiness-recovery",
+    "checked_at": "2026-11-28T15:17:42.082860+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml exec -T api python - ready",
+    "exit_code": 0,
+    "elapsed_seconds": 0.66,
+    "output": "{\n  \"phase\": \"ready\",\n  \"readiness_http\": 200,\n  \"readiness\": {\n    \"status\": \"ready\",\n    \"capabilities\": {\n      \"financial\": true,\n      \"keyword\": true,\n      \"semantic\": true\n    },\n    \"failures\": [],\n    \"observations\": 924,\n    \"chunks\": 144\n  },\n  \"qdrant_auth\": {\n    \"no_key\": 401,\n    \"read_key_read\": 200,\n    \"read_key_write\": 403,\n    \"points\": 144\n  },\n  \"uid_nonroot_capabilities_dropped_no_new_privileges\": true\n}\n",
+    "stdin_source": "deploy/check_runtime.py"
+  },
+  {
+    "phase": "collect-evidence",
+    "checked_at": "2026-11-28T15:18:09.294931+00:00",
+    "command": "python3 .private/jtp-fs-4c/collect.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.48,
+    "output": "Collected HTTP/cache/evaluation artifacts; 3 runtime isolation checks and log privacy scan passed.\n"
+  },
+  {
+    "phase": "maintenance-lock-refusal",
+    "checked_at": "2026-11-28T15:18:14.644661+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml run --rm prepare python -m finsight.lifecycle",
+    "exit_code": 1,
+    "elapsed_seconds": 2.48,
+    "output": " Container finsight-4c-release-qdrant-1 Running \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n Container finsight-4c-release-prepare-run-9ce3c8048e5b Creating \n Container finsight-4c-release-prepare-run-9ce3c8048e5b Created \nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/src/finsight/lifecycle.py\", line 90, in <module>\n    main()\n    ~~~~^^\n  File \"/app/src/finsight/lifecycle.py\", line 86, in main\n    prepare_verified(args.seed)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/app/src/finsight/lifecycle.py\", line 39, in prepare_verified\n    with storage_lock(writer=True):\n         ~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.14/contextlib.py\", line 141, in __enter__\n    return next(self.gen)\n  File \"/app/src/finsight/lifecycle.py\", line 31, in storage_lock\n    raise RuntimeError(\"Storage is in use; stop serving before preparation.\") from None\nRuntimeError: Storage is in use; stop serving before preparation.\n\n"
+  },
+  {
+    "phase": "deployment-policy",
+    "checked_at": "2026-11-28T15:18:23.836737+00:00",
+    "command": "python3 deploy/verify.py .private/jtp-fs-4c/merged-compose.private.json",
+    "exit_code": 0,
+    "elapsed_seconds": 0.05,
+    "output": "{\n  \"cloud_policy\": \"passed\",\n  \"compose_isolation\": \"passed\",\n  \"aws_calls\": 0\n}\n"
+  },
+  {
+    "phase": "stop-release-for-backup",
+    "checked_at": "2026-11-28T15:18:27.199301+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml stop ui api",
+    "exit_code": 0,
+    "elapsed_seconds": 0.72,
+    "output": " Container finsight-4c-release-ui-1 Stopping \n Container finsight-4c-release-ui-1 Stopped \n Container finsight-4c-release-api-1 Stopping \n Container finsight-4c-release-api-1 Stopped \n"
+  },
+  {
+    "phase": "external-backup",
+    "checked_at": "2026-11-28T15:19:52.719286+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm prepare sh -c 'umask 077; exec python -m finsight.backup backup /backups/release-4c.tar.gz'",
+    "exit_code": 0,
+    "elapsed_seconds": 8.84,
+    "output": " Container finsight-4c-release-qdrant-1 Running \n Container finsight-4c-release-qdrant-1 Waiting \n Container finsight-4c-release-qdrant-1 Healthy \n Container finsight-4c-release-prepare-run-bd8e9b4097e0 Creating \n Container finsight-4c-release-prepare-run-bd8e9b4097e0 Created \n"
+  },
+  {
+    "phase": "restore-new-backup",
+    "checked_at": "2026-11-28T15:20:08.209649+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm prepare python -m finsight.backup restore /backups/release-4c.tar.gz",
+    "exit_code": 0,
+    "elapsed_seconds": 9.49,
+    "output": "Files restored. Run verified preparation before starting the API.\n Network finsight-4c-restore_research Creating \n Network finsight-4c-restore_research Created \n Volume finsight-4c-restore_vectors Creating \n Volume finsight-4c-restore_vectors Created \n Volume finsight-4c-restore_data Creating \n Volume finsight-4c-restore_data Created \n Container finsight-4c-restore-qdrant-1 Creating \n Container finsight-4c-restore-qdrant-1 Created \n Container finsight-4c-restore-qdrant-1 Starting \n Container finsight-4c-restore-qdrant-1 Started \n Container finsight-4c-restore-qdrant-1 Waiting \n Container finsight-4c-restore-qdrant-1 Healthy \n Container finsight-4c-restore-prepare-run-e879bd833db4 Creating \n Container finsight-4c-restore-prepare-run-e879bd833db4 Created \n"
+  },
+  {
+    "phase": "artifact-audit",
+    "checked_at": "2026-11-28T15:20:36.236672+00:00",
+    "command": "python3 .private/jtp-fs-4c/artifact_audit.py",
+    "exit_code": 1,
+    "elapsed_seconds": 0.08,
+    "output": "Traceback (most recent call last):\n  File \"<public-development>/.private/jtp-fs-4c/artifact_audit.py\", line 14, in <module>\n    assert not any(x in m.name.lower() for x in ['.env','qdrant','secrets'])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  {
+    "phase": "post-load-image-verify",
+    "checked_at": "2026-11-28T15:20:51.694870+00:00",
+    "command": "python3 deploy/verify_images.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.13,
+    "output": "{\n  \"loaded_release_images\": \"verified\",\n  \"running_project\": null\n}\n"
+  },
+  {
+    "phase": "restore-prepare",
+    "checked_at": "2026-11-28T15:21:07.205020+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml run --rm prepare python -m finsight.lifecycle",
+    "exit_code": 0,
+    "elapsed_seconds": 28.0,
+    "output": "{\n  \"accession\": \"0000320193-26-000026\",\n  \"facts\": {\n    \"observations_seen\": 924,\n    \"inserted\": 0,\n    \"total\": 924,\n    \"available_metrics\": [\n      \"assets\",\n      \"liabilities\",\n      \"net_income\",\n      \"revenue\"\n    ]\n  },\n  \"index\": {\n    \"collection\": \"filings_e745d65062e77f96\",\n    \"signature\": \"e745d65062e77f9690e3df0016314d459f6fd92b35eda4f743aa81d2c67a21cf\",\n    \"chunks\": 144,\n    \"embedding_model\": \"BAAI/bge-small-en-v1.5\",\n    \"dimensions\": 384,\n    \"fastembed_version\": \"0.9.1\",\n    \"qdrant_version\": \"1.20.0\",\n    \"source_hashes\": [\n      \"d9776bce73c0c8872cd5ff52b50d4d43c6f8d5cc1afb59b9a4084fc3436f87e0\"\n    ],\n    \"chunk_words\": 180,\n    \"overlap_words\": 30,\n    \"chunk_version\": \"sentence-spans-v2\",\n    \"query_instruction\": \"Represent this sentence for searching relevant passages: \",\n    \"cache_hit\": false\n  }\n}\n{\n  \"checked_at\": \"2026-11-28T15:21:00.153533+00:00\",\n  \"checks\": {\n    \"original_hash\": true,\n    \"extraction_replays_exactly\": true,\n    \"chunks_replay_exactly\": true,\n    \"index_signature\": true,\n    \"duckdb_ids\": true,\n    \"duckdb_values_and_raw_observations\": true,\n    \"qdrant_point_count_ids\": true,\n    \"qdrant_payloads\": true,\n    \"qdrant_vectors\": true,\n    \"model_hashes_unchanged\": true\n  },\n  \"passed\": true,\n  \"observations\": 924,\n  \"chunks\": 144,\n  \"collection\": \"filings_e745d65062e77f96\"\n}\n{\n  \"summary\": {\n    \"numerical_exactness\": {\n      \"passed\": 7,\n      \"cases\": 7\n    },\n    \"citation_integrity\": {\n      \"passed\": 27,\n      \"citations\": 27\n    },\n    \"verbatim_quote_support\": {\n      \"passed\": 6,\n      \"answers\": 6\n    },\n    \"answer_reference_coverage\": {\n      \"hits\": 6,\n      \"questions\": 6\n    },\n    \"abstention\": {\n      \"passed\": 7,\n      \"cases\": 7\n    }\n  },\n  \"retrieval\": {\n    \"semantic\": {\n      \"hits\": 5,\n      \"questions\": 6\n    },\n    \"keyword\": {\n      \"hits\": 6,\n      \"questions\": 6\n    }\n  },\n  \"ragas\": {\n    \"status\": \"not_run\",\n    \"reason\": \"Requires explicit --ragas flag and credentials\",\n    \"scores\": []\n  }\n}\nValidated generation published.\n Container finsight-4c-restore-qdrant-1 Running \n Container finsight-4c-restore-qdrant-1 Waiting \n Container finsight-4c-restore-qdrant-1 Healthy \n Container finsight-4c-restore-prepare-run-b410fd5a2e40 Creating \n Container finsight-4c-restore-prepare-run-b410fd5a2e40 Created \n/app/src/finsight/vector_store.py:20: UserWarning: Api key is used with an insecure connection.\n  client = factory(\n/app/src/finsight/vector_store.py:20: UserWarning: Api key is used with an insecure connection.\n  client = factory(\n/app/src/finsight/vector_store.py:20: UserWarning: Api key is used with an insecure connection.\n  client = factory(\n"
+  },
+  {
+    "phase": "artifact-audit-corrected",
+    "checked_at": "2026-11-28T15:21:10.614067+00:00",
+    "command": "python3 .private/jtp-fs-4c/artifact_audit.py",
+    "exit_code": 0,
+    "elapsed_seconds": 3.83,
+    "output": "{\n  \"backup\": {\n    \"bytes\": 184135245,\n    \"sha256\": \"890f5e26dfd5e85960413840f3e4f0110e15c174e38aa72ba70d978448378153\",\n    \"mode\": \"0o600\",\n    \"uid\": 501,\n    \"directory_mode\": \"0o700\",\n    \"regular_files_scanned\": 33,\n    \"known_private_value_matches\": 0,\n    \"separate_from_named_data_volume\": true\n  },\n  \"image_archive\": {\n    \"bytes\": 297614848,\n    \"sha256\": \"7b0dd08143b4b12c5e038f6ef6b5cb0296b133f6513ffa9cd31bfd4f515f7bae\",\n    \"index_and_config_digests_verified\": true,\n    \"layer_count\": 23,\n    \"layer_regular_files_scanned\": 16076,\n    \"known_private_value_matches\": 0,\n    \"scope\": \"Every archive image config and regular file in every saved layer; exact known private values, not a universal secret scan. No archive uploaded.\"\n  },\n  \"application_packages_unchanged\": 66\n}\n"
+  },
+  {
+    "phase": "restore-start",
+    "checked_at": "2026-11-28T15:21:27.174151+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml up -d --no-build --wait api ui",
+    "exit_code": 0,
+    "elapsed_seconds": 17.06,
+    "output": " Network finsight-4c-restore_frontend Creating \n Network finsight-4c-restore_frontend Created \n Container finsight-4c-restore-qdrant-1 Running \n Container finsight-4c-restore-api-1 Creating \n Container finsight-4c-restore-api-1 Created \n Container finsight-4c-restore-ui-1 Creating \n Container finsight-4c-restore-ui-1 Created \n Container finsight-4c-restore-qdrant-1 Waiting \n Container finsight-4c-restore-qdrant-1 Healthy \n Container finsight-4c-restore-api-1 Starting \n Container finsight-4c-restore-api-1 Started \n Container finsight-4c-restore-api-1 Waiting \n Container finsight-4c-restore-api-1 Healthy \n Container finsight-4c-restore-ui-1 Starting \n Container finsight-4c-restore-ui-1 Started \n Container finsight-4c-restore-qdrant-1 Waiting \n Container finsight-4c-restore-api-1 Waiting \n Container finsight-4c-restore-ui-1 Waiting \n Container finsight-4c-restore-api-1 Healthy \n Container finsight-4c-restore-qdrant-1 Healthy \n Container finsight-4c-restore-ui-1 Healthy \n"
+  },
+  {
+    "phase": "policy-negative-tests",
+    "checked_at": "2026-11-28T15:21:43.240258+00:00",
+    "command": "python3 .private/jtp-fs-4c/negative_policy.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.04,
+    "output": "{\"passed\": 9, \"cases\": [{\"case\": \"mutable_tag\", \"rejected\": true}, {\"case\": \"automatic_pull\", \"rejected\": true}, {\"case\": \"amd64\", \"rejected\": true}, {\"case\": \"writable_root\", \"rejected\": true}, {\"case\": \"public_ui_bind\", \"rejected\": true}, {\"case\": \"qdrant_host_port\", \"rejected\": true}, {\"case\": \"unencrypted_ebs\", \"rejected\": true}, {\"case\": \"inbound_security_group\", \"rejected\": true}, {\"case\": \"ui_secret\", \"rejected\": true}]}\n"
+  },
+  {
+    "phase": "restore-http",
+    "checked_at": "2026-11-28T15:22:07.556938+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml exec -T ui python scripts/smoke_demo.py --api-url http://api:8000 --ui-url http://127.0.0.1:8501 --output /tmp/http-restore-4c.json",
+    "exit_code": 0,
+    "elapsed_seconds": 1.88,
+    "output": "18 local HTTP checks passed. Evidence: /tmp/http-restore-4c.json\n"
+  },
+  {
+    "phase": "restore-auth",
+    "checked_at": "2026-11-28T15:22:09.740153+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml exec -T api python - ready",
+    "exit_code": 0,
+    "elapsed_seconds": 0.56,
+    "output": "{\n  \"phase\": \"ready\",\n  \"readiness_http\": 200,\n  \"readiness\": {\n    \"status\": \"ready\",\n    \"capabilities\": {\n      \"financial\": true,\n      \"keyword\": true,\n      \"semantic\": true\n    },\n    \"failures\": [],\n    \"observations\": 924,\n    \"chunks\": 144\n  },\n  \"qdrant_auth\": {\n    \"no_key\": 401,\n    \"read_key_read\": 200,\n    \"read_key_write\": 403,\n    \"points\": 144\n  },\n  \"uid_nonroot_capabilities_dropped_no_new_privileges\": true\n}\n",
+    "stdin_source": "deploy/check_runtime.py"
+  },
+  {
+    "phase": "export-by-digest",
+    "checked_at": "2026-11-28T15:23:42.718038+00:00",
+    "command": "docker save --output .private/jtp-fs-4c/digest-transfer.tar finsight-ai@sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751 finsight-qdrant@sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+    "exit_code": 0,
+    "elapsed_seconds": 2.71,
+    "output": ""
+  },
+  {
+    "phase": "final-artifact-audit",
+    "checked_at": "2026-11-28T15:24:00.534967+00:00",
+    "command": "python3 .private/jtp-fs-4c/artifact_audit.py",
+    "exit_code": 0,
+    "elapsed_seconds": 3.44,
+    "output": "{\n  \"backup\": {\n    \"bytes\": 184135245,\n    \"sha256\": \"890f5e26dfd5e85960413840f3e4f0110e15c174e38aa72ba70d978448378153\",\n    \"mode\": \"0o600\",\n    \"uid\": 501,\n    \"directory_mode\": \"0o700\",\n    \"regular_files_scanned\": 33,\n    \"known_private_value_matches\": 0,\n    \"separate_from_named_data_volume\": true\n  },\n  \"image_archive\": {\n    \"bytes\": 297614336,\n    \"sha256\": \"f0e082c04f01187507aa9bcc4fdb7b6202d101029210f75514858c2a65cc379a\",\n    \"index_and_config_digests_verified\": true,\n    \"layer_count\": 23,\n    \"layer_regular_files_scanned\": 16076,\n    \"known_private_value_matches\": 0,\n    \"scope\": \"Every non-layer archive member, image config and regular file in every saved layer; exact known private values, not a universal secret scan. No archive uploaded.\"\n  },\n  \"application_packages_unchanged\": 66\n}\n"
+  },
+  {
+    "phase": "reload-by-digest",
+    "checked_at": "2026-11-28T15:24:03.338727+00:00",
+    "command": "docker load --input .private/jtp-fs-4c/digest-transfer.tar",
+    "exit_code": 0,
+    "elapsed_seconds": 2.81,
+    "output": "Loaded image ID: sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751\nLoaded image ID: sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4\n"
+  },
+  {
+    "phase": "restore-image-verify",
+    "checked_at": "2026-11-28T15:24:15.926016+00:00",
+    "command": "python3 deploy/verify_images.py --project finsight-4c-restore",
+    "exit_code": 0,
+    "elapsed_seconds": 0.18,
+    "output": "{\n  \"loaded_release_images\": \"verified\",\n  \"running_project\": \"finsight-4c-restore\"\n}\n"
+  },
+  {
+    "phase": "final-style",
+    "checked_at": "2026-11-28T15:24:57.926743+00:00",
+    "command": "../../.venv/bin/ruff check .",
+    "exit_code": 0,
+    "elapsed_seconds": 0.03,
+    "output": "All checks passed!\n"
+  },
+  {
+    "phase": "restore-start-by-content-id",
+    "checked_at": "2026-11-28T15:25:19.713076+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml up -d --no-build --wait api ui",
+    "exit_code": 0,
+    "elapsed_seconds": 23.07,
+    "output": " Container finsight-4c-restore-qdrant-1 Recreate \n Container finsight-4c-restore-qdrant-1 Recreated \n Container finsight-4c-restore-api-1 Recreate \n Container finsight-4c-restore-api-1 Recreated \n Container finsight-4c-restore-ui-1 Recreate \n Container finsight-4c-restore-ui-1 Recreated \n Container finsight-4c-restore-qdrant-1 Starting \n Container finsight-4c-restore-qdrant-1 Started \n Container finsight-4c-restore-qdrant-1 Waiting \n Container finsight-4c-restore-qdrant-1 Healthy \n Container finsight-4c-restore-api-1 Starting \n Container finsight-4c-restore-api-1 Started \n Container finsight-4c-restore-api-1 Waiting \n Container finsight-4c-restore-api-1 Healthy \n Container finsight-4c-restore-ui-1 Starting \n Container finsight-4c-restore-ui-1 Started \n Container finsight-4c-restore-ui-1 Waiting \n Container finsight-4c-restore-qdrant-1 Waiting \n Container finsight-4c-restore-api-1 Waiting \n Container finsight-4c-restore-api-1 Healthy \n Container finsight-4c-restore-qdrant-1 Healthy \n Container finsight-4c-restore-ui-1 Healthy \n"
+  },
+  {
+    "phase": "final-running-image-verification",
+    "checked_at": "2026-11-28T15:25:31.490126+00:00",
+    "command": "python3 deploy/verify_images.py --project finsight-4c-restore",
+    "exit_code": 0,
+    "elapsed_seconds": 0.18,
+    "output": "{\n  \"loaded_release_images\": \"verified\",\n  \"running_project\": \"finsight-4c-restore\"\n}\n"
+  },
+  {
+    "phase": "final-http",
+    "checked_at": "2026-11-28T15:25:35.748024+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml exec -T ui python scripts/smoke_demo.py --api-url http://api:8000 --ui-url http://127.0.0.1:8501 --output /tmp/http-final-4c.json",
+    "exit_code": 0,
+    "elapsed_seconds": 1.58,
+    "output": "18 local HTTP checks passed. Evidence: /tmp/http-final-4c.json\n"
+  },
+  {
+    "phase": "final-evidence-collection",
+    "checked_at": "2026-11-28T15:26:02.190198+00:00",
+    "command": "python3 .private/jtp-fs-4c/collect.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.46,
+    "output": "Collected HTTP/cache/evaluation artifacts; 3 runtime isolation checks and log privacy scan passed.\n"
+  },
+  {
+    "phase": "cloudformation-lint",
+    "checked_at": "2026-11-28T15:26:02.528459+00:00",
+    "command": "uvx --offline --from cfn-lint==1.61.0 cfn-lint deploy/aws-stack.json --regions ap-south-1",
+    "exit_code": 101,
+    "elapsed_seconds": 0.2,
+    "output": "\nthread 'main2' (309261) panicked at <tool-build-home>/Library/Caches/Homebrew/cargo_cache/registry/src/index.crates.io-1949cf8c6b5b557f/system-configuration-0.6.1/src/dynamic_store.rs:154:1:\nAttempted to create a NULL object.\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n\nthread 'main' (309260) panicked at <tool-build-temp>/uv-0.9.18/crates/uv/src/lib.rs:2540:10:\nTokio executor failed, was there a panic?: Any { .. }\n"
+  },
+  {
+    "phase": "runtime-memory",
+    "checked_at": "2026-11-28T15:26:08.211164+00:00",
+    "command": "docker stats --no-stream --format '{{json .}}' finsight-4c-restore-api-1 finsight-4c-restore-ui-1 finsight-4c-restore-qdrant-1",
+    "exit_code": 0,
+    "elapsed_seconds": 2.06,
+    "output": "{\"BlockIO\":\"0B / 0B\",\"CPUPerc\":\"0.27%\",\"Container\":\"finsight-4c-restore-api-1\",\"ID\":\"47dc79664f2e\",\"MemPerc\":\"24.33%\",\"MemUsage\":\"249.2MiB / 1GiB\",\"Name\":\"finsight-4c-restore-api-1\",\"NetIO\":\"26.2kB / 51.3kB\",\"PIDs\":\"27\"}\n{\"BlockIO\":\"0B / 0B\",\"CPUPerc\":\"0.73%\",\"Container\":\"finsight-4c-restore-ui-1\",\"ID\":\"13e238136fe0\",\"MemPerc\":\"32.48%\",\"MemUsage\":\"166.3MiB / 512MiB\",\"Name\":\"finsight-4c-restore-ui-1\",\"NetIO\":\"40kB / 11.7kB\",\"PIDs\":\"21\"}\n{\"BlockIO\":\"614kB / 20.5kB\",\"CPUPerc\":\"0.07%\",\"Container\":\"finsight-4c-restore-qdrant-1\",\"ID\":\"25cb76f08fdb\",\"MemPerc\":\"33.31%\",\"MemUsage\":\"255.8MiB / 768MiB\",\"Name\":\"finsight-4c-restore-qdrant-1\",\"NetIO\":\"23.8kB / 17.9kB\",\"PIDs\":\"37\"}\n"
+  },
+  {
+    "phase": "cloudformation-lint-retry",
+    "checked_at": "2026-11-28T15:26:25.348770+00:00",
+    "command": "uvx --offline --from cfn-lint==1.61.0 cfn-lint deploy/aws-stack.json --regions ap-south-1",
+    "exit_code": 0,
+    "elapsed_seconds": 0.95,
+    "output": ""
+  },
+  {
+    "phase": "final-deployment-policy",
+    "checked_at": "2026-11-28T15:26:25.507905+00:00",
+    "command": "python3 deploy/verify.py .private/jtp-fs-4c/merged-compose.private.json",
+    "exit_code": 0,
+    "elapsed_seconds": 0.05,
+    "output": "{\n  \"cloud_policy\": \"passed\",\n  \"compose_isolation\": \"passed\",\n  \"aws_calls\": 0\n}\n"
+  },
+  {
+    "phase": "final-policy-negative-tests",
+    "checked_at": "2026-11-28T15:26:25.567331+00:00",
+    "command": "python3 .private/jtp-fs-4c/negative_policy.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.03,
+    "output": "{\"passed\": 9, \"cases\": [{\"case\": \"mutable_tag\", \"rejected\": true}, {\"case\": \"automatic_pull\", \"rejected\": true}, {\"case\": \"amd64\", \"rejected\": true}, {\"case\": \"writable_root\", \"rejected\": true}, {\"case\": \"public_ui_bind\", \"rejected\": true}, {\"case\": \"qdrant_host_port\", \"rejected\": true}, {\"case\": \"unencrypted_ebs\", \"rejected\": true}, {\"case\": \"inbound_security_group\", \"rejected\": true}, {\"case\": \"ui_secret\", \"rejected\": true}]}\n"
+  },
+  {
+    "phase": "working-security",
+    "checked_at": "2026-11-28T15:26:29.120779+00:00",
+    "command": "'<private-repository>/.venv/bin/python' scripts/audit_security.py --output .private/jtp-fs-4c/working-security-result.json",
+    "exit_code": 0,
+    "elapsed_seconds": 3.52,
+    "output": "{\n  \"checked_at\": \"2026-11-28T15:26:29.096642+00:00\",\n  \"working_files_scanned\": 139,\n  \"git_objects_scanned\": {\n    \"blob\": 146,\n    \"commit\": 5,\n    \"tag\": 0\n  },\n  \"staged_changed_files\": 0,\n  \"remote_count\": 1,\n  \"exclusions\": {\n    \".env\": true,\n    \".env.production\": true,\n    \".env.backup\": true,\n    \"local.env\": true,\n    \".envrc\": true,\n    \".streamlit/secrets.toml\": true,\n    \".streamlit/secrets.production.toml\": true,\n    \".streamlit/config.local.toml\": true,\n    \"secrets/provider.json\": true,\n    \"credentials/service.json\": true,\n    \"private.key\": true,\n    \"private.pem\": true,\n    \"data/sec/response.json\": true,\n    \"data/finsight.duckdb\": true,\n    \"data/qdrant/storage.sqlite\": true,\n    \"data/models/model.onnx\": true,\n    \".venv/pyvenv.cfg\": true,\n    \"logs/server.log\": true\n  },\n  \"public_template_tracked\": true,\n  \"publication_ready\": true,\n  \"limitations\": \"Local Git objects/index/working files only; no remote fetch. Known-value and pattern checks are not a comprehensive secret-scanner certification. Binary images need separate visual review. No history was changed.\"\n}\nRedacted finding count: 0\n",
+    "required_environment": {
+      "PYTHONPATH": "src",
+      "FINSIGHT_ENV_FILE": ".private/security.env"
+    }
+  },
+  {
+    "phase": "image-negative-tests-command",
+    "checked_at": "2026-11-28T15:26:50.699842+00:00",
+    "command": "python3 .private/jtp-fs-4c/image_negative.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.04,
+    "output": "{\"synthetic_fixture\": true, \"passed\": 7, \"checks\": [{\"case\": \"wrong_content_id\", \"rejected\": true}, {\"case\": \"wrong_architecture\", \"rejected\": true}, {\"case\": \"root_user\", \"rejected\": true}, {\"case\": \"modified_layers\", \"rejected\": true}, {\"case\": \"running_wrong_image\", \"rejected\": true}, {\"case\": \"running_mutable_tag\", \"rejected\": true}, {\"case\": \"unhealthy_service\", \"rejected\": true}]}\n"
+  },
+  {
+    "phase": "final-auth",
+    "checked_at": "2026-11-28T15:26:53.922704+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml exec -T api python - ready",
+    "exit_code": 0,
+    "elapsed_seconds": 0.78,
+    "output": "{\n  \"phase\": \"ready\",\n  \"readiness_http\": 200,\n  \"readiness\": {\n    \"status\": \"ready\",\n    \"capabilities\": {\n      \"financial\": true,\n      \"keyword\": true,\n      \"semantic\": true\n    },\n    \"failures\": [],\n    \"observations\": 924,\n    \"chunks\": 144\n  },\n  \"qdrant_auth\": {\n    \"no_key\": 401,\n    \"read_key_read\": 200,\n    \"read_key_write\": 403,\n    \"points\": 144\n  },\n  \"uid_nonroot_capabilities_dropped_no_new_privileges\": true\n}\n",
+    "stdin_source": "deploy/check_runtime.py"
+  },
+  {
+    "phase": "stop-disposable-restore",
+    "checked_at": "2026-11-28T15:27:40.571384+00:00",
+    "command": "docker compose -p finsight-4c-restore -f compose.yaml -f deploy/compose.ec2.yaml down",
+    "exit_code": 0,
+    "elapsed_seconds": 1.04,
+    "output": " Container finsight-4c-restore-ui-1 Stopping \n Container finsight-4c-restore-ui-1 Stopped \n Container finsight-4c-restore-ui-1 Removing \n Container finsight-4c-restore-ui-1 Removed \n Container finsight-4c-restore-api-1 Stopping \n Container finsight-4c-restore-api-1 Stopped \n Container finsight-4c-restore-api-1 Removing \n Container finsight-4c-restore-api-1 Removed \n Container finsight-4c-restore-qdrant-1 Stopping \n Container finsight-4c-restore-qdrant-1 Stopped \n Container finsight-4c-restore-qdrant-1 Removing \n Container finsight-4c-restore-qdrant-1 Removed \n Network finsight-4c-restore_frontend Removing \n Network finsight-4c-restore_research Removing \n Network finsight-4c-restore_research Removed \n Network finsight-4c-restore_frontend Removed \n"
+  },
+  {
+    "phase": "stop-disposable-release",
+    "checked_at": "2026-11-28T15:27:43.670615+00:00",
+    "command": "docker compose -p finsight-4c-release -f compose.yaml -f deploy/compose.ec2.yaml down",
+    "exit_code": 0,
+    "elapsed_seconds": 0.48,
+    "output": " Container finsight-4c-release-ui-1 Stopping \n Container finsight-4c-release-ui-1 Stopped \n Container finsight-4c-release-ui-1 Removing \n Container finsight-4c-release-ui-1 Removed \n Container finsight-4c-release-api-1 Stopping \n Container finsight-4c-release-api-1 Stopped \n Container finsight-4c-release-api-1 Removing \n Container finsight-4c-release-api-1 Removed \n Container finsight-4c-release-qdrant-1 Stopping \n Container finsight-4c-release-qdrant-1 Stopped \n Container finsight-4c-release-qdrant-1 Removing \n Container finsight-4c-release-qdrant-1 Removed \n Network finsight-4c-release_research Removing \n Network finsight-4c-release_frontend Removing \n Network finsight-4c-release_research Removed \n Network finsight-4c-release_frontend Removed \n"
+  },
+  {
+    "phase": "original-demo-http",
+    "checked_at": "2026-11-28T15:27:47.210663+00:00",
+    "command": "docker compose exec -T ui python scripts/smoke_demo.py --api-url http://api:8000 --ui-url http://127.0.0.1:8501 --output /tmp/http-after-4c.json",
+    "exit_code": 0,
+    "elapsed_seconds": 0.89,
+    "output": "18 local HTTP checks passed. Evidence: /tmp/http-after-4c.json\n"
+  },
+  {
+    "phase": "repository-audit",
+    "checked_at": "2026-11-28T15:28:17.035918+00:00",
+    "command": "python3 .private/jtp-fs-4c/repository_audit.py",
+    "exit_code": 0,
+    "elapsed_seconds": 0.24,
+    "output": "{\n  \"base_commit\": \"33c755c50e391958a0aa0f2d0e335189ce41226f\",\n  \"sanitized_root\": \"0fc80a566319c208dedac8d7ffd405c880e31ff3\",\n  \"branch\": \"codex/jtp-fs-4c-security-remediation\",\n  \"original_private_head_env_and_tracked_files_unchanged\": true,\n  \"private_history_objects_imported\": 0,\n  \"all_commit_emails_noreply\": true,\n  \"tags\": 0,\n  \"protected_paths_unchanged\": [\n    \"src\",\n    \"tests\",\n    \"streamlit_app.py\",\n    \"assets\",\n    \"evaluation\",\n    \"pyproject.toml\",\n    \"uv.lock\",\n    \"compose.yaml\",\n    \"deploy/aws-stack.json\",\n    \"deploy/setup-ubuntu.sh\"\n  ],\n  \"origin_main_tracking_ref_unchanged\": true,\n  \"pushed\": false,\n  \"aws_resources_created\": false,\n  \"scope\": \"Local objects and tracking refs; no remote network call, no claim of a fresh GitHub fetch.\"\n}\n"
+  },
+  {
+    "phase": "final-lint",
+    "checked_at": "2026-11-28T15:28:17.114696+00:00",
+    "command": "../../.venv/bin/ruff check .",
+    "exit_code": 0,
+    "elapsed_seconds": 0.05,
+    "output": "All checks passed!\n"
+  },
+  {
+    "phase": "evidence-security",
+    "checked_at": "2026-11-28T15:29:11.928840+00:00",
+    "command": "'<private-repository>/.venv/bin/python' scripts/audit_security.py --output .private/jtp-fs-4c/evidence-security-result.json",
+    "exit_code": 0,
+    "elapsed_seconds": 3.44,
+    "output": "{\n  \"checked_at\": \"2026-11-28T15:29:11.906579+00:00\",\n  \"working_files_scanned\": 155,\n  \"git_objects_scanned\": {\n    \"blob\": 146,\n    \"commit\": 5,\n    \"tag\": 0\n  },\n  \"staged_changed_files\": 0,\n  \"remote_count\": 1,\n  \"exclusions\": {\n    \".env\": true,\n    \".env.production\": true,\n    \".env.backup\": true,\n    \"local.env\": true,\n    \".envrc\": true,\n    \".streamlit/secrets.toml\": true,\n    \".streamlit/secrets.production.toml\": true,\n    \".streamlit/config.local.toml\": true,\n    \"secrets/provider.json\": true,\n    \"credentials/service.json\": true,\n    \"private.key\": true,\n    \"private.pem\": true,\n    \"data/sec/response.json\": true,\n    \"data/finsight.duckdb\": true,\n    \"data/qdrant/storage.sqlite\": true,\n    \"data/models/model.onnx\": true,\n    \".venv/pyvenv.cfg\": true,\n    \"logs/server.log\": true\n  },\n  \"public_template_tracked\": true,\n  \"publication_ready\": true,\n  \"limitations\": \"Local Git objects/index/working files only; no remote fetch. Known-value and pattern checks are not a comprehensive secret-scanner certification. Binary images need separate visual review. No history was changed.\"\n}\nRedacted finding count: 0\n",
+    "required_environment": {
+      "PYTHONPATH": "src",
+      "FINSIGHT_ENV_FILE": ".private/security.env"
+    }
+  }
+]

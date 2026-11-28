@@ -2,6 +2,7 @@
 x-release: &release
   image: ${FINSIGHT_APP_IMAGE:?Set the tested ARM64 application image}
   platform: linux/arm64
+  pull_policy: never
   logging:
     driver: local
     options: {max-size: 10m, max-file: "3"}
@@ -18,6 +19,7 @@ services:
   qdrant:
     image: ${FINSIGHT_VECTOR_IMAGE:?Set the tested ARM64 vector image}
     platform: linux/arm64
+    pull_policy: never
     restart: unless-stopped
     logging:
       driver: local

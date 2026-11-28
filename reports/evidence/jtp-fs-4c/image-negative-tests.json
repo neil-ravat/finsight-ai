@@ -1,0 +1,34 @@
+{
+  "synthetic_fixture": true,
+  "passed": 7,
+  "checks": [
+    {
+      "case": "wrong_content_id",
+      "rejected": true
+    },
+    {
+      "case": "wrong_architecture",
+      "rejected": true
+    },
+    {
+      "case": "root_user",
+      "rejected": true
+    },
+    {
+      "case": "modified_layers",
+      "rejected": true
+    },
+    {
+      "case": "running_wrong_image",
+      "rejected": true
+    },
+    {
+      "case": "running_mutable_tag",
+      "rejected": true
+    },
+    {
+      "case": "unhealthy_service",
+      "rejected": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Private AWS deployment preparation
 
-**Status: configuration prepared and locally tested; not deployed.** Do not execute the resource-creation commands until explicit AWS authorization and review/remediation of the image advisories recorded in the JTP-FS-4B report. The current pinned images have high/critical scanner findings. A working local demonstration is not a security clearance.
+**Status: configuration prepared and locally tested; not deployed.** Do not execute the resource-creation commands until explicit AWS authorization and acceptance of the retained advisories in the JTP-FS-4C security assessment. The tested candidates have no critical or fixable high findings, but 13 distinct unpatched high advisory IDs remain. A working local demonstration is not a security clearance.
 
 ## Target and architecture
 
@@ -29,7 +29,7 @@ The instance has an auto-assigned public IPv4 solely to reach public SSM/package
 
 ## Files and policy
 
-`deploy/aws-stack.json` defines the VPC, subnet, route/IGW, security group, instance/profile, private S3 bucket and restricted UI tunnel document/policy. No secret or UserData payload is embedded. `deploy/compose.ec2.yaml` adds explicit ARM64 image names, bounded local logs and restart policies while inheriting the tested security settings. `deploy/compose.backup.yaml` adds an explicitly provisioned protected host backup mount. `deploy/finsight.service` starts only prepared data and uses existing images; it never builds or ingests at boot.
+`deploy/aws-stack.json` defines the VPC, subnet, route/IGW, security group, instance/profile, private S3 bucket and restricted UI tunnel document/policy. No secret or UserData payload is embedded. `deploy/compose.ec2.yaml` adds explicit ARM64 image content IDs, bounded local logs and restart policies while inheriting the tested security settings. `deploy/compose.backup.yaml` adds an explicitly provisioned protected host backup mount. `deploy/finsight.service` starts only prepared data and uses existing images; it never builds or ingests at boot.
 
 The EC2 role has only five Session Manager channel/information actions plus `GetObject` for this bucket's `artifacts/` and `backups/`, and `PutObject`/`AbortMultipartUpload` for `backups/`. It cannot enumerate all buckets, delete archives, fetch application credentials or provision resources. The required SSM channel APIs use resource `*` because they do not support instance-level resource scoping. IMDSv2 is required and its hop limit is one; do not mount host AWS credentials into containers. This limits bridge-container access to the instance role, but does not protect against a host administrator or Docker-socket access.
 
@@ -84,13 +84,16 @@ aws cloudformation describe-stacks --stack-name "$STACK" --query 'Stacks[0].Outp
 
 ## Transfer the audited release and offline corpus
 
-The current cloud-preparation branch is local, so cloning public `main` would not retrieve it. Use a source archive from the reviewed **sanitized** commit. Never copy the original development `.git`, `.env` or its history. Example, after image remediation and selection of release tags:
+The current cloud-preparation branch is local, so cloning public `main` would not retrieve it. Use a source archive from the reviewed **sanitized** commit. Never copy the original development `.git`, `.env` or its history. Example, after explicit residual-risk acceptance and AWS authorization:
 
 ```sh
 RELEASE=$(git rev-parse HEAD)
 mkdir -p .private/release
 git archive --format=tar.gz --output ".private/release/source-$RELEASE.tar.gz" "$RELEASE"
-docker save finsight-ai:approved-arm64 finsight-qdrant:approved-arm64 | gzip > .private/release/images.tar.gz
+python3 deploy/verify_images.py
+APP_IMAGE=$(python3 -c 'import json; print(json.load(open("deploy/release-images.json"))["application"]["reference"])')
+VECTOR_IMAGE=$(python3 -c 'import json; print(json.load(open("deploy/release-images.json"))["qdrant"]["reference"])')
+docker save "$APP_IMAGE" "$VECTOR_IMAGE" | gzip > .private/release/images.tar.gz
 shasum -a 256 ".private/release/source-$RELEASE.tar.gz" .private/release/images.tar.gz
 aws s3 cp ".private/release/source-$RELEASE.tar.gz" "s3://$BUCKET/artifacts/source-$RELEASE.tar.gz" --sse AES256 --only-show-errors
 aws s3 cp .private/release/images.tar.gz "s3://$BUCKET/artifacts/images-$RELEASE.tar.gz" --sse AES256 --only-show-errors
@@ -102,7 +105,7 @@ aws s3 cp .private/release/images.tar.gz "s3://$BUCKET/artifacts/images-$RELEASE
 umask 077
 docker run --rm --network none \
   --mount "type=bind,source=$BACKUP_DIR,target=/backups,readonly" \
-  finsight-ai:approved-arm64 python -c 'import shutil,sys; shutil.copyfileobj(open(sys.argv[1],"rb"),sys.stdout.buffer)' \
+  "$APP_IMAGE" python -c 'import shutil,sys; shutil.copyfileobj(open(sys.argv[1],"rb"),sys.stdout.buffer)' \
   "/backups/$BACKUP_NAME" > .private/release/bootstrap.tar.gz
 (cd .private/release && shasum -a 256 bootstrap.tar.gz > bootstrap.sha256)
 aws s3 cp .private/release/bootstrap.tar.gz "s3://$BUCKET/artifacts/bootstrap.tar.gz" --sse AES256 --only-show-errors
@@ -126,9 +129,12 @@ sudo ln -sfn "/opt/finsight/releases/$RELEASE" /opt/finsight/current
 sudo aws s3 cp "s3://$BUCKET/artifacts/images-$RELEASE.tar.gz" /var/lib/finsight-staging/images.tar.gz --region ap-south-1 --only-show-errors
 sudo sha256sum /var/lib/finsight-staging/images.tar.gz
 sudo sh -c 'gzip -dc /var/lib/finsight-staging/images.tar.gz | docker load'
+sudo python3 /opt/finsight/current/deploy/verify_images.py
 ```
 
 Compare each hash with the independent release record **before** extraction/loading. `install -d` creates directories with explicit permissions; `tar -C` selects an empty versioned destination. `ln -sfn` switches only the release pointer. Preserve prior release directories for rollback. Do not rerun this against a nonempty release directory with unreviewed input.
+
+Read `APP_IMAGE` from `/opt/finsight/current/deploy/release-images.json` in the host shell as shown above before using it in the secret-initialization command. The deployment uses local OCI image index IDs (`sha256:...`), not unpublished registry references. A digest-only `docker save` archive loads by image ID and may not restore repository-name aliases on a fresh host. The load check requires the image ID to survive transfer; if it fails, stop instead of falling back to a tag or pulling an image. [Docker 29 uses the containerd image store by default on fresh installations](https://docs.docker.com/engine/storage/containerd/); older image stores may not preserve the OCI index. The selected setup and this check make that an explicit host validation boundary.
 
 The setup script rejects non-Ubuntu-24.04/non-ARM64 hosts, configures Docker's signed apt repository, installs exact documented Docker package versions, starts Docker and creates protected directories. `set -euo pipefail` stops on failed commands, unset variables and failed pipelines. `chmod` controls permissions; `systemctl enable --now` enables boot startup and starts the daemon. `docker version`, `docker compose version`, `docker info`, `df -h /` and `free -h` verify engine/plugin, architecture/resources, free storage and RAM. It does not add users to the Docker group, disable the firewall, fetch live filings or start the application. Host packages beyond the pinned Docker set must be recorded/reviewed after installation; the script has been syntax-checked, not executed on EC2.
 
@@ -144,7 +150,7 @@ sudo install -d -m 0700 /etc/finsight/secrets
 sudo docker run --rm --network none --user 0:0 \
   --mount type=bind,source=/run/finsight-identity.env,target=/input/private.env,readonly \
   --mount type=bind,source=/etc/finsight/secrets,target=/output \
-  finsight-ai:approved-arm64 python scripts/container_secrets.py \
+  "$APP_IMAGE" python scripts/container_secrets.py \
   --env-file /input/private.env --output /output
 sudo rm /run/finsight-identity.env
 ```
@@ -167,8 +173,8 @@ The directory was created mode 0700 for UID 10001. Define a shell helper on the 
 cd /opt/finsight/current
 dc() { sudo docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml "$@"; }
 dc up -d --no-build --wait qdrant
-sudo docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm --no-build prepare python -m finsight.backup restore /backups/bootstrap.tar.gz
-dc run --rm --no-build prepare python -m finsight.lifecycle
+sudo docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm prepare python -m finsight.backup restore /backups/bootstrap.tar.gz
+dc run --rm prepare python -m finsight.lifecycle
 dc up -d --no-build --wait api ui
 dc exec -T ui python scripts/smoke_demo.py --api-url http://api:8000 --ui-url http://127.0.0.1:8501 --output /tmp/http.json
 sudo install -m 0644 deploy/finsight.service /etc/systemd/system/finsight.service
@@ -176,7 +182,7 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now finsight
 ```
 
-`--no-build` uses loaded, tested images. Restore requires an empty volume and invalidates readiness; preparation verifies sources/index and republishes the generation. `--wait` waits for health, not just process creation. The helper keeps project/config selection consistent. Systemd reload reads the new unit; enabling it resumes the prepared stack at boot. `unless-stopped` restarts a crashed process but not an unhealthy running process; monitor `/ready`, inspect logs, and resolve the cause.
+`up --no-build` uses loaded, tested images. `run` has no `--no-build` option; it uses existing images without `--build`, and the deployment override sets `pull_policy: never`. Restore requires an empty volume and invalidates readiness; preparation verifies sources/index and republishes the generation. `--wait` waits for health, not just process creation. The helper keeps project/config selection consistent. Systemd reload reads the new unit; enabling it resumes the prepared stack at boot. `unless-stopped` restarts a crashed process but not an unhealthy running process; monitor `/ready`, inspect logs, and resolve the cause.
 
 From the authorized operator computer, after policy attachment:
 
@@ -195,19 +201,19 @@ Only one writer is allowed. Stop the systemd unit before maintenance so it does 
 sudo systemctl stop finsight
 dc up -d --no-build --wait qdrant
 BACKUP=$(date -u +%Y%m%dT%H%M%SZ).tar.gz
-sudo docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm --no-build prepare sh -c 'umask 077; exec python -m finsight.backup backup "$1"' sh "/backups/$BACKUP"
+sudo docker compose --env-file /etc/finsight/deployment.env -f compose.yaml -f deploy/compose.ec2.yaml -f deploy/compose.backup.yaml run --rm prepare sh -c 'umask 077; exec python -m finsight.backup backup "$1"' sh "/backups/$BACKUP"
 sudo sh -c 'cd /var/backups/finsight; sha256sum "$1" > "$1.sha256"; chmod 0600 "$1.sha256"' sh "$BACKUP"
 sudo aws s3 cp "/var/backups/finsight/$BACKUP" "s3://$BUCKET/backups/$BACKUP" --region ap-south-1 --sse AES256 --only-show-errors
 sudo aws s3 cp "/var/backups/finsight/$BACKUP.sha256" "s3://$BUCKET/backups/$BACKUP.sha256" --region ap-south-1 --sse AES256 --only-show-errors
-dc run --rm --no-build prepare python -m finsight.lifecycle
+dc run --rm prepare python -m finsight.lifecycle
 sudo systemctl start finsight
 ```
 
 The bind mount is outside the primary named volume, but the host backup directory still shares the instance's EBS failure domain. The encrypted versioned S3 upload provides the separate off-host destination. It is not verified until downloaded, checksum-checked and restored. Date-based names avoid replacement; `umask 077` makes archives private. Never use `set -x`, upload `/etc/finsight`, or put credentials in the archive. Bucket lifecycle is retention policy, not evidence that restoration works.
 
-Restore into a disposable project before replacing serving storage: download a selected archive and sidecar, check `sha256sum -c`, then use the same restore/preparation commands with `-p finsight-recovery`. Run health, cache, financial/citation and HTTP checks there; use a different loopback UI port if the original still serves. Keep original volumes until recovery is accepted. The JTP-FS-4B local test exercised exactly this separation; S3 upload/download itself remains untested.
+Restore into a disposable project before replacing serving storage: download a selected archive and sidecar, check `sha256sum -c`, then use the same restore/preparation commands with `-p finsight-recovery`. Run health, cache, financial/citation and HTTP checks there; use a different loopback UI port if the original still serves. Keep original volumes until recovery is accepted. The JTP-FS-4C local test repeated this separation with the patched images; S3 upload/download itself remains untested.
 
-For a code-only rollback: stop the unit, restore `/opt/finsight/current` to the previous reviewed release directory, restore its image names in `/etc/finsight/deployment.env`, then start and run readiness/HTTP checks. Do not roll back data blindly. If the generation changed or is incompatible, restore the matched archive into new volumes, validate it, then switch project/settings while retaining the original. No financial schema migration is introduced here. Never replace DuckDB files while serving, share embedded Qdrant storage with the server, or use `down -v` as a restart command.
+For a code-only rollback: stop the unit, restore `/opt/finsight/current` to the previous reviewed release directory, restore its matched `deploy/release-images.json` and exact digest references in `/etc/finsight/deployment.env`, then start and run readiness/HTTP checks. Do not roll back data blindly. If the generation changed or is incompatible, restore the matched archive into new volumes, validate it, then switch project/settings while retaining the original. No financial schema migration is introduced here. Never replace DuckDB files while serving, share embedded Qdrant storage with the server, or use `down -v` as a restart command.
 
 ## Shutdown and cleanup after approval
 

@@ -1,0 +1,59 @@
+{
+  "status": "residual-risk-acceptance-and-resource-authorization-required",
+  "untriaged_high_critical": 0,
+  "critical_occurrences": 0,
+  "fixable_high_occurrences": 0,
+  "unpatched_high_distinct": 13,
+  "unpatched_high_occurrences": 105,
+  "residual_risk_accepted": false,
+  "aws_resource_authorized": false,
+  "images": {
+    "application": {
+      "reference": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+      "index_digest": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+      "config_digest": "sha256:7aa1eb7a6471e35891e92918c2f7ebe091454890c01f53dcde533fb6130658d6",
+      "platform": "linux/arm64",
+      "user": "10001:10001",
+      "rootfs_diff_ids": [
+        "sha256:1f75ccad0a0d377a87a5f8c58b8a254a5dcfb680fe54cc9cce526208b85968ea",
+        "sha256:32cd810282966864db4a9682260acd23fe216cac3165bbd3a0b933d7bfd78cf3",
+        "sha256:7396ad62fdc7a19d93e0cc631d27d1334158e4b994cd23fb4e8d5023a66ee381",
+        "sha256:c4e08eaf66e502b08e8f93969f9f26fc1bc1fcd2ca755dd2a0ebe2c323be6686",
+        "sha256:83deeecbbef2cdc6544eb605cef8ef7974823c3a442b0cae38142817ef3e86fa",
+        "sha256:7a5f02e06f8af4fbf514790517316e262917babc17bcb0b8920d9e1870004871",
+        "sha256:2394a2df79fe47d51b747254993d56c3d3db977671a95d6714ba79fbd3575946",
+        "sha256:2fa64189e660039ede1159f5125dccc39f2a44b08e2b903d0199b7fb71b9d116",
+        "sha256:64d33763850f63bac52ffda10b9bea33416dc138bf4ab6170311ebe66c7ac1e3",
+        "sha256:358f7fb018fa5f2e318a042040a72117c9e80ab2ab7402738fb7d235fc55428f",
+        "sha256:7a8bc7b74e4826594fe561ba058a3df23c61d28ac5b534a84316c1ec61563b55",
+        "sha256:be29373c11ef1ea8ac85322c4e6471db05ecea903a0494403382cc089330ed16",
+        "sha256:d83147c93244b22d9fa7ece7eaf5786d0013047738075dcc243783fca00ed60b",
+        "sha256:eed002b197543a72b8e8c64badcb4d6c918ccc8be68e9b6d1edd0ed9f9ee8cf4"
+      ]
+    },
+    "qdrant": {
+      "reference": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "index_digest": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "config_digest": "sha256:704c902db8c55b2a5baa849f2c12e946f604c833381f85072c3c8506e0000541",
+      "platform": "linux/arm64",
+      "user": "10001:10001",
+      "rootfs_diff_ids": [
+        "sha256:04e61ff9ed2c84e88795bf7562d69d0980188e2bb6d6152d6fe721383e10db9e",
+        "sha256:21cfd985ae377d939ceb06a66151e683ecb9cb9217fe00628201bacaf879518a",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:d06c830210d26cc659510437c419d593c9a79f39c67def1f35eefce1dbf47540",
+        "sha256:a9fdf9b20dcf653665fd1722a2913619e79bfe76794df472644ca6fc3299a397",
+        "sha256:db4ee5da74fa7f2978e6a82b06c56df2e19309e674dce3e80537a34298c0bc90",
+        "sha256:74b09f2cb80011ece028aa400af5fdde31646a02338d12609eecdcde195755b5",
+        "sha256:aa73b983cebb275880420d89ac3e0de8a4f394e24ae00bf79ad3208d85383e43",
+        "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+        "sha256:206290c6fecee105b5efdd9ed411cc222a06f2be2ff5186afc6b761796f8db1a"
+      ]
+    }
+  },
+  "scope": "Linux ARM64 local verification only; original loopback demo remains on its prior images; disposable candidate stacks stopped after verification. No AWS calls or external push."
+}

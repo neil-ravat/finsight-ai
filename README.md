@@ -14,7 +14,7 @@ This is a dated research snapshot, not live market data.
 ## Start the demo
 
 Run commands from the repository root. Use Python 3.11+ and
-[uv](https://docs.astral.sh/uv/); this workspace was tested with Python 3.14.2.
+[uv](https://docs.astral.sh/uv/); native tests used Python 3.14.2; the hardened Linux ARM64 image uses Python 3.14.10.
 Dependencies are pinned in `uv.lock`.
 
 ```bash
@@ -352,3 +352,5 @@ An authenticated local Qdrant server, FastAPI, Streamlit and one-off offline pre
 The operator-only AWS plan, security gates and commands are in
 [docs/aws-deployment.md](docs/aws-deployment.md). No cloud resources have been created.
 Image vulnerability findings must be resolved or explicitly reviewed before deployment.
+
+The JTP-FS-4C container remediation passed the unchanged 179-test suite and local release checks. The candidate images have zero critical and zero fixable high scanner findings; 13 distinct unpatched high advisory IDs remain explicitly assessed. [Security assessment](docs/aws-security.md), [image lock](deploy/release-images.json), and [milestone handoff](reports/milestone-jtp-fs-4c.md). AWS provisioning remains unauthorized and blocked pending residual-risk acceptance.

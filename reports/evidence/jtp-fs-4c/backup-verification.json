@@ -1,0 +1,10 @@
+{
+  "bytes": 184135245,
+  "sha256": "890f5e26dfd5e85960413840f3e4f0110e15c174e38aa72ba70d978448378153",
+  "mode": "0o600",
+  "uid": 501,
+  "directory_mode": "0o700",
+  "regular_files_scanned": 33,
+  "known_private_value_matches": 0,
+  "separate_from_named_data_volume": true
+}

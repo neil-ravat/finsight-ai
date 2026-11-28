@@ -59,7 +59,7 @@ Open `http://127.0.0.1:8510` when using the port above. The default is 8501; cha
 
 | Section | Purpose |
 |---|---|
-| Pinned `FROM` images and syntax frontend | Fix the exact Python 3.14.2, uv 0.11.0, Qdrant 1.20.0 and build-frontend inputs by digest. Multi-architecture manifests select the host's Linux architecture. |
+| Pinned `FROM` images and syntax frontend | Fix the exact Python 3.14.10/Trixie, build-only uv 0.13.10, Qdrant 1.20.2 and build-frontend inputs by digest. Multi-architecture manifests select the host's Linux architecture. |
 | Shared `base` stage | Keep `/app` source layout so the existing UI script/assets resolve correctly. Set Python/PATH and disable bytecode writes and dependency cache retention. |
 | `COPY pyproject.toml uv.lock` then frozen sync | Install the existing locked core packages. No optional AI extras, no dependency resolution updates. Source imports use `/app/src`; no wheel-layout assumption or extra package build is required. |
 | Explicit source/assets/evaluation/script copies | Include runtime code and the source-checking reference needed by preparation. `.dockerignore` is an allowlist: `.git`, private files, caches, logs and unrelated reports never enter the build context. |
@@ -143,3 +143,5 @@ The test target has no provider credentials. Image/platform compatibility is est
 With this local stack running, run `docker compose exec ui python -c "import socket; print(socket.gethostbyname('api'))"` and inspect `docker compose port ui 8501`. Explain why the first value is a container-network address while the second is a loopback host mapping, then use the UI container to request API `/health` and `/ready` and explain the distinction. Do not print credentials or open new ports. Record your commands/output and explanation separately from Codex's verification.
 
 Official references: [uv Docker integration](https://docs.astral.sh/uv/guides/integration/docker/), [Compose secrets](https://docs.docker.com/compose/how-tos/use-secrets/), [startup dependencies](https://docs.docker.com/compose/how-tos/startup-order/), [Qdrant security](https://qdrant.tech/documentation/security/).
+
+The JTP-FS-4C candidates and outstanding risk acceptance are documented in [the release security review](aws-security.md). The local test target retains uv/pytest; serving images do not. No cloud clearance is implied by successful local tests.

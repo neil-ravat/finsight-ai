@@ -1,40 +1,44 @@
-# JTP-FS-4B security review and deployment gates
+# Container release security — JTP-FS-4C
 
-**Cloud deployment is blocked pending image vulnerability triage/remediation and explicit resource authorization.** Functional tests passed; the current images are not declared secure or production-ready. No image/dependency upgrade was silently substituted for the accepted local baseline.
+**Recommendation: ready for explicit security-exception review, not cleared for AWS deployment.** The tested release eliminates all reported critical and fixable high findings. Thirteen distinct unpatched high advisory IDs remain, each assessed below and in the complete [triage artifact](../reports/evidence/jtp-fs-4c/vulnerability-triage.json). No exception has been accepted. Resource/cost authorization is also outstanding. No AWS resources, Git pushes, paid providers or deployment were performed.
 
-## What was actually examined
+## Comparable scans, 28 November 2026
 
-On 28 November 2026, Trivy **0.76.2** from its official release was downloaded to an ignored local tools directory and its release checksum verified. The vulnerability database reports update time **2026-11-28T13:03:49.996234356Z**. OS, Python packages and detectable binary/lock metadata were scanned in the actual local application and selected ARM64 Qdrant images. The selected application image's filesystem layers equal those of the scanned accepted image. Trivy's exit 0 means the scan completed; it does **not** mean no vulnerabilities.
+Trivy **0.76.2**, current database updated **2026-11-28T13:03:49.996234356Z**, downloaded again at **15:06:03Z**. Both baseline and final local ARM64 runtime images were scanned with this database. The baseline rerun reproduced the recorded counts. Exit zero means the scanner completed, not that vulnerabilities are absent. No advisory ignores, severity overrides or `--ignore-unfixed` filtering were used.
 
-| Image/component | Critical | High | Medium | Low | Unknown |
-|---|---:|---:|---:|---:|---:|
-| Application Debian 12 packages | 9 | 70 | 174 | 133 | 25 |
-| Application system pip | 0 | 0 | 4 | 1 | 0 |
-| Bundled uv Rust binary metadata | 1 | 5 | 9 | 7 | 0 |
-| Qdrant Debian 13 packages | 0 | 56 | 106 | 82 | 15 |
-| Qdrant bundled Node package metadata | 0 | 6 | 2 | 0 | 0 |
-| Qdrant Cargo metadata | 0 | 0 | 1 | 5 | 0 |
+| Runtime image | Critical occurrences | High occurrences | Distinct high/critical IDs | Fixable high/critical occurrences |
+|---|---:|---:|---:|---:|
+| Before: application | 10 | 75 | 49 | 44 |
+| After: application | 0 | 53 | 13 | 0 |
+| Before: Qdrant | 0 | 62 | 22 | 10 |
+| After: Qdrant | 0 | 52 | 13 | 0 |
 
-Counts are **package/advisory occurrences**, not distinct CVEs, reachable exploits or independently confirmed vulnerabilities. Full finding IDs, installed/fixed versions, status and source URLs are retained in `reports/evidence/jtp-fs-4b/vulnerability-summary.json`. The application totals 85 high/critical occurrences; Qdrant 62 high occurrences. No severity was suppressed to make a gate pass.
+Across both images: **60 → 13 distinct high/critical IDs**; **147 → 105 occurrences**. The final 13 IDs are shared by both images. Counts deduplicate advisory identifiers, preserving GHSA labels rather than relabeling them as CVEs. Occurrences are package/target/advisory matches, not independently confirmed exploitable paths. Medium, low and unknown findings remain recorded in the artifact; this milestone prioritizes high/critical. Scanner coverage is bounded and is not a penetration test.
 
-Examples needing review: application `libgnutls30` **3.7.9-2+deb12u5**, with a reported fix at **3.7.9-2+deb12u7** for CVE-2026-33845; `quinn-proto` **0.11.14** embedded in uv, fixed at **0.11.15** for GHSA-4w2j-m93h-cj5j; and uv's reported `zip` **8.1.0** dependency with a critical advisory/fix **9.0.5**. The [Debian tracker](https://security-tracker.debian.org/tracker/CVE-2026-33845) and [upstream advisory](https://github.com/quinn-rs/quinn/security/advisories/GHSA-4w2j-m93h-cj5j) support the first two version findings. Context matters: a build/download tool bundled into a serving image is not automatically an exposed network endpoint. That limits an exploitability claim; it does not erase the finding.
+## Remediation and compatibility
 
-A separate current OSV query covered **137 locked name/version pairs**, including all **66 installed application-venv packages**. It reported no advisory matches for those installed 66; findings were in uninstalled `diskcache 5.6.3` and the older-Python `soupsieve 2.10` branch. This does not contradict Trivy's system pip findings outside the venv, OS findings or binary metadata. OSV/Trivy are bounded known-advisory matching, not proof of absence or a penetration test. The future Ubuntu host and Docker installation were not live-scanned on EC2.
+- Python **3.14.2 / Debian Bookworm → 3.14.10 / Debian Trixie**, pinned by upstream index digest. A current Bookworm candidate still had two critical and 49 high occurrences, including old SQLite/zlib paths. Trixie avoids those older unsupported patch paths; it introduces newer util-linux/QUIC matches, explicitly retained in the assessment. One old critical zlib match, CVE-2023-45853, concerns unbuilt contrib/minizip rather than a demonstrated core-zlib execution path; the triage records that distinction. The Debian-major change is deliberate and fully regression-tested locally, not assumed ABI-compatible.
+- `uv` **0.11.0 → 0.13.10** for build/test only. A true multi-stage image copies only the locked venv and application into serving. Global pip, its vendored dependencies and ensurepip payload are removed; uv, pip, pytest and a compiler are verified absent at runtime. Package metadata for installed runtime code remains intact.
+- Qdrant server **1.20.0 → 1.20.2**, digest-pinned. The entire unused static dashboard is removed; the Rust binary SBOM remains. The upstream 1.20.2 candidate already resolves the earlier high Node dependency matches. Removal is of an unused feature, not deletion of scanner metadata alone.
+- Targeted signed Debian updates: `libzstd1=1.5.7+dfsg-1+deb13u1` in both images and `zlib1g=1:1.3.dfsg+really1.3.1-1+deb13u1` in Qdrant. Package downloads use HTTPS. The selected Python base already contains the zlib fix. No broad apt dist-upgrade or application dependency update occurred.
+- All **66 installed application name/version pairs** and `uv.lock` are unchanged. Qdrant client remains **1.20.0**; only its server changes. Exact Decimal financial logic, retrieval, API contracts and UI source are unchanged.
 
-## Required gate before executing the AWS change set
+Upstream inputs and output image index/config digests are recorded in [the release lock](../deploy/release-images.json). Tests ran on Linux ARM64 under Docker Desktop; this is not an EC2/Ubuntu/Graviton test. See [Docker multi-stage guidance](https://docs.docker.com/build/building/multi-stage/), [uv Docker guidance](https://docs.astral.sh/uv/guides/integration/docker/) and [Qdrant releases](https://github.com/qdrant/qdrant/releases).
 
-1. Review the recorded high/critical findings against upstream/vendor advisories and actual runtime paths. Do not mark every occurrence exploitable or harmless by assumption.
-2. Build candidate patched, digest-pinned base images and Qdrant inputs; remove unnecessary build tools from serving images where justified. Keep the original accepted tags/checkpoint available. Do not run a blanket dependency upgrade or modify financial logic.
-3. Re-run architecture builds, the 179 regression cases, HTTP/cache/numerical/citation checks, Qdrant authentication and restore verification on the exact candidates. Re-scan with a current database. Any remaining high/critical exception needs an explicit, documented rationale and owner before approval.
-4. Verify the selected Ubuntu AMI/Docker package security status, account/IAM policy behavior, SSM availability and the intended regional price estimate. These cloud checks are not yet completed.
-5. Obtain explicit resource/cost authorization. Only then execute the reviewed change set. This milestone did not run AWS account API calls, create a change set, create resources, push Git or enable providers.
+## Remaining risk decision
 
-This is a review/remediation gate, not an instruction to create resources now. Read [deployment steps](aws-deployment.md) and [costs](aws-costs.md) with it.
+[The per-advisory assessment](container-advisories.md) lists exploit prerequisites and controls for all 13 IDs; the JSON also retains every baseline/final package name, installed version, available vendor fix, release status and source link. Some fixes exist in upstream or Debian unstable but **not supported Trixie packages**. We did not mix unstable packages into stable images or introduce custom ABI-sensitive builds merely to lower counts. For example, [SQLite's tracker](https://security-tracker.debian.org/tracker/CVE-2026-119373) identifies a fixed unstable package while Trixie remains vulnerable; [ACL's tracker](https://security-tracker.debian.org/tracker/CVE-2026-54369) documents ABI-related compatibility work.
 
-## Privacy and network boundaries
+The key residual is SQLite's three memory-corruption advisories: FTS5 and SESSION are actually compiled into the app library. The deployed path uses bounded DuckDB queries and a separate Qdrant server, with no user-supplied SQLite queries, databases or changesets. This limits observed exposure but is not a claim that the vulnerable code is patched. Native embedded-Qdrant use or accepting untrusted databases requires a new assessment. OpenSSL advisories concern QUIC, which this TCP HTTP/HTTPS workflow does not use. Privileged mount/ACL/nsenter paths lack the necessary application operations/capabilities. systemd-homed and Perl Archive::Tar are verified absent; ncurses infocmp is present but unused.
 
-Known private identity/key scanning and the existing M09 pattern audit cover current tracked/staged files and local Git objects. A real Docker build-context export confirmed 53 allowed files and zero known secret/private-file matches. Deployment files and the audit cache do not enter application images. Secrets are file-mounted only to recipient services; UI receives none. Container logs from the restored stack were scanned in memory for the actual local SEC identity/contact and vector keys, with zero matches. Reports contain counts/results, not secrets. Privileged host administrators can read mounted secrets; the system does not claim protection from its trusted operator.
+**Before cloud deployment, explicitly accept or reject these retained findings and their stated operating constraints.** If accepted, identify the responsible operator and refresh scans before deployment and when a supported fix appears. No automatic exception, arbitrary expiry waiver or generalized “safe” label is applied. If rejected, wait for maintained vendor patches or authorize a separately scoped replacement/build assessment. Do not start that work automatically.
 
-No inbound SG rules, no SSH key pair, loopback UI only, private Qdrant authentication, IMDSv2 with hop limit one, prefix-limited S3 access, TLS-enforced private/versioned backup storage and non-root/read-only containers are concrete prepared controls. The restricted UI policy explicitly enforces `ssm:SessionDocumentAccessCheck`; a separate maintainer role is required for shells. Effective AWS policies and SSM tunnels remain to be tested after authorization. [AWS documents the session-document access condition](https://docs.aws.amazon.com/service-authorization/latest/reference/list_ssm.html).
+## Release and privacy controls
 
-The host must have outbound SSM and maintenance connectivity. API/Qdrant/preparation remain on the internal network; offline preparation has **no tested live SEC cloud ingestion path**. The UI frontend bridge can egress and has no credentials. SSM protects operator transport; HTTP inside the same-host Docker bridge is not application TLS. No public exposure, enterprise SSO inside the application, cross-host encryption or production readiness is claimed.
+Compose uses exact locally loaded `sha256:...` OCI image index IDs with `pull_policy: never`. `deploy/verify_images.py` checks architecture, non-root UID, image reference and all filesystem layer IDs, optionally against healthy running services. Systemd invokes it before startup. Save/load transfer was exercised locally; the future host must pass the same check. Nothing was pushed to a registry.
+
+Actual running checks preserve UID 10001, read-only roots, all capabilities dropped, no-new-privileges, authenticated private Qdrant, read-only API data, and UI-only loopback publication. The UI has no credential/data mounts. Qdrant uses HTTP only on the same-host internal bridge; this is not cross-host TLS. The UI bridge permits outbound traffic. Zero-ingress AWS policy, IMDSv2, encrypted storage and SSM access remain unchanged and not cloud-tested.
+
+The build-context, saved image layers, archive metadata, backup contents, runtime logs, source/index and local Git history are checked for known private values and relevant patterns, without displaying values. These are bounded checks, not a universal secret-scanner certification. Private development history and actual `.env` remain local. Deployment artifacts contain no application credentials; privileged host operators remain trusted.
+
+Startup, one-writer maintenance, off-volume backup, rollback and cleanup procedures remain in [the deployment guide](aws-deployment.md). An invalid Compose `run --no-build` option was corrected: `run` uses its existing loaded image with no `--build` and with pulling disabled. `up --no-build` remains valid. The tested workflow is offline; there is no authorized/tested cloud live SEC ingestion path. Live LlamaParse/LLM, RAGAS faithfulness and remote deployment remain unverified/unmeasured/unimplemented respectively.
