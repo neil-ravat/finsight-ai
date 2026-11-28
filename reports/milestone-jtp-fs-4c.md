@@ -1,7 +1,7 @@
 # Milestone Handoff Report — FinSight AI / JTP-FS-4C
 
-**Date:** 28 November 2026  
-**Scope:** Container security remediation and local release verification.  
+**Date:** 28 November 2026
+**Scope:** Container security remediation and local release verification.
 **Decision:** Remediation and local verification completed within scope. **Cloud deployment is not cleared:** 13 distinct unpatched high advisory IDs require explicit residual-risk acceptance, followed by separate AWS resource/cost authorization. No new milestone was started.
 
 ## 1. Planned requirements
