@@ -7,12 +7,11 @@ import math
 from datetime import UTC, datetime
 from pathlib import Path
 
-from qdrant_client import QdrantClient
-
 from finsight.config import data_path
 from finsight.documents import extract_sections
 from finsight.facts import FactStore, parse_companyfacts
 from finsight.retrieval import CHUNK_VERSION, MODEL_NAME, chunk_sections
+from finsight.vector_store import open_qdrant
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--output", type=Path, default=Path("reports/evidence/cache-latest.json"))
@@ -45,8 +44,7 @@ checks["duckdb_values_and_raw_observations"] = all(
     and unit == expected[id_]["unit"]
     for id_, raw, value, unit in rows
 )
-client = QdrantClient(path=str(data_path("qdrant")))
-try:
+with open_qdrant() as client:
     points, cursor = client.scroll(
         index["collection"], limit=len(chunks) + 1, with_payload=True, with_vectors=True
     )
@@ -59,8 +57,6 @@ try:
         len(p.vector) == index["dimensions"] and all(math.isfinite(v) for v in p.vector)
         for p in points
     )
-finally:
-    client.close()
 model_files = json.loads(Path("reports/evidence/m04-retrieval.json").read_text())[
     "embedding_model_artifacts"
 ]

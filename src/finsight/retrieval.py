@@ -17,6 +17,7 @@ from qdrant_client import QdrantClient, models
 
 from finsight.config import data_path
 from finsight.text_spans import is_complete, sentence_spans
+from finsight.vector_store import open_qdrant
 
 MODEL_NAME = "BAAI/bge-small-en-v1.5"
 QUERY_INSTRUCTION = "Represent this sentence for searching relevant passages: "
@@ -173,11 +174,9 @@ def build_index(
     ).hexdigest()
     collection = "filings_" + signature[:16]
     index_dir = Path(index_dir) if index_dir is not None else data_path("retrieval")
-    qdrant_dir = Path(qdrant_dir) if qdrant_dir is not None else data_path("qdrant")
     index_dir.mkdir(parents=True, exist_ok=True)
     with _qdrant_lock:
-        client = QdrantClient(path=str(qdrant_dir))
-        try:
+        with open_qdrant(qdrant_dir, client_type=QdrantClient) as client:
             existing = index_dir / "index.json"
             if existing.exists():
                 old = json.loads(existing.read_text())
@@ -223,8 +222,6 @@ def build_index(
             (index_dir / "chunks.json").write_text(json.dumps(chunks, indent=2) + "\n")
             (index_dir / "index.json").write_text(json.dumps(manifest, indent=2) + "\n")
             return {**manifest, "cache_hit": False}
-        finally:
-            client.close()
 
 
 def search_filings(
@@ -236,7 +233,6 @@ def search_filings(
     embedder=None,
 ) -> list[dict]:
     index_dir = Path(index_dir) if index_dir is not None else data_path("retrieval")
-    qdrant_dir = Path(qdrant_dir) if qdrant_dir is not None else data_path("qdrant")
     chunks = json.loads((index_dir / "chunks.json").read_text())
     if backend == "keyword":
         return keyword_search(chunks, request)
@@ -251,8 +247,7 @@ def search_filings(
         if value is not None
     ]
     with _qdrant_lock:
-        client = QdrantClient(path=str(qdrant_dir))
-        try:
+        with open_qdrant(qdrant_dir, client_type=QdrantClient) as client:
             result = client.query_points(
                 collection_name=manifest["collection"],
                 query=list(map(float, vector)),
@@ -264,8 +259,6 @@ def search_filings(
                 {**point.payload, "score": point.score, "backend": "semantic"}
                 for point in result.points
             ]
-        finally:
-            client.close()
 
 
 def main(argv=None):

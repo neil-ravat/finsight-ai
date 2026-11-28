@@ -1,0 +1,123 @@
+name: finsight-local
+
+x-app: &app
+  image: finsight-ai:local
+  build:
+    context: .
+    target: runtime
+  init: true
+  read_only: true
+  tmpfs:
+    - /tmp:size=128m,mode=1777
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  networks: [research]
+
+x-vector: &vector
+  FINSIGHT_MODE: container
+  FINSIGHT_DATA_DIR: /data
+  FINSIGHT_QDRANT_URL: http://qdrant:6333
+  FINSIGHT_QDRANT_API_KEY_FILE: /run/secrets/vector_key
+
+services:
+  qdrant:
+    image: finsight-qdrant:local
+    build:
+      context: .
+      target: vector-server
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [research]
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+      QDRANT__STORAGE__SNAPSHOTS_PATH: /qdrant/storage/snapshots
+      QDRANT__SERVICE__HOST: 0.0.0.0
+    secrets:
+      - source: qdrant_config
+        target: /qdrant/config/local.yaml
+    volumes:
+      - vectors:/qdrant/storage
+    healthcheck:
+      test: [CMD-SHELL, "bash -ec 'exec 3<>/dev/tcp/127.0.0.1/6333; printf \"GET /readyz HTTP/1.0\\r\\n\\r\\n\" >&3; head -1 <&3 | grep -q 200'"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    mem_limit: 768m
+
+  prepare:
+    <<: *app
+    profiles: [maintenance]
+    command: [python, -m, finsight.lifecycle]
+    environment:
+      <<: *vector
+      SEC_USER_AGENT_FILE: /run/secrets/sec_identity
+    secrets:
+      - source: qdrant_write_key
+        target: vector_key
+      - sec_identity
+    volumes:
+      - data:/data
+    depends_on:
+      qdrant: {condition: service_healthy}
+    mem_limit: 2g
+
+  api:
+    <<: *app
+    command: [python, -m, finsight.serve, api]
+    environment:
+      <<: *vector
+      FINSIGHT_API_HOST: 0.0.0.0
+    secrets:
+      - source: qdrant_read_key
+        target: vector_key
+    volumes:
+      - data:/data:ro
+    depends_on:
+      qdrant: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=8)"]
+      interval: 10s
+      timeout: 9s
+      retries: 3
+      start_period: 20s
+    mem_limit: 1g
+
+  ui:
+    <<: *app
+    networks: [research, frontend]
+    command: [python, -m, finsight.serve, ui]
+    environment:
+      FINSIGHT_MODE: container
+      FINSIGHT_API_URL: http://api:8000
+      FINSIGHT_STREAMLIT_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:${FINSIGHT_UI_PORT:-8501}:8501"
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3)"]
+      interval: 10s
+      timeout: 4s
+      retries: 3
+    mem_limit: 512m
+
+networks:
+  frontend: {}
+  research:
+    internal: true
+
+volumes:
+  data:
+  vectors:
+
+secrets:
+  qdrant_config:
+    file: ${FINSIGHT_SECRETS_DIR:?Set the private secrets directory}/qdrant.yaml
+  qdrant_write_key:
+    file: ${FINSIGHT_SECRETS_DIR:?Set the private secrets directory}/qdrant-write-key
+  qdrant_read_key:
+    file: ${FINSIGHT_SECRETS_DIR:?Set the private secrets directory}/qdrant-read-key
+  sec_identity:
+    file: ${FINSIGHT_SECRETS_DIR:?Set the private secrets directory}/sec-identity

@@ -3,8 +3,11 @@
 import argparse
 import subprocess
 import sys
+from contextlib import nullcontext
 
 from finsight.config import PROJECT_ROOT, get_settings
+from finsight.lifecycle import storage_lock
+from finsight.readiness import readiness
 
 
 def main(argv=None):
@@ -15,15 +18,21 @@ def main(argv=None):
     if args.service == "api":
         import uvicorn
 
-        uvicorn.run(
-            "finsight.api:app",
-            host=settings.api_host,
-            port=settings.api_port,
-            workers=1,
-            reload=False,
-            log_level=settings.log_level,
-            access_log=False,
-        )
+        if settings.mode == "container" and not settings.qdrant_url:
+            raise ValueError("Container API requires vector service configuration.")
+        guard = storage_lock() if settings.mode == "container" else nullcontext()
+        with guard:
+            if settings.mode == "container" and readiness()["status"] == "unavailable":
+                raise RuntimeError("A validated data generation is required before serving.")
+            uvicorn.run(
+                "finsight.api:app",
+                host=settings.api_host,
+                port=settings.api_port,
+                workers=1,
+                reload=False,
+                log_level=settings.log_level,
+                access_log=False,
+            )
         return 0
     return subprocess.call(
         [

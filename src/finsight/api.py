@@ -6,10 +6,12 @@ from typing import Literal
 
 import duckdb
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from finsight.config import data_path, get_settings
 from finsight.facts import EvidenceError, FactQuery, FinancialFact
+from finsight.readiness import readiness
 from finsight.research import (
     ResearchAnswer,
     ResearchRequest,
@@ -77,6 +79,11 @@ def create_app(service=None, *, filings_root=None):
             "llm_configured": get_settings().llm_configured,
             "note": "File presence only; data integrity and quality are checked separately.",
         }
+
+    @app.get("/ready")
+    def ready():
+        result = readiness(service.db_path, service.index_dir)
+        return JSONResponse(result, status_code=200 if result["status"] == "ready" else 503)
 
     @app.post("/ask", response_model=ResearchAnswer)
     def ask(request: ResearchRequest):

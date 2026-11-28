@@ -13,6 +13,11 @@ from pydantic import BaseModel, ConfigDict, Field, SecretStr, model_validator
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 ENV_FIELDS = {
+    "FINSIGHT_MODE": "mode",
+    "FINSIGHT_QDRANT_URL": "qdrant_url",
+    "FINSIGHT_QDRANT_API_KEY": "qdrant_api_key",
+    "FINSIGHT_QDRANT_API_KEY_FILE": "qdrant_api_key_file",
+    "SEC_USER_AGENT_FILE": "sec_user_agent_file",
     "SEC_USER_AGENT": "sec_user_agent",
     "FINSIGHT_DATA_DIR": "data_dir",
     "FINSIGHT_API_HOST": "api_host",
@@ -59,12 +64,17 @@ def read_env(path):
 class Settings(BaseModel):
     model_config = ConfigDict(frozen=True, hide_input_in_errors=True)
 
+    mode: Literal["native", "container"] = "native"
+    qdrant_url: str = ""
+    qdrant_api_key: SecretStr = SecretStr("")
+    qdrant_api_key_file: str = ""
+    sec_user_agent_file: str = ""
     sec_user_agent: SecretStr = SecretStr("")
     data_dir: Path = PROJECT_ROOT / "data"
-    api_host: Literal["127.0.0.1", "localhost", "::1"] = "127.0.0.1"
+    api_host: Literal["127.0.0.1", "localhost", "::1", "0.0.0.0"] = "127.0.0.1"
     api_port: int = Field(default=8000, ge=1, le=65535)
     api_url: str = ""
-    ui_host: Literal["127.0.0.1", "localhost", "::1"] = "127.0.0.1"
+    ui_host: Literal["127.0.0.1", "localhost", "::1", "0.0.0.0"] = "127.0.0.1"
     ui_port: int = Field(default=8501, ge=1, le=65535)
     log_level: Literal["info", "warning", "error", "critical"] = "info"
     llama_cloud_api_key: SecretStr = SecretStr("")
@@ -74,14 +84,25 @@ class Settings(BaseModel):
 
     @model_validator(mode="after")
     def validate_local_configuration(self):
-        for field in (self.sec_user_agent, self.llama_cloud_api_key, self.openai_api_key):
+        if self.mode == "native" and "0.0.0.0" in (self.api_host, self.ui_host):
+            raise ValueError("Native listeners must use loopback.")
+        for field in (
+            self.sec_user_agent,
+            self.llama_cloud_api_key,
+            self.openai_api_key,
+            self.qdrant_api_key,
+        ):
             if any(ord(c) < 32 or ord(c) == 127 for c in field.get_secret_value()):
                 raise ValueError("Secret configuration must be a single line.")
         if self.api_url:
             url = urlsplit(self.api_url)
             if (
                 url.scheme != "http"
-                or url.hostname not in {"127.0.0.1", "localhost", "::1"}
+                or url.hostname
+                not in (
+                    {"127.0.0.1", "localhost", "::1"}
+                    | ({"api"} if self.mode == "container" else set())
+                )
                 or url.username
                 or url.password
                 or url.query
@@ -90,6 +111,23 @@ class Settings(BaseModel):
                 or url.port == 0
             ):
                 raise ValueError("The research API URL must be a credential-free loopback URL.")
+        if self.qdrant_url:
+            url = urlsplit(self.qdrant_url)
+            hosts = {"127.0.0.1", "localhost", "::1"}
+            if self.mode == "container":
+                hosts.add("qdrant")
+            if (
+                url.scheme not in {"http", "https"}
+                or url.hostname not in hosts
+                or url.username
+                or url.password
+                or url.query
+                or url.fragment
+                or url.path not in {"", "/"}
+                or url.port == 0
+                or not self.qdrant_api_key.get_secret_value()
+            ):
+                raise ValueError("Vector service requires a private URL and authentication.")
         return self
 
     @property
@@ -114,7 +152,12 @@ _logging_protected = False
 def protect_logs(settings):
     """Redact configured credentials/contact from logging messages and tracebacks."""
     global _logging_protected
-    for field in (settings.sec_user_agent, settings.openai_api_key, settings.llama_cloud_api_key):
+    for field in (
+        settings.sec_user_agent,
+        settings.openai_api_key,
+        settings.llama_cloud_api_key,
+        settings.qdrant_api_key,
+    ):
         value = field.get_secret_value()
         if value:
             _private_values.add(value)
@@ -150,6 +193,18 @@ def get_settings():
     values = read_env(path) if selected or path.exists() else {}
     values.update({key: os.environ[key] for key in ENV_FIELDS if key in os.environ})
     fields = {ENV_FIELDS[key]: value for key, value in values.items()}
+    for name in ("sec_user_agent", "qdrant_api_key"):
+        secret_file = fields.get(name + "_file")
+        if secret_file:
+            if fields.get(name):
+                raise ConfigError("Use either a secret value or its file, not both.")
+            try:
+                value = Path(secret_file).read_text().strip()
+                if not value or len(value) > 16384:
+                    raise ValueError
+            except (OSError, ValueError):
+                raise ConfigError("Required secret file is missing or invalid.") from None
+            fields[name] = value
     # Resolve relative storage paths against the project, independent of the caller's cwd.
     storage = fields.get("data_dir", "data")
     if not storage.strip():

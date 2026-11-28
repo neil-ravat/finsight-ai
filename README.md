@@ -343,3 +343,7 @@ application remains a bounded Apple-only local research MVP.
 - [FastAPI testing](https://fastapi.tiangolo.com/tutorial/testing/)
 - [Streamlit AppTest](https://docs.streamlit.io/develop/api-reference/app-testing/st.testing.v1.apptest)
 - [RAGAS faithfulness API](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/)
+
+## Local Docker Compose
+
+An authenticated local Qdrant server, FastAPI, Streamlit and one-off offline preparation are available on the container branch. Follow [the container setup and operations guide](docs/containers.md). The frontend alone binds a host loopback port; runtime data and secrets stay outside images and Git. Native commands remain supported. See the JTP-FS-4A handoff for actual platform, tests and limitations.

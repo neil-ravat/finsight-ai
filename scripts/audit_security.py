@@ -80,6 +80,7 @@ def audit():
             for value in (
                 settings.openai_api_key.get_secret_value(),
                 settings.llama_cloud_api_key.get_secret_value(),
+                settings.qdrant_api_key.get_secret_value(),
             )
             if value
         ],
