@@ -5,6 +5,7 @@
 *.env.*
 .envrc
 !.env.example
+!deploy/deployment.env.example
 **/.streamlit/secrets*.toml
 **/.streamlit/config.local.toml
 *.local.toml

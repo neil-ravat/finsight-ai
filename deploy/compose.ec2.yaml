@@ -1,0 +1,24 @@
+# Merge with compose.yaml; the local stack remains unchanged.
+x-release: &release
+  image: ${FINSIGHT_APP_IMAGE:?Set the tested ARM64 application image}
+  platform: linux/arm64
+  logging:
+    driver: local
+    options: {max-size: 10m, max-file: "3"}
+
+services:
+  api:
+    <<: *release
+    restart: unless-stopped
+  ui:
+    <<: *release
+    restart: unless-stopped
+  prepare:
+    <<: *release
+  qdrant:
+    image: ${FINSIGHT_VECTOR_IMAGE:?Set the tested ARM64 vector image}
+    platform: linux/arm64
+    restart: unless-stopped
+    logging:
+      driver: local
+      options: {max-size: 10m, max-file: "3"}

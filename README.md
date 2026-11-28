@@ -347,3 +347,8 @@ application remains a bounded Apple-only local research MVP.
 ## Local Docker Compose
 
 An authenticated local Qdrant server, FastAPI, Streamlit and one-off offline preparation are available on the container branch. Follow [the container setup and operations guide](docs/containers.md). The frontend alone binds a host loopback port; runtime data and secrets stay outside images and Git. Native commands remain supported. See the JTP-FS-4A handoff for actual platform, tests and limitations.
+# Private AWS deployment preparation
+
+The operator-only AWS plan, security gates and commands are in
+[docs/aws-deployment.md](docs/aws-deployment.md). No cloud resources have been created.
+Image vulnerability findings must be resolved or explicitly reviewed before deployment.

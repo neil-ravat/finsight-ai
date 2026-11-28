@@ -1,0 +1,10 @@
+# Explicit host destination, outside the primary Docker data volume.
+# Pre-create it with mode 0700 and owner 10001; Compose must not create it as root.
+services:
+  prepare:
+    volumes:
+      - type: bind
+        source: ${FINSIGHT_BACKUP_DIR:?Set a separate protected backup directory}
+        target: /backups
+        bind:
+          create_host_path: false
