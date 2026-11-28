@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-28T14:20:32.808025+00:00",
+  "allocated_kib": {
+    "data": 387440,
+    "models": 196208,
+    "duckdb": 780,
+    "backup": 179828,
+    "vectors": 1296
+  },
+  "method": "du -sk inside running containers; data includes the test backup"
+}

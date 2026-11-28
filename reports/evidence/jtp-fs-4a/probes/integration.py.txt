@@ -1,0 +1,15 @@
+import json,os,socket
+import httpx
+from pathlib import Path
+checks=[]
+with httpx.Client(base_url='http://api:8000',timeout=90) as client:
+ r=client.get('/ready');assert r.status_code==200 and r.json()['status']=='ready';checks.append({'check':'readiness','result':r.json()})
+ assert socket.gethostbyname('api')!='127.0.0.1';assert socket.gethostbyname('qdrant')!='127.0.0.1';checks.append({'check':'compose DNS resolves peers','passed':True})
+ for i in range(20):
+  r=client.post('/ask',json={'question':'Apple revenue growth from 2025 to 2026'}) if i%2==0 else client.post('/search',json={'query':'Why did iPhone net sales increase in 2026?','backend':'semantic','section':'7'})
+  assert r.status_code==200
+ checks.append({'check':'20 sequential warm financial and semantic requests','passed':True})
+assert not any(k in os.environ for k in ['SEC_USER_AGENT','SEC_USER_AGENT_FILE','OPENAI_API_KEY','LLAMA_CLOUD_API_KEY','FINSIGHT_QDRANT_API_KEY','FINSIGHT_QDRANT_API_KEY_FILE'])
+assert not Path('/run/secrets').exists();assert not Path('/data/finsight.duckdb').exists()
+checks.append({'check':'frontend has no secrets or financial volume','passed':True})
+print(json.dumps(checks,indent=2))

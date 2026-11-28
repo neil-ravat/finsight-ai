@@ -14,7 +14,9 @@
 !tests/
 !tests/*.py
 !reports/
+reports/**
 !reports/evidence/
+reports/evidence/**
 !reports/evidence/m04-retrieval.json
 **/__pycache__/
 **/.env*

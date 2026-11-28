@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-28T14:30:03.165831+00:00",
+  "public_base": "0fc80a566319c208dedac8d7ffd405c880e31ff3",
+  "implementation_commit": "3635790cd1bb640141b504d254f54a95fe49fc77",
+  "branch": "codex/jtp-fs-4a-containers",
+  "original_private_head_unchanged": true,
+  "original_private_tracked_files_unchanged": true,
+  "original_env_hash_unchanged": true,
+  "private_env_exists_locally": true,
+  "private_commit_objects_in_public_repository": 0,
+  "public_repository_tags": 0,
+  "origin_main_locally_still_public_base": true,
+  "all_author_committer_emails_github_noreply": true,
+  "known_secret_contact_or_workstation_path_matches": 0,
+  "working_files_scanned": 94,
+  "git_commit_objects_scanned": 2,
+  "protected_financial_frontend_lock_and_evaluation_files_unchanged": true,
+  "scope": "Before handoff commit; known-value scan includes both vector keys and SEC identity/contact; no remote fetch or push."
+}

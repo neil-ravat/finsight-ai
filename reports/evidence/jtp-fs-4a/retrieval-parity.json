@@ -1,0 +1,74 @@
+[
+  {
+    "case": "manufacturing",
+    "backend": "semantic",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "manufacturing",
+    "backend": "keyword",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "tariffs",
+    "backend": "semantic",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "tariffs",
+    "backend": "keyword",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "iphone",
+    "backend": "semantic",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "iphone",
+    "backend": "keyword",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "mac",
+    "backend": "semantic",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "mac",
+    "backend": "keyword",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "macro",
+    "backend": "semantic",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "macro",
+    "backend": "keyword",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "assembly",
+    "backend": "semantic",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  },
+  {
+    "case": "assembly",
+    "backend": "keyword",
+    "same_hit": true,
+    "same_ordered_chunk_ids": true
+  }
+]

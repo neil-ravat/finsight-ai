@@ -1,0 +1,8 @@
+import httpx,json
+with httpx.Client(base_url='http://api:8000',timeout=90) as c:
+ health=c.get('/health');ready=c.get('/ready');assert health.status_code==200;assert ready.status_code==503;assert ready.json()['status']=='degraded';assert ready.json()['capabilities']=={'financial':True,'keyword':True,'semantic':False}
+ keyword=c.post('/search',json={'query':'tariffs','backend':'keyword'});assert keyword.status_code==200 and keyword.json()
+ facts=c.post('/facts',json={'metric':'revenue','period_end':'2026-09-26'});assert facts.status_code==200 and facts.json()['value']=='478834000000.000000'
+ semantic=c.post('/search',json={'query':'tariffs','backend':'semantic'});assert semantic.status_code==503
+ answer=c.post('/ask',json={'question':'How can tariffs harm Apple?','backend':'semantic'});assert answer.json()['status']=='unavailable' and not answer.json()['sources']
+ print(json.dumps({'health_status':health.status_code,'readiness_status':ready.status_code,'readiness':ready.json(),'keyword_status':keyword.status_code,'facts_status':facts.status_code,'semantic_status':semantic.status_code,'semantic_answer_status':answer.json()['status']},indent=2))

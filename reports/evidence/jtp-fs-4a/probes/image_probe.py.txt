@@ -1,0 +1,7 @@
+import hashlib,json,importlib.metadata as md,os,platform,tomllib
+from pathlib import Path
+root=Path('/app');locked={(x['name'],x['version']) for x in tomllib.loads((root/'uv.lock').read_text())['package']};installed={d.metadata['Name'].lower().replace('_','-'):d.version for d in md.distributions()};mismatches={k:v for k,v in installed.items() if (k,v) not in locked};assert not mismatches
+assert not any(name in installed for name in ['openai','llama-cloud','ragas','diskcache','pytest','ruff'])
+assert not (root/'.git').exists() and not (root/'.env').exists() and not (root/'.private').exists();assert not list(Path('/data').iterdir())
+paths=[*root.joinpath('src').rglob('*.py'),*root.joinpath('scripts').glob('*.py'),root/'streamlit_app.py',root/'uv.lock',root/'pyproject.toml',*root.joinpath('assets').rglob('*')];paths=[p for p in paths if p.is_file()]
+print(json.dumps({'python':platform.python_version(),'platform':platform.platform(),'os_release':Path('/etc/os-release').read_text(),'uid':os.getuid(),'installed_distributions':installed,'lock_mismatches':mismatches,'private_files_present':False,'optional_ai_and_test_packages_absent':True,'source_hashes':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}},indent=2))

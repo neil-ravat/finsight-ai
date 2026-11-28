@@ -1,0 +1,11 @@
+import json
+from streamlit.testing.v1 import AppTest
+app=AppTest.from_file('streamlit_app.py',default_timeout=30).run()
+assert not app.exception
+next(x for x in app.text_area if x.label=='Research question').set_value('Apple revenue growth from 2025 to 2026')
+next(x for x in app.button if x.label=='Research').click().run()
+assert not app.exception
+rendered='\n'.join(str(x.value) for x in app.markdown)
+assert '15.06%' in rendered and '478,834,000,000' in rendered and '416,161,000,000' in rendered
+assert '0000320193-26-000026' in rendered
+print(json.dumps({'streamlit_app_test':'passed using actual API, no HTTP mocks','result':'15.06%','formatted_operands':True,'sec_accession_visible':True,'exceptions':0}))

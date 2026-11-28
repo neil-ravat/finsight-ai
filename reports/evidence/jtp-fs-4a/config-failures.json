@@ -1,0 +1,80 @@
+[
+  {
+    "check": "incorrect_service_url",
+    "command": [
+      "docker",
+      "compose",
+      "run",
+      "--rm",
+      "--no-deps",
+      "-e",
+      "FINSIGHT_API_URL=http://unapproved.example:8000",
+      "api",
+      "python",
+      "-m",
+      "finsight.serve",
+      "api"
+    ],
+    "exit_code": 1,
+    "rejected": true
+  },
+  {
+    "check": "missing_secret_file",
+    "command": [
+      "docker",
+      "compose",
+      "run",
+      "--rm",
+      "--no-deps",
+      "-e",
+      "FINSIGHT_QDRANT_API_KEY_FILE=/run/secrets/missing",
+      "api",
+      "python",
+      "-m",
+      "finsight.serve",
+      "api"
+    ],
+    "exit_code": 1,
+    "rejected": true
+  },
+  {
+    "check": "missing_vector_settings",
+    "command": [
+      "docker",
+      "compose",
+      "run",
+      "--rm",
+      "--no-deps",
+      "-e",
+      "FINSIGHT_QDRANT_URL=",
+      "api",
+      "python",
+      "-m",
+      "finsight.serve",
+      "api"
+    ],
+    "exit_code": 1,
+    "rejected": true
+  },
+  {
+    "check": "missing_duckdb_generation",
+    "result": {
+      "status_code": 503,
+      "response": {
+        "status": "unavailable",
+        "capabilities": {
+          "financial": false,
+          "keyword": false,
+          "semantic": false
+        },
+        "failures": [
+          "financial_data_unavailable",
+          "retrieval_manifest_invalid",
+          "validated_generation_missing_or_changed"
+        ],
+        "observations": 0,
+        "chunks": 0
+      }
+    }
+  }
+]

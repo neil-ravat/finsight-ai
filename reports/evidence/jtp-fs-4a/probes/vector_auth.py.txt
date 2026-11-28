@@ -1,0 +1,15 @@
+import json,httpx
+from pathlib import Path
+from finsight.config import get_settings
+from finsight.vector_store import open_qdrant
+from finsight.facts import FactStore
+key=get_settings().qdrant_api_key.get_secret_value();url=get_settings().qdrant_url
+with httpx.Client(base_url=url,timeout=10) as c:
+ unauth=c.get('/collections');assert unauth.status_code in (401,403)
+ auth=c.get('/collections',headers={'api-key':key});assert auth.status_code==200
+ write=c.put('/collections/forbidden-probe',headers={'api-key':key},json={'vectors':{'size':384,'distance':'Cosine'}});assert write.status_code==403
+with open_qdrant() as c:
+ m=json.loads(Path('/data/retrieval/index.json').read_text());info=c.get_collection(m['collection'])
+ assert info.config.params.vectors.size==384 and info.config.params.vectors.distance.value=='Cosine'
+with FactStore(read_only=True) as store: observations=store.db.execute('SELECT count(*) FROM facts').fetchone()[0]
+print(json.dumps({'unauthenticated':unauth.status_code,'read_key_read':auth.status_code,'read_key_write':write.status_code,'dimensions':384,'distance':'Cosine','observations':observations,'points':info.points_count}))

@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-11-28T14:31:02.505224+00:00",
+  "working_files_scanned": 99,
+  "git_objects_scanned": {
+    "blob": 109,
+    "commit": 2,
+    "tag": 0
+  },
+  "staged_changed_files": 24,
+  "remote_count": 1,
+  "exclusions": {
+    ".env": true,
+    ".env.production": true,
+    ".env.backup": true,
+    "local.env": true,
+    ".envrc": true,
+    ".streamlit/secrets.toml": true,
+    ".streamlit/secrets.production.toml": true,
+    ".streamlit/config.local.toml": true,
+    "secrets/provider.json": true,
+    "credentials/service.json": true,
+    "private.key": true,
+    "private.pem": true,
+    "data/sec/response.json": true,
+    "data/finsight.duckdb": true,
+    "data/qdrant/storage.sqlite": true,
+    "data/models/model.onnx": true,
+    ".venv/pyvenv.cfg": true,
+    "logs/server.log": true
+  },
+  "public_template_tracked": true,
+  "findings": [],
+  "publication_ready": true,
+  "limitations": "Local Git objects/index/working files only; no remote fetch. Known-value and pattern checks are not a comprehensive secret-scanner certification. Binary images need separate visual review. No history was changed."
+}

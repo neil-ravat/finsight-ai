@@ -1,0 +1,29 @@
+{
+  "algorithm": "sha256",
+  "scope": "Every evidence file except this manifest; private runtime inputs excluded",
+  "files": {
+    "README.md": "81e1a2c02ba52103d8813e53a274a1396c5499409ed3b6a6d53affafb3a59467",
+    "cache.json": "feb9b7de480fa7272f98fdc64fc66ee337f69925792f904983739ca8e6413c61",
+    "commands.json": "1cfec2c254f1907092dcfd58dd9b9339caff042f1f20e649ebb7fa8d7848861c",
+    "config-failures.json": "737d3a86662dd8d48d0fe25e41ddda2656935bb8dab29f4b3b63ceb938f2fe31",
+    "context-security.json": "8b7a8237b9ce3bcf1fdadcdf994ab1fef763ba7ae3c5f3844cc0503d84258beb",
+    "evaluation.json": "5c244d8c3243c789d289813197c6dce67349bddab8ed14e25854fc1b8f7e914f",
+    "handoff-security.json": "fc17e4ab5586a0f57d40de0027723dfb4f35980879827784c23838b0e1e1416f",
+    "host-ui.json": "9fb7f57c79c4285aa526b4d4aae780fdb0f9d16ce197ef2dd91017f2b7df2eb5",
+    "http.json": "7c82ee072e86205f07c2a698d42ce34bd4343c84b890a52c4fd73b07cca5d725",
+    "image-environment.json": "f2e88e62bf8f797ee38225896128ebc550403fd37e9654b87f44977ceacd1ec9",
+    "implementation-security.json": "41008d0e09f47c1a77997e9f46b06d2823268d963037ae8806a6088b87e43400",
+    "log-privacy.json": "317c3c92d9e54e98a13070902c918019fb114fffa2d5903867ebcb98bc7ac4d3",
+    "network-images.json": "8ace2096bfe49728a5e159fcc68f8f3a7e3e7d89a9545c3460f808ec89a7968e",
+    "probes/image_probe.py.txt": "1d560075425ffd359e5693b5e2bbd7e6f71ff4148e863dc22a88c20027d9a46c",
+    "probes/integration.py.txt": "05abe4302b45d5b20669bef1e625f6ab5544d3a2278d30bfc7d0e93c1b20f112",
+    "probes/outage.py.txt": "857117061a4d77d32230af6f556b759db49ad81c3d4dda9f5b173eab26f01fc1",
+    "probes/ui_probe.py.txt": "2b7107e85c346ddf2726e52babe32c96ce02f272e4354573f4664d6d84eded0b",
+    "probes/vector_auth.py.txt": "addbc31e4e53173d9f960836a5d32b0851f5b3537815e480ccca9c17f6c2151b",
+    "repository-safety.json": "e8904ea51da8554bc1e63300964e2e38c778847fb80fd8aea6735e763cfe18e0",
+    "resource-samples.json": "68589e6b1eddefbf33509a1c452d07394224790dd131be09d6f0f8dedc49ec7e",
+    "resources.json": "32e76a67541b47f8db5d58b0d5c1f1ef7b282da5856201c8cd086ef3c8412668",
+    "retrieval-parity.json": "59aed2c274c13f00340b8270383701b3084187efd2907ff6506cc8a2e0b89204",
+    "storage.json": "478f5d662d324c813bb889844654b2735ce990de9cb33a782947b3b7f2b58abc"
+  }
+}

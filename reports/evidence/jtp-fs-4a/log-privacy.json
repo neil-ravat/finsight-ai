@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-28T14:25:41.051745+00:00",
+  "checks": [
+    {
+      "container": "finsight-local-api-1",
+      "log_command_exit_code": 0,
+      "known_secret_matches": 0
+    },
+    {
+      "container": "finsight-local-ui-1",
+      "log_command_exit_code": 0,
+      "known_secret_matches": 0
+    },
+    {
+      "container": "finsight-local-qdrant-1",
+      "log_command_exit_code": 0,
+      "known_secret_matches": 0
+    }
+  ],
+  "method": "In-memory known SEC identity/contact and generated vector-key scan; no raw logs saved in public evidence."
+}
