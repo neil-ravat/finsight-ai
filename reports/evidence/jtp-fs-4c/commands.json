@@ -550,5 +550,29 @@
       "PYTHONPATH": "src",
       "FINSIGHT_ENV_FILE": ".private/security.env"
     }
+  },
+  {
+    "phase": "staged-security",
+    "checked_at": "2026-11-28T15:30:00.177113+00:00",
+    "command": "'<private-repository>/.venv/bin/python' scripts/audit_security.py --output .private/jtp-fs-4c/staged-security-result.json",
+    "exit_code": 0,
+    "elapsed_seconds": 4.12,
+    "output": "{\n  \"checked_at\": \"2026-11-28T15:30:00.155017+00:00\",\n  \"working_files_scanned\": 157,\n  \"git_objects_scanned\": {\n    \"blob\": 177,\n    \"commit\": 5,\n    \"tag\": 0\n  },\n  \"staged_changed_files\": 32,\n  \"remote_count\": 1,\n  \"exclusions\": {\n    \".env\": true,\n    \".env.production\": true,\n    \".env.backup\": true,\n    \"local.env\": true,\n    \".envrc\": true,\n    \".streamlit/secrets.toml\": true,\n    \".streamlit/secrets.production.toml\": true,\n    \".streamlit/config.local.toml\": true,\n    \"secrets/provider.json\": true,\n    \"credentials/service.json\": true,\n    \"private.key\": true,\n    \"private.pem\": true,\n    \"data/sec/response.json\": true,\n    \"data/finsight.duckdb\": true,\n    \"data/qdrant/storage.sqlite\": true,\n    \"data/models/model.onnx\": true,\n    \".venv/pyvenv.cfg\": true,\n    \"logs/server.log\": true\n  },\n  \"public_template_tracked\": true,\n  \"publication_ready\": true,\n  \"limitations\": \"Local Git objects/index/working files only; no remote fetch. Known-value and pattern checks are not a comprehensive secret-scanner certification. Binary images need separate visual review. No history was changed.\"\n}\nRedacted finding count: 0\n",
+    "required_environment": {
+      "PYTHONPATH": "src",
+      "FINSIGHT_ENV_FILE": ".private/security.env"
+    }
+  },
+  {
+    "phase": "committed-security",
+    "checked_at": "2026-11-28T15:30:58.713751+00:00",
+    "command": "'<private-repository>/.venv/bin/python' scripts/audit_security.py --output .private/jtp-fs-4c/committed-security-result.json",
+    "exit_code": 0,
+    "elapsed_seconds": 4.25,
+    "output": "{\n  \"checked_at\": \"2026-11-28T15:30:58.690609+00:00\",\n  \"working_files_scanned\": 157,\n  \"git_objects_scanned\": {\n    \"blob\": 177,\n    \"commit\": 6,\n    \"tag\": 0\n  },\n  \"staged_changed_files\": 0,\n  \"remote_count\": 1,\n  \"exclusions\": {\n    \".env\": true,\n    \".env.production\": true,\n    \".env.backup\": true,\n    \"local.env\": true,\n    \".envrc\": true,\n    \".streamlit/secrets.toml\": true,\n    \".streamlit/secrets.production.toml\": true,\n    \".streamlit/config.local.toml\": true,\n    \"secrets/provider.json\": true,\n    \"credentials/service.json\": true,\n    \"private.key\": true,\n    \"private.pem\": true,\n    \"data/sec/response.json\": true,\n    \"data/finsight.duckdb\": true,\n    \"data/qdrant/storage.sqlite\": true,\n    \"data/models/model.onnx\": true,\n    \".venv/pyvenv.cfg\": true,\n    \"logs/server.log\": true\n  },\n  \"public_template_tracked\": true,\n  \"publication_ready\": true,\n  \"limitations\": \"Local Git objects/index/working files only; no remote fetch. Known-value and pattern checks are not a comprehensive secret-scanner certification. Binary images need separate visual review. No history was changed.\"\n}\nRedacted finding count: 0\n",
+    "required_environment": {
+      "PYTHONPATH": "src",
+      "FINSIGHT_ENV_FILE": ".private/security.env"
+    }
   }
 ]

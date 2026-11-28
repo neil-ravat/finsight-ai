@@ -6,11 +6,13 @@
     "backup-verification.json": "07bcb1ce8d4ad8e1c383af1abd968d695e5331a6555a770883efc8a1a38b1a8b",
     "build-inputs.json": "719aa35855974037b96bc49f6b83a787ac1e66f1835d201352a960bd4311f1e4",
     "cache.json": "f86dc7dfe285bb8365bcaf52ccd8ed0ed3bae8ae36a2dfdff4d715a63121368b",
-    "commands.json": "e1ea104e00e486cf5e7dbc1f36ffdc8aa63d3c12480a2ed7d0982f9d9eaa4902",
+    "commands.json": "ac1bdb5caa6e0f0fb753c4b66371549ace23eb9e64d0402f955ec472a33878c9",
+    "committed-security-result.json": "5b199e16ceaeeee2986098ea58c39dd4a14e8cc10905ae874b2192a456ce75e4",
     "context-security.json": "8b7a8237b9ce3bcf1fdadcdf994ab1fef763ba7ae3c5f3844cc0503d84258beb",
     "deployment-gate.json": "ab57c215850bbc0ecd3d24e4e4e4a4ae7f45dabda9b21d491f2fadf5b2ebea65",
     "evaluation.json": "1b8fe9491f0e94fbf3bfdd3fa731d4026a4713d6a73ce916577f3677ce3dd655",
     "evidence-security-result.json": "a25660f0acde7e908817b2b56a0e96d8f6fd6ca95177fd99843cba02926a7939",
+    "handoff-security-result.json": "0d0816749fbf2d143fa889d38cf574d1f916f6bcdd1e71c026a5a62dcc2651ee",
     "http.json": "4f3458329257d6fc58a8975235207a6bfc5d29e91071cdb5c68e05ea47b41ccf",
     "image-archive-verification.json": "7b31685c0ddb3c7ac33e3878df32f596bae36209bee6de661757a752df051592",
     "image-negative-tests.json": "d91310e5459414fe233d62805d2ae2623251dd9b1d0deb4a2d2414f8d7caa989",
@@ -18,6 +20,7 @@
     "package-changes.json": "53c8f8b7bff8eed3a5d2d3c414f31488d83913a9f352f10c7927879b7daca3bc",
     "repository-safety.json": "22160940c503cb023ef43b4371436b9ec65809c40521863a5028efd57697bde1",
     "runtime-security.json": "8c020505572a54e68b03f60c4ca6b758069390f680595180fedbb1ad07f2d5db",
+    "staged-security-result.json": "351448e37e1f4a5da8d32fcf6cf79ed7dce58df3cbb1fb7f7f496b2dc1116fd7",
     "vulnerability-triage.json": "16d984a657c599046fcf43c58ab6c930abbbf7466ff5672526ae81dd809c7ea5",
     "working-security-result.json": "f5c995dac69f57b159e7159aa3eecbd68aea7857b3ea3554a8017a580bb3382b"
   }
