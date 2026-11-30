@@ -354,3 +354,20 @@ The operator-only AWS plan, security gates and commands are in
 Image vulnerability findings must be resolved or explicitly reviewed before deployment.
 
 The JTP-FS-4C container remediation passed the unchanged 179-test suite and local release checks. The candidate images have zero critical and zero fixable high scanner findings; 13 distinct unpatched high advisory IDs remain explicitly assessed. [Security assessment](docs/aws-security.md), [image lock](deploy/release-images.json), and [milestone handoff](reports/milestone-jtp-fs-4c.md). AWS provisioning remains unauthorized and blocked pending residual-risk acceptance.
+
+
+## Independent review corrections — 30 November 2026
+
+The corrected container includes the existing Streamlit theme and explicit formula text color.
+Numerical questions requesting margin growth, non-USD currency conversion or EPS together
+with supported facts now return an explicit unsupported response without a partial amount.
+Supported single-year margins and revenue/net-income growth calculations are unchanged.
+Filing-date `as_of` eligibility is applied before keyword/vector ranking; synthetic multiple-filing
+cases test this without adding a genuine filing to the corpus. The `/search` request accepts
+an optional validated `as_of` date; existing requests and response shapes remain compatible.
+
+The prior review ZIP is historical. Its scan-summary `image_id` labels used Trivy `ArtifactID`
+instead of the deployment identity. The [correction handoff](reports/milestone-review-corrections.md)
+and [identity reconciliation](reports/evidence/review-corrections/image-identity-reconciliation.json)
+record the distinction and newly scanned candidate. No previous security approval transfers
+to a rebuilt image. [Current image lock](deploy/release-images.json).

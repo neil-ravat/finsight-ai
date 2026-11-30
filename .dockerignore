@@ -5,6 +5,9 @@
 !src/
 !src/**/*.py
 !streamlit_app.py
+!.streamlit/
+.streamlit/**
+!.streamlit/config.toml
 !assets/
 !assets/**
 !evaluation/

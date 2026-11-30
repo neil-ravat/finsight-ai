@@ -30,6 +30,33 @@ def test_growth_and_margin_show_explicit_calculations(service):
     assert len(margin.sources) == 2
 
 
+@pytest.mark.parametrize(
+    "question,explanation",
+    [
+        ("Apple net profit margin growth from 2024 to 2025", "margin"),
+        ("Apple net income margin year-over-year 2025", "margin"),
+        ("Apple net profit margin YoY 2025", "margin"),
+        ("Apple revenue in EUR in 2025", "USD"),
+        ("Apple revenue in euros 2025", "USD"),
+        ("Apple revenue 2025 in €", "USD"),
+        ("Apple revenue and EPS 2025", "per-share"),
+        ("Apple EPS and revenue 2025", "per-share"),
+        ("Apple revenue and earnings per share 2025", "per-share"),
+    ],
+)
+def test_unsupported_question_parts_are_not_silently_ignored(service, question, explanation):
+    result = service.answer(ResearchRequest(question=question))
+    assert result.status == "unsupported"
+    assert explanation in result.answer
+    assert result.facts == [] and result.sources == [] and result.calculation is None
+
+
+def test_explicit_usd_still_returns_supported_exact_facts(service):
+    result = service.answer(ResearchRequest(question="Apple revenue in USD in 2025"))
+    assert result.status == "answered"
+    assert result.facts[0]["unit"] == "USD" and result.facts[0]["value"] == Decimal("125")
+
+
 @pytest.mark.parametrize("right", [Decimal("0"), Decimal("-1"), Decimal("NaN")])
 def test_bad_denominator_rejected(right):
     with pytest.raises(ValueError):

@@ -1,4 +1,6 @@
-# Container release security — JTP-FS-4C
+# Container release security — JTP-FS-4C (historical baseline)
+
+**Current candidate:** the [30 November correction report](../reports/milestone-review-corrections.md) and [fresh security assessment](../reports/evidence/review-corrections/security-assessment.json) supersede the image-specific results below. Earlier acceptance is not transferred to the rebuilt application. The current lock identifies the new candidate; this document retains the dated 4C baseline.
 
 **Recommendation: ready for explicit security-exception review, not cleared for AWS deployment.** The tested release eliminates all reported critical and fixable high findings. Thirteen distinct unpatched high advisory IDs remain, each assessed below and in the complete [triage artifact](../reports/evidence/jtp-fs-4c/vulnerability-triage.json). No exception has been accepted. Resource/cost authorization is also outstanding. No AWS resources, Git pushes, paid providers or deployment were performed.
 

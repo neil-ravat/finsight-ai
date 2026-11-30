@@ -1,6 +1,6 @@
 # Private AWS deployment preparation
 
-**Status: configuration prepared and locally tested; not deployed.** Do not execute the resource-creation commands until explicit AWS authorization and acceptance of the retained advisories in the JTP-FS-4C security assessment. The tested candidates have no critical or fixable high findings, but 13 distinct unpatched high advisory IDs remain. A working local demonstration is not a security clearance.
+**Status: configuration prepared and locally tested; not deployed.** Do not execute the resource-creation commands until explicit AWS authorization and acceptance of the retained advisories in the [current correction security assessment](../reports/evidence/review-corrections/security-assessment.json). The tested candidates have no critical or fixable high findings, but 13 distinct unpatched high advisory IDs remain. A working local demonstration is not a security clearance.
 
 ## Target and architecture
 

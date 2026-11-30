@@ -23,6 +23,7 @@ FROM base AS application
 COPY --from=dependencies /app/.venv /app/.venv
 COPY src ./src
 COPY streamlit_app.py ./
+COPY .streamlit/config.toml ./.streamlit/config.toml
 COPY assets ./assets
 COPY evaluation ./evaluation
 COPY scripts ./scripts

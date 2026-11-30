@@ -251,6 +251,26 @@ class ResearchService:
                 route="financial",
                 answer="Specify Apple or AAPL in the numerical question; only Apple is supported.",
             )
+        if re.search(r"\beps\b|earnings[ -]+per[ -]+share", question):
+            return ResearchAnswer(
+                status="unsupported",
+                route="financial",
+                answer=(
+                    "EPS and other per-share metrics are unsupported; no partial answer returned."
+                ),
+            )
+        if re.search(
+            r"\b(eur|euros?|gbp|pounds?|inr|rupees?|jpy|yen|cny|rmb|yuan|cad|aud|chf"
+            r"|canadian dollars?|australian dollars?|swiss francs?|convert|conversion)\b|[€£¥₹]",
+            question,
+        ):
+            return ResearchAnswer(
+                status="unsupported",
+                route="financial",
+                answer=(
+                    "Financial facts are reported in USD only; currency conversion is unsupported."
+                ),
+            )
         if re.search(
             r"iphone|\bmac\b|ipad|services|segment|china|europe|americas"
             r"|gross|operating|per share|adjusted",
@@ -262,6 +282,15 @@ class ResearchService:
         years = sorted(set(int(year) for year in re.findall(r"\b(20\d{2})\b", question)))
         margin = "margin" in question
         growth = bool(re.search(r"growth|year.over.year|\byoy\b", question))
+        if margin and growth:
+            return ResearchAnswer(
+                status="unsupported",
+                route="financial",
+                answer=(
+                    "Growth in net profit margin is unsupported. "
+                    "Ask for net profit margin for one fiscal year."
+                ),
+            )
         direction = re.search(r"from\s+(?:fy\s*)?(20\d{2})\s+to\s+(?:fy\s*)?(20\d{2})", question)
         if growth and direction and int(direction[1]) >= int(direction[2]):
             raise EvidenceError("Growth comparison requires the later year after the earlier year.")
@@ -374,7 +403,9 @@ class ResearchService:
             report_date = dates.pop()
         try:
             hits = self.search(
-                SearchRequest(query=request.question, report_date=report_date, limit=3),
+                SearchRequest(
+                    query=request.question, report_date=report_date, as_of=request.as_of, limit=3
+                ),
                 request.backend,
             )
         except (ValueError, RuntimeError, OSError) as exc:
@@ -382,6 +413,8 @@ class ResearchService:
                 "Filing retrieval unavailable; verify the local index/model cache."
             ) from exc
         if request.as_of:
+            # Defensive check for injected/custom search implementations; normal retrieval
+            # applies eligibility before ranking so future hits cannot consume the limit.
             hits = [h for h in hits if date.fromisoformat(h["filing_date"]) <= request.as_of]
         selections = choose_excerpts(request.question, hits)
         llm_status = "not requested"

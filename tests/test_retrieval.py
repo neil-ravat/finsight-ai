@@ -5,7 +5,7 @@ import json
 import numpy as np
 import pytest
 
-from finsight.research import choose_excerpts
+from finsight.research import ResearchRequest, ResearchService, choose_excerpts
 from finsight.retrieval import (
     QUERY_INSTRUCTION,
     SearchRequest,
@@ -93,6 +93,78 @@ def test_keyword_baseline_obeys_filters_and_empty_results(sections):
     )
     assert keyword_search(chunks, SearchRequest(query="supplier manufacturing", section="7")) == []
     assert keyword_search(chunks, SearchRequest(query="unicorn zeppelin")) == []
+
+
+@pytest.fixture
+def dated_index(tmp_path, sections):
+    """Synthetic older/newer filings; future passages deliberately rank first."""
+    older = {
+        **sections[0],
+        "accession": "0000320193-25-000001",
+        "report_date": "2025-09-27",
+        "filing_date": "2025-11-03",
+        "sha256": "synthetic-older",
+        "text": "Supplier tariffs can harm production through changes to international networks.",
+    }
+    newer = [
+        {
+            **sections[0],
+            "sha256": f"synthetic-newer-{i}",
+            "text": f"Future tariffs harm production. Tariffs harm suppliers in region {i}.",
+        }
+        for i in range(3)
+    ]
+
+    class DatedEmbedder(TinyEmbedder):
+        def passage_embed(self, texts):
+            return (
+                np.array([1.0, 0.0]) if "Future" in text else np.array([0.6, 0.8]) for text in texts
+            )
+
+    options = {
+        "index_dir": tmp_path / "index",
+        "qdrant_dir": tmp_path / "qdrant",
+        "embedder": DatedEmbedder(),
+    }
+    build_index([older, *newer], **options)
+    return options, older
+
+
+@pytest.mark.parametrize("backend", ["keyword", "semantic"])
+def test_filing_cutoff_precedes_top_k_and_is_inclusive(dated_index, backend):
+    options, older = dated_index
+    query = {"query": "tariffs harm", "section": "1A", "limit": 1}
+    unrestricted = search_filings(SearchRequest(**query), backend=backend, **options)
+    assert unrestricted[0]["filing_date"] == "2026-11-03"
+    eligible = search_filings(
+        SearchRequest(**query, as_of="2025-11-03"), backend=backend, **options
+    )
+    assert len(eligible) == 1 and eligible[0]["accession"] == older["accession"]
+    assert (
+        search_filings(SearchRequest(**query, as_of="2025-11-02"), backend=backend, **options) == []
+    )
+    assert (
+        search_filings(
+            SearchRequest(**query, as_of="2025-11-03", form="10-Q"), backend=backend, **options
+        )
+        == []
+    )
+
+
+@pytest.mark.parametrize("backend", ["keyword", "semantic"])
+def test_research_passes_cutoff_before_ranking(dated_index, backend):
+    options, older = dated_index
+    service = ResearchService(
+        search=lambda request, chosen: search_filings(request, backend=chosen, **options)
+    )
+    result = service.answer(
+        ResearchRequest(
+            question="Explain how tariffs harm Apple.", as_of="2025-11-03", backend=backend
+        )
+    )
+    assert result.status == "answered"
+    assert result.sources and all(s.accession == older["accession"] for s in result.sources)
+    assert "Future" not in result.answer
 
 
 def test_invalid_filters_and_chunk_settings():

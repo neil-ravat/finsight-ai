@@ -145,3 +145,23 @@ With this local stack running, run `docker compose exec ui python -c "import soc
 Official references: [uv Docker integration](https://docs.astral.sh/uv/guides/integration/docker/), [Compose secrets](https://docs.docker.com/compose/how-tos/use-secrets/), [startup dependencies](https://docs.docker.com/compose/how-tos/startup-order/), [Qdrant security](https://qdrant.tech/documentation/security/).
 
 The JTP-FS-4C candidates and outstanding risk acceptance are documented in [the release security review](aws-security.md). The local test target retains uv/pytest; serving images do not. No cloud clearance is implied by successful local tests.
+
+
+## Review correction: container theme and filing-date eligibility
+
+The Docker context allows only `.streamlit/config.toml` from the Streamlit directory;
+private `secrets*.toml` and local configuration variants remain excluded. The application
+stage copies the existing light-theme configuration into `/app/.streamlit/config.toml`.
+Formula foreground is explicit and uses the existing ink color. Browser verification uses
+the corrected container, not a native process or the older preserved demo.
+
+`as_of` is an inclusive **filing-date** cutoff, separate from the reporting period.
+Keyword search removes ineligible chunks before computing BM25 scores. Semantic search
+passes eligible point IDs as a Qdrant `has_id` condition alongside metadata filters before
+`limit` is applied. This bounded approach works with existing date-only payloads without a
+schema migration or reindex. Its ID list grows with the indexed corpus; large multi-company
+collections would warrant a separately designed indexed date filter. That expansion is not
+implemented here. Tests use synthetic old/new filings; the genuine corpus remains one filing.
+
+References: [Streamlit configuration](https://docs.streamlit.io/develop/api-reference/configuration/config.toml),
+[Qdrant filtering](https://qdrant.tech/documentation/search/filtering/).

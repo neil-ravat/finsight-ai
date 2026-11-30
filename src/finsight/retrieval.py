@@ -7,6 +7,7 @@ import re
 import threading
 import uuid
 from collections import Counter
+from datetime import date
 from functools import lru_cache
 from importlib.metadata import version
 from pathlib import Path
@@ -39,6 +40,7 @@ class SearchRequest(BaseModel):
     section: Literal["1A", "7"] | None = None
     report_date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$")
     accession: str | None = Field(default=None, pattern=r"^[0-9]{10}-[0-9]{2}-[0-9]{6}$")
+    as_of: date | None = None
     limit: int = Field(default=3, ge=1, le=10)
 
 
@@ -130,8 +132,9 @@ def keyword_search(chunks: list[dict], request: SearchRequest) -> list[dict]:
         for chunk in chunks
         if all(
             value is None or chunk[key] == value
-            for key, value in request.model_dump(exclude={"query", "limit"}).items()
+            for key, value in request.model_dump(exclude={"query", "limit", "as_of"}).items()
         )
+        and (request.as_of is None or date.fromisoformat(chunk["filing_date"]) <= request.as_of)
     ]
     if not selected:
         return []
@@ -238,14 +241,25 @@ def search_filings(
         return keyword_search(chunks, request)
     if backend != "semantic":
         raise ValueError("Unknown retrieval backend.")
+    filters = [
+        models.FieldCondition(key=key, match=models.MatchValue(value=value))
+        for key, value in request.model_dump(exclude={"query", "limit", "as_of"}).items()
+        if value is not None
+    ]
+    if request.as_of:
+        # Existing payloads contain ISO dates, not indexed RFC3339 timestamps.
+        # For this bounded corpus, filter eligible point IDs without a schema/reindex change.
+        eligible = [
+            chunk["id"]
+            for chunk in chunks
+            if date.fromisoformat(chunk["filing_date"]) <= request.as_of
+        ]
+        if not eligible:
+            return []
+        filters.append(models.HasIdCondition(has_id=eligible))
     manifest = json.loads((index_dir / "index.json").read_text())
     model = embedder or embedding_model()
     vector = list(next(iter(model.query_embed(QUERY_INSTRUCTION + request.query))))
-    filters = [
-        models.FieldCondition(key=key, match=models.MatchValue(value=value))
-        for key, value in request.model_dump(exclude={"query", "limit"}).items()
-        if value is not None
-    ]
     with _qdrant_lock:
         with open_qdrant(qdrant_dir, client_type=QdrantClient) as client:
             result = client.query_points(
