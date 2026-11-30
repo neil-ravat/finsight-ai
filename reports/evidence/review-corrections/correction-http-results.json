@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-11-30T13:40:42.353815+00:00",
+  "passed": 8,
+  "scope": "Actual corrected container HTTP; genuine existing single-filing cache. Multi-filing correctness is separately tested with synthetic fixtures.",
+  "checks": [
+    {
+      "question": "Apple net profit margin growth from 2025 to 2026",
+      "http_status": 200,
+      "answer": {
+        "status": "unsupported",
+        "route": "financial",
+        "answer": "Growth in net profit margin is unsupported. Ask for net profit margin for one fiscal year.",
+        "sources": [],
+        "facts": [],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "question": "Apple revenue in EUR 2026",
+      "http_status": 200,
+      "answer": {
+        "status": "unsupported",
+        "route": "financial",
+        "answer": "Financial facts are reported in USD only; currency conversion is unsupported.",
+        "sources": [],
+        "facts": [],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "question": "Apple revenue and EPS 2026",
+      "http_status": 200,
+      "answer": {
+        "status": "unsupported",
+        "route": "financial",
+        "answer": "EPS and other per-share metrics are unsupported; no partial answer returned.",
+        "sources": [],
+        "facts": [],
+        "calculation": null,
+        "limitations": [],
+        "llm_status": "not requested"
+      }
+    },
+    {
+      "backend": "keyword",
+      "as_of": "2026-11-02",
+      "http_status": 200,
+      "hits": 0
+    },
+    {
+      "backend": "keyword",
+      "as_of": "2026-11-03",
+      "http_status": 200,
+      "hits": 1
+    },
+    {
+      "backend": "semantic",
+      "as_of": "2026-11-02",
+      "http_status": 200,
+      "hits": 0
+    },
+    {
+      "backend": "semantic",
+      "as_of": "2026-11-03",
+      "http_status": 200,
+      "hits": 1
+    },
+    {
+      "check": "invalid cutoff date rejected",
+      "http_status": 422
+    }
+  ]
+}

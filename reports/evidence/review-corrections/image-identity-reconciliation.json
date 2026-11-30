@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-30T13:40:13.670982+00:00",
+  "images": [
+    {
+      "component": "application",
+      "prior_packaged_scan_summary_image_id": "sha256:1e917135e9e6de630778adb268eace0a0d407e557a0618c34666c38c9a86c8c2",
+      "prior_scan_artifact_id": "sha256:1e917135e9e6de630778adb268eace0a0d407e557a0618c34666c38c9a86c8c2",
+      "prior_scan_metadata_image_id": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+      "prior_locked_index_digest": "sha256:ad2ab6e9c83a12b75681835283f479846c858e784904b2bc00d9e1e3ce437751",
+      "prior_locked_config_digest": "sha256:7aa1eb7a6471e35891e92918c2f7ebe091454890c01f53dcde533fb6130658d6",
+      "correction": "The old package incorrectly labeled ArtifactID as image_id. Deployment identity is reconciled using Metadata.ImageID, OCI index/config digests and running-container checks; ArtifactID is kept separately.",
+      "current_scan_artifact_id": "sha256:ef803a69c79e1ec77e2a4dc7d840b3650b10541cfcb6b01ec5aa8165b0fa8104",
+      "current_scan_metadata_image_id": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+      "current_locked_index_digest": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+      "current_locked_config_digest": "sha256:2f9a518d5bd7916c9f8f7b06c727604456c36e0171debfbd1534accb354e6e7d"
+    },
+    {
+      "component": "qdrant",
+      "prior_packaged_scan_summary_image_id": "sha256:c1046e1a3208d379fed83c3be16291cbc7fc6b658559a8b025e0dc4ca921ec88",
+      "prior_scan_artifact_id": "sha256:c1046e1a3208d379fed83c3be16291cbc7fc6b658559a8b025e0dc4ca921ec88",
+      "prior_scan_metadata_image_id": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "prior_locked_index_digest": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "prior_locked_config_digest": "sha256:704c902db8c55b2a5baa849f2c12e946f604c833381f85072c3c8506e0000541",
+      "correction": "The old package incorrectly labeled ArtifactID as image_id. Deployment identity is reconciled using Metadata.ImageID, OCI index/config digests and running-container checks; ArtifactID is kept separately.",
+      "current_scan_artifact_id": "sha256:c1046e1a3208d379fed83c3be16291cbc7fc6b658559a8b025e0dc4ca921ec88",
+      "current_scan_metadata_image_id": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "current_locked_index_digest": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "current_locked_config_digest": "sha256:704c902db8c55b2a5baa849f2c12e946f604c833381f85072c3c8506e0000541"
+    }
+  ],
+  "prior_zip": "Preserved unchanged as historical evidence; no new ZIP created. This record supersedes its ambiguous image_id labels."
+}

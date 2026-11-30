@@ -1,0 +1,24 @@
+import json
+from datetime import UTC, datetime
+from pathlib import Path
+import httpx
+
+checks=[]
+with httpx.Client(base_url='http://127.0.0.1:8000',timeout=60) as client:
+    for question in ['Apple net profit margin growth from 2025 to 2026','Apple revenue in EUR 2026','Apple revenue and EPS 2026']:
+        response=client.post('/ask',json={'question':question});body=response.json()
+        assert response.status_code==200 and body['status']=='unsupported'
+        assert not body['facts'] and not body['sources'] and body['calculation'] is None
+        checks.append({'question':question,'http_status':response.status_code,'answer':body})
+    for backend in ['keyword','semantic']:
+        for cutoff,expected in [('2026-11-02',False),('2026-11-03',True)]:
+            response=client.post('/search',json={'query':'tariffs','backend':backend,'as_of':cutoff,'limit':1})
+            assert response.status_code==200 and bool(response.json())==expected
+            assert all(hit['filing_date']<=cutoff for hit in response.json())
+            checks.append({'backend':backend,'as_of':cutoff,'http_status':200,'hits':len(response.json())})
+    invalid=client.post('/search',json={'query':'tariffs','as_of':'2026-02-31'})
+    assert invalid.status_code==422
+    checks.append({'check':'invalid cutoff date rejected','http_status':422})
+result={'checked_at':datetime.now(UTC).isoformat(),'passed':len(checks),'scope':'Actual corrected container HTTP; genuine existing single-filing cache. Multi-filing correctness is separately tested with synthetic fixtures.','checks':checks}
+Path('/tmp/correction-http.json').write_text(json.dumps(result,indent=2)+'\n')
+print(json.dumps(result,indent=2))

@@ -1,0 +1,8 @@
+{
+  "testcases": 193,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "test_image": "sha256:50c591649e69062e7c4623214786cb9ada469a9e2c932cd8334dde27191db0bc",
+  "source": "Actual Linux ARM64 pytest output; synthetic unit/in-process regression, not live provider tests."
+}

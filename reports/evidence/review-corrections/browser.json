@@ -1,0 +1,158 @@
+{
+  "checked_at": "2026-11-30T13:43:49.156Z",
+  "url": "http://127.0.0.1:8514/",
+  "image_reference": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+  "method": "Actual corrected container, Codex-operated CUA browser; no theme override or DOM modification.",
+  "desktop_state": "Browser tab: 3, Title: \"FinSight AI | Apple research\", URL: \"http://127.0.0.1:8514/\".\n0 AXWebArea FinSight AI | Apple research, URL: 127.0.0.1:8514/\n\t1 container\n\t\t2 container\n\t\t\t3 link Description: Skip to main content, Value: 127.0.0.1:8514/#stMain\n\t\t\t5 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand\n\t\t\t4 container stMain\n\t\t\t\t6 container\n\t\t\t\t\t7 text F FinSight AI Local research workspace\n\t\t\t\t8 container\n\t\t\t\t\t9 heading Apple Inc., Value: 1, ID: apple-inc\n\t\t\t\t\t\t10 text Apple Inc.\n\t\t\t\t\t\t11 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#apple-inc\n\t\t\t\t\t12 text AAPL SEC filings & Company Facts Indexed 10-K Period ended 26 Sep 2026 Filed 03 Nov 2026\n\t\t\t\t13 tab group react-aria9456372672-:r3:\n\t\t\t\t\t14 tab (selected, settable, boolean) Research, ID: react-aria9456372672-:r3:-tab-0, Value: 1\nResearch\n\t\t\t\t\t15 tab (selectable, settable, boolean) Data coverage, ID: react-aria9456372672-:r3:-tab-1, Value: 0\nData coverage\n\t\t\t\t16 container Description: Research, ID: react-aria9456372672-:r3:-tabpanel-0\n\t\t\t\t\t17 heading Research Apple, Value: 3, ID: research-apple\n\t\t\t\t\t\t18 text Research Apple\n\t\t\t\t\t\t19 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#research-apple\n\t\t\t\t\t20 text Ask about financial results or evidence in the indexed filing.\n\t\t\t\t\t21 container\n\t\t\t\t\t\t22 combo box (collapsed, settable) Description: Example question, ID: react-aria9456372672-:rj:, Secondary Actions: Expand\n\t\t\t\t\t\t23 pop up button (collapsed) Description: Open, ID: react-aria9456372672-:rf:, Secondary Actions: Expand\n\t\t\t\t\t24 container\n\t\t\t\t\t\t25 text entry area (settable) Description: Research question, Value: Apple revenue growth from 2025 to 2026, ID: :r20:\n\t\t\t\t\t26 container\n\t\t\t\t\t\t27 combo box (collapsed, settable) Description: Filing search, Value: Keyword, ID: react-aria9456372672-:r14:, Secondary Actions: Expand\n\t\t\t\t\t\t28 pop up button (collapsed) Description: Open, ID: react-aria9456372672-:r10:, Secondary Actions: Expand\n\t\t\t\t\t29 button (collapsed) Research options, Secondary Actions: Expand\n\t\t\t\t\t\t30 text Research options\n\t\t\t\t\t31 button Research\n\t\t\t\t\t\t32 text Research\n\t\t\t\t\t39 container\n\t\t\t\t\t\t40 text Result for  Apple revenue growth from 2025 to 2026\n\t\t\t\t\t41 text Keyword filing search · All available filing dates\n\t\t\t\t\t42 heading Calculated result, Value: 3, ID: calculated-result\n\t\t\t\t\t\t43 text Calculated result\n\t\t\t\t\t\t44 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#calculated-result\n\t\t\t\t\t45 container\n\t\t\t\t\t\t46 text Apple revenue growth from FY2025 to FY2026 15.06%\n\t\t\t\t\t47 container Reported financial facts\n\t\t\t\t\t\t48 table Reported financial facts\n\t\t\t\t\t\t\t49 text Reported financial facts\n\t\t\t\t\t\t\t50 row\n\t\t\t\t\t\t\t\t51 cell\n\t\t\t\t\t\t\t\t\t52 text Metric\n\t\t\t\t\t\t\t\t53 cell\n\t\t\t\t\t\t\t\t\t54 text Reporting period\n\t\t\t\t\t\t\t\t55 cell\n\t\t\t\t\t\t\t\t\t56 text Value (USD)\n\t\t\t\t\t\t\t\t57 cell\n\t\t\t\t\t\t\t\t\t58 text Source\n\t\t\t\t\t\t\t59 row\n\t\t\t\t\t\t\t\t60 cell\n\t\t\t\t\t\t\t\t\t61 text Revenue\n\t\t\t\t\t\t\t\t62 cell\n\t\t\t\t\t\t\t\t\t63 text 28 Sep 2025 – 26 Sep 2026\n\t\t\t\t\t\t\t\t64 cell\n\t\t\t\t\t\t\t\t\t65 text 478,834,000,000\n\t\t\t\t\t\t\t\t66 cell\n\t\t\t\t\t\t\t\t\t67 link Description: Source 1, Value: 127.0.0.1:8514/#source-1\n\t\t\t\t\t\t\t68 row\n\t\t\t\t\t\t\t\t69 cell\n\t\t\t\t\t\t\t\t\t70 text Revenue\n\t\t\t\t\t\t\t\t71 cell\n\t\t\t\t\t\t\t\t\t72 text 29 Sep 2024 – 27 Sep 2025\n\t\t\t\t\t\t\t\t73 cell\n\t\t\t\t\t\t\t\t\t74 text 416,161,000,000\n\t\t\t\t\t\t\t\t75 cell\n\t\t\t\t\t\t\t\t\t76 link Description: Source 2, Value: 127.0.0.1:8514/#source-2\n\t\t\t\t\t77 text Exact reported USD amounts; no display scaling. Periods identify each observation.\n\t\t\t\t\t78 text Calculation\n\t\t\t\t\t79 container\n\t\t\t\t\t\t80 text (478,834,000,000 - 416,161,000,000) / 416,161,000,000 × 100\n\t\t\t\t\t81 text Calculated by the research service. The summary is rounded; JSON retains the full Decimal result and operands.\n\t\t\t\t\t82 text deterministic calculation; no LLM used\n\t\t\t\t\t83 heading Evidence & sources, Value: 3, ID: evidence-and-sources\n\t\t\t\t\t\t84 text Evidence & sources\n\t\t\t\t\t\t85 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#evidence-and-sources\n\t\t\t\t\t86 text Citation numbers connect each fact or excerpt to its SEC record.\n\t\t\t\t\t87 container source-1\n\t\t\t\t\t\t88 link Description: [1] 10-K · Revenue, Value: sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html\n\t\t\t\t\t\t89 text 28 Sep 2025 – 26 Sep 2026 · Filed 03 Nov 2026\n\t\t\t\t\t\t90 text Accession 0000320193-26-000026\n\t\t\t\t\t91 container source-2\n\t\t\t\t\t\t92 link Description: [2] 10-K · Revenue, Value: sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html\n\t\t\t\t\t\t93 text 29 Sep 2024 – 27 Sep 2025 · Filed 03 Nov 2026\n\t\t\t\t\t\t94 text Accession 0000320193-26-000026\n\t\t\t\t\t95 button (collapsed) Inspect source records, Secondary Actions: Expand\n\t\t\t\t\t\t96 text Inspect source records\n\t\t\t\t\t97 button Export answer & evidence (JSON)\n\t\t\t\t\t\t98 text Export answer & evidence (JSON)\n\t\t\t\t38 text Apple only. Historical SEC evidence. Live market quotes and forecasts are unavailable.\n\nThe focused UI element is 31 button Research",
+  "screenshots": [
+    "desktop-top.jpg",
+    "desktop-evidence.jpg",
+    "mobile-390.jpg",
+    "mobile-320.jpg",
+    "unsupported-currency.jpg"
+  ],
+  "viewports": [
+    {
+      "elements": [
+        {
+          "background": "rgb(244, 246, 247)",
+          "clientWidth": 732,
+          "color": "rgb(32, 41, 46)",
+          "opacity": "1",
+          "rect": {
+            "left": 40,
+            "right": 771.6328125
+          },
+          "scrollWidth": 732,
+          "selector": ".fs-formula"
+        },
+        {
+          "background": "rgba(0, 0, 0, 0)",
+          "clientWidth": 404,
+          "color": "rgb(88, 102, 110)",
+          "opacity": "1",
+          "rect": {
+            "left": 835.6328125,
+            "right": 1240
+          },
+          "scrollWidth": 404,
+          "selector": ".fs-source p"
+        },
+        {
+          "background": "rgba(0, 0, 0, 0)",
+          "clientWidth": 592,
+          "color": "rgb(88, 102, 110)",
+          "opacity": "1",
+          "rect": {
+            "left": 40,
+            "right": 632
+          },
+          "scrollWidth": 592,
+          "selector": "[data-testid=\"stCaptionContainer\"]"
+        },
+        {
+          "background": "rgb(255, 255, 255)",
+          "clientWidth": 1280,
+          "color": "rgb(32, 41, 46)",
+          "opacity": "1",
+          "rect": {
+            "left": 0,
+            "right": 1280
+          },
+          "scrollWidth": 1280,
+          "selector": ".stApp"
+        }
+      ],
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "formula": {
+        "background": "rgb(244, 246, 247)",
+        "clientWidth": 358,
+        "color": "rgb(32, 41, 46)",
+        "scrollWidth": 358,
+        "terms": [
+          {
+            "left": 28,
+            "right": 126.2109375,
+            "top": 780.203125
+          },
+          {
+            "left": 129.015625,
+            "right": 234.3828125,
+            "top": 780.203125
+          },
+          {
+            "left": 28,
+            "right": 129.6796875,
+            "top": 809.6015625
+          },
+          {
+            "left": 132.484375,
+            "right": 163.125,
+            "top": 809.6015625
+          }
+        ]
+      },
+      "viewport": {
+        "height": 844,
+        "width": 390
+      }
+    },
+    {
+      "formula": {
+        "background": "rgb(244, 246, 247)",
+        "clientWidth": 288,
+        "color": "rgb(32, 41, 46)",
+        "scrollWidth": 288,
+        "terms": [
+          {
+            "left": 28,
+            "right": 126.2109375,
+            "top": 476.515625
+          },
+          {
+            "left": 129.015625,
+            "right": 234.3828125,
+            "top": 476.515625
+          },
+          {
+            "left": 28,
+            "right": 129.6796875,
+            "top": 505.9140625
+          },
+          {
+            "left": 132.484375,
+            "right": 163.125,
+            "top": 505.9140625
+          }
+        ]
+      },
+      "viewport": {
+        "height": 900,
+        "width": 320
+      }
+    }
+  ],
+  "mobile_320_state": "Browser tab: 3, Title: \"FinSight AI | Apple research\", URL: \"http://127.0.0.1:8514/\".\n0 AXWebArea FinSight AI | Apple research, URL: 127.0.0.1:8514/\n\t1 container\n\t\t2 container\n\t\t\t3 link Description: Skip to main content, Value: 127.0.0.1:8514/#stMain\n\t\t\t5 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand\n\t\t\t4 container stMain\n\t\t\t\t6 container\n\t\t\t\t\t7 text F FinSight AI Local research workspace\n\t\t\t\t8 container\n\t\t\t\t\t9 heading Apple Inc., Value: 1, ID: apple-inc\n\t\t\t\t\t\t10 text Apple Inc.\n\t\t\t\t\t\t11 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#apple-inc\n\t\t\t\t\t12 text AAPL SEC filings & Company Facts Indexed 10-K Period ended 26 Sep 2026 Filed 03 Nov 2026\n\t\t\t\t13 tab group react-aria9456372672-:r3:\n\t\t\t\t\t14 tab (selected, settable, boolean) Research, ID: react-aria9456372672-:r3:-tab-0, Value: 1\nResearch\n\t\t\t\t\t15 tab (selectable, settable, boolean) Data coverage, ID: react-aria9456372672-:r3:-tab-1, Value: 0\nData coverage\n\t\t\t\t16 container Description: Research, ID: react-aria9456372672-:r3:-tabpanel-0\n\t\t\t\t\t17 heading Research Apple, Value: 3, ID: research-apple\n\t\t\t\t\t\t18 text Research Apple\n\t\t\t\t\t\t19 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#research-apple\n\t\t\t\t\t20 text Ask about financial results or evidence in the indexed filing.\n\t\t\t\t\t21 container\n\t\t\t\t\t\t22 combo box (collapsed, settable) Description: Example question, ID: react-aria9456372672-:rj:, Secondary Actions: Expand\n\t\t\t\t\t\t23 pop up button (collapsed) Description: Open, ID: react-aria9456372672-:rf:, Secondary Actions: Expand\n\t\t\t\t\t24 container\n\t\t\t\t\t\t25 text entry area (settable) Description: Research question, Value: Apple revenue growth from 2025 to 2026, ID: :r20:\n\t\t\t\t\t26 container\n\t\t\t\t\t\t27 combo box (collapsed, settable) Description: Filing search, Value: Keyword, ID: react-aria9456372672-:r14:, Secondary Actions: Expand\n\t\t\t\t\t\t28 pop up button (collapsed) Description: Open, ID: react-aria9456372672-:r10:, Secondary Actions: Expand\n\t\t\t\t\t29 button (collapsed) Research options, Secondary Actions: Expand\n\t\t\t\t\t\t30 text Research options\n\t\t\t\t\t31 button Research\n\t\t\t\t\t\t32 text Research\n\t\t\t\t\t39 container\n\t\t\t\t\t\t40 text Result for  Apple revenue growth from 2025 to 2026\n\t\t\t\t\t41 text Keyword filing search · All available filing dates\n\t\t\t\t\t42 heading Calculated result, Value: 3, ID: calculated-result\n\t\t\t\t\t\t43 text Calculated result\n\t\t\t\t\t\t44 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#calculated-result\n\t\t\t\t\t45 container\n\t\t\t\t\t\t46 text Apple revenue growth from FY2025 to FY2026 15.06%\n\t\t\t\t\t47 container Reported financial facts\n\t\t\t\t\t\t48 table Reported financial facts\n\t\t\t\t\t\t\t49 text Reported financial facts\n\t\t\t\t\t\t\t50 row\n\t\t\t\t\t\t\t\t51 cell\n\t\t\t\t\t\t\t\t\t52 text Metric Reporting period\n\t\t\t\t\t\t\t\t55 cell\n\t\t\t\t\t\t\t\t\t56 text Value (USD)\n\t\t\t\t\t\t\t\t57 cell\n\t\t\t\t\t\t\t\t\t58 text Source\n\t\t\t\t\t\t\t59 row\n\t\t\t\t\t\t\t\t60 cell\n\t\t\t\t\t\t\t\t\t61 text Revenue 28 Sep 2025 – 26 Sep 2026\n\t\t\t\t\t\t\t\t64 cell\n\t\t\t\t\t\t\t\t\t65 text 478,834,000,000\n\t\t\t\t\t\t\t\t66 cell\n\t\t\t\t\t\t\t\t\t67 link Description: Source 1, Value: 127.0.0.1:8514/#source-1\n\t\t\t\t\t\t\t68 row\n\t\t\t\t\t\t\t\t69 cell\n\t\t\t\t\t\t\t\t\t70 text Revenue 29 Sep 2024 – 27 Sep 2025\n\t\t\t\t\t\t\t\t73 cell\n\t\t\t\t\t\t\t\t\t74 text 416,161,000,000\n\t\t\t\t\t\t\t\t75 cell\n\t\t\t\t\t\t\t\t\t76 link Description: Source 2, Value: 127.0.0.1:8514/#source-2\n\t\t\t\t\t77 text Exact reported USD amounts; no display scaling. Periods identify each observation.\n\t\t\t\t\t78 text Calculation\n\t\t\t\t\t79 container\n\t\t\t\t\t\t80 text (478,834,000,000 - 416,161,000,000)\n\t\t\t\t\t\t97 text / 416,161,000,000 × 100\n\t\t\t\t\t81 text Calculated by the research service. The summary is rounded; JSON retains the full Decimal result and operands.\n\t\t\t\t\t82 text deterministic calculation; no LLM used\n\t\t\t\t\t83 heading Evidence & sources, Value: 3, ID: evidence-and-sources\n\t\t\t\t\t\t84 text Evidence & sources\n\t\t\t\t\t\t85 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#evidence-and-sources\n\t\t\t\t\t86 text Citation numbers connect each fact or excerpt to its SEC record.\n\t\t\t\t\t87 container source-1\n\t\t\t\t\t\t88 link Description: [1] 10-K · Revenue, Value: sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html\n\t\t\t\t\t\t89 text 28 Sep 2025 – 26 Sep 2026 · Filed 03 Nov 2026\n\t\t\t\t\t\t90 text Accession 0000320193-26-000026\n\t\t\t\t\t91 container source-2\n\t\t\t\t\t\t92 link Description: [2] 10-K · Revenue, Value: sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html\n\t\t\t\t\t\t93 text 29 Sep 2024 – 27 Sep 2025 · Filed 03 Nov 2026\n\t\t\t\t\t\t94 text Accession 0000320193-26-000026\n\t\t\t\t\t95 button (collapsed) Inspect source records, Secondary Actions: Expand\n\t\t\t\t\t\t96 text Inspect source records\n\t\t\t\t\t98 button Export answer & evidence (JSON)\n\t\t\t\t\t\t99 text Export answer & evidence (JSON)\n\t\t\t\t38 text Apple only. Historical SEC evidence. Live market quotes and forecasts are unavailable.\n\nThe focused UI element is 31 button Research",
+  "sampled_contrast": {
+    "formula": 13.661096406412684,
+    "muted_text_on_workspace": 5.931118221136268,
+    "method": "Relative sRGB luminance ratio calculated from DOM-computed colors; not a full accessibility audit."
+  },
+  "checks": {
+    "light_theme_without_override": true,
+    "readable_formula_and_muted_text": true,
+    "result_15_06": true,
+    "formatted_operands": true,
+    "sec_links_and_accession_visible": true,
+    "mobile_formula_wraps_at_390_and_320": true,
+    "formula_has_no_horizontal_overflow": true,
+    "unsupported_currency_clears_previous_calculation": true
+  },
+  "unsupported_currency_state": "Browser tab: 3, Title: \"FinSight AI | Apple research\", URL: \"http://127.0.0.1:8514/\".\n0 AXWebArea FinSight AI | Apple research, URL: 127.0.0.1:8514/\n\t1 container\n\t\t2 container\n\t\t\t3 link Description: Skip to main content, Value: 127.0.0.1:8514/#stMain\n\t\t\t5 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand\n\t\t\t4 container stMain\n\t\t\t\t6 container\n\t\t\t\t\t7 text F FinSight AI Local research workspace\n\t\t\t\t8 container\n\t\t\t\t\t9 heading Apple Inc., Value: 1, ID: apple-inc\n\t\t\t\t\t\t10 text Apple Inc.\n\t\t\t\t\t\t11 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#apple-inc\n\t\t\t\t\t12 text AAPL SEC filings & Company Facts Indexed 10-K Period ended 26 Sep 2026 Filed 03 Nov 2026\n\t\t\t\t13 tab group react-aria9456372672-:r3:\n\t\t\t\t\t14 tab (selected, settable, boolean) Research, ID: react-aria9456372672-:r3:-tab-0, Value: 1\nResearch\n\t\t\t\t\t15 tab (selectable, settable, boolean) Data coverage, ID: react-aria9456372672-:r3:-tab-1, Value: 0\nData coverage\n\t\t\t\t16 container Description: Research, ID: react-aria9456372672-:r3:-tabpanel-0\n\t\t\t\t\t17 heading Research Apple, Value: 3, ID: research-apple\n\t\t\t\t\t\t18 text Research Apple\n\t\t\t\t\t\t19 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#research-apple\n\t\t\t\t\t20 text Ask about financial results or evidence in the indexed filing.\n\t\t\t\t\t21 container\n\t\t\t\t\t\t22 combo box (collapsed, settable) Description: Example question, ID: react-aria9456372672-:rj:, Secondary Actions: Expand\n\t\t\t\t\t\t23 pop up button (collapsed) Description: Open, ID: react-aria9456372672-:rf:, Secondary Actions: Expand\n\t\t\t\t\t24 container\n\t\t\t\t\t\t25 text entry area (settable) Description: Research question, Value: Apple revenue in EUR 2026, ID: :r20:\n\t\t\t\t\t26 container\n\t\t\t\t\t\t27 combo box (collapsed, settable) Description: Filing search, Value: Keyword, ID: react-aria9456372672-:r14:, Secondary Actions: Expand\n\t\t\t\t\t\t28 pop up button (collapsed) Description: Open, ID: react-aria9456372672-:r10:, Secondary Actions: Expand\n\t\t\t\t\t29 button (collapsed) Research options, Secondary Actions: Expand\n\t\t\t\t\t\t30 text Research options\n\t\t\t\t\t31 button Research\n\t\t\t\t\t\t32 text Research\n\t\t\t\t\t39 container\n\t\t\t\t\t\t40 text Result for  Apple revenue in EUR 2026\n\t\t\t\t\t41 text Keyword filing search · All available filing dates\n\t\t\t\t\t42 heading Outside current coverage, Value: 3, ID: outside-current-coverage\n\t\t\t\t\t\t43 text Outside current coverage\n\t\t\t\t\t\t44 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#outside-current-coverage\n\t\t\t\t\t105 text Financial facts are reported in USD only; currency conversion is unsupported.\n\t\t\t\t\t106 text Deterministic research; AI selection not requested.\n\t\t\t\t\t83 heading Evidence & sources, Value: 3, ID: evidence-and-sources\n\t\t\t\t\t\t84 text Evidence & sources\n\t\t\t\t\t\t85 link (opacity: 0) Description: Link to heading, Value: 127.0.0.1:8514/#evidence-and-sources\n\t\t\t\t\t86 text Citation numbers connect each fact or excerpt to its SEC record.\n\t\t\t\t\t107 text No supporting sources were returned for this request.\n\t\t\t\t\t103 button Export answer & evidence (JSON)\n\t\t\t\t\t\t104 text Export answer & evidence (JSON)\n\t\t\t\t38 text Apple only. Historical SEC evidence. Live market quotes and forecasts are unavailable.\n\nThe focused UI element is 31 button Research",
+  "privacy_visual_review": "All five application-only captures inspected; no private contact details, credentials, workstation paths or browser chrome visible."
+}

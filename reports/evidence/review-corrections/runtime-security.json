@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-11-30T13:42:55.357307+00:00",
+  "services": {
+    "api": {
+      "image_reference": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+      "runtime_image_id": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+      "nonroot": true,
+      "read_only": true,
+      "all_capabilities_dropped": true,
+      "no_new_privileges": true,
+      "healthy": true,
+      "host_ports": {},
+      "source_files_matching_working_tree": 37
+    },
+    "ui": {
+      "image_reference": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+      "runtime_image_id": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+      "nonroot": true,
+      "read_only": true,
+      "all_capabilities_dropped": true,
+      "no_new_privileges": true,
+      "healthy": true,
+      "host_ports": {
+        "8501/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8514"
+          }
+        ]
+      },
+      "source_files_matching_working_tree": 37
+    },
+    "qdrant": {
+      "image_reference": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "runtime_image_id": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4",
+      "nonroot": true,
+      "read_only": true,
+      "all_capabilities_dropped": true,
+      "no_new_privileges": true,
+      "healthy": true,
+      "host_ports": {}
+    }
+  },
+  "known_private_values_in_runtime_logs": 0,
+  "source_sha256": {
+    ".streamlit/config.toml": "ed5987608636374d215031b8e13ae27c20181f116fda6f6d8c475b399635a33a",
+    "assets/research.css": "1962db4486150cecc7d1735cc840b626610d799cb2ccd94dc09a4702305411b2",
+    "evaluation/financial_questions.json": "081d326df5e27b8805b3e71c9b5e31f67d35103ff52e121a2083327fd7486f78",
+    "evaluation/retrieval_questions.json": "9b191be0e36c33de767f429dbc90c3038f41fc31a9c4159debdca23ba36e2f75",
+    "reports/evidence/m04-retrieval.json": "9c94dc1afacb054e0a9cd9d890654db21dd953463abbfa17360f112eb276fde6",
+    "scripts/audit_cache.py": "07549fd8851f4eed3fec4b0953e8b23f920ed32a53fd0ba3a4f15a145e4d8788",
+    "scripts/audit_sec_sources.py": "d52a7a0d422a6f4bee7e71236899a11d464dff001d2cea6b595ed90a80da869c",
+    "scripts/audit_security.py": "92d891a6032b2b75ecc3022695b3f5d2931a03cb61c4339178f9b095f36e41f1",
+    "scripts/container_secrets.py": "d247174704caf671beceafba560d663a49fad579f3f7add0f2040a991587fc33",
+    "scripts/diagnose_retrieval.py": "bc4f5b5ad9534cfaa9734ba4b40efb424c1ae030ac6f462c2fa15073820ba918",
+    "scripts/smoke_demo.py": "27025604fd646892ff6f530d6674524e8860f0f3b7d59373723b79a7c0303de8",
+    "src/finsight/__init__.py": "d1d0e360f5ba1f29495fd3ab26d7b8161bce4c11b6abbbc202e6ab209bf39507",
+    "src/finsight/api.py": "305c64a963ba04069b9fb460e9ef1bd4a3de9aa431b0d9a37c401a5333a2a1b0",
+    "src/finsight/backup.py": "a7398560ee8fedf5c72317824226395ce4f5235d9ea857bb56d5cd392afbf9c7",
+    "src/finsight/cli.py": "996dfae9794848cf9b26e965788fa06a2e5038216b88d063aceb06c8a61b80e2",
+    "src/finsight/config.py": "62ca69eee68cbc3d914b515b4be2a023557b790eb9d29cf989cce32287a81ee2",
+    "src/finsight/documents.py": "ba4d799985221acbd1eb30be2233eff19bfd2981f5db926d23078c94b05194f7",
+    "src/finsight/evaluate.py": "77bb65a5a24ea7c00e68c3fc2bb1686eca260ba3e2a3e249049d3a637a0a945b",
+    "src/finsight/evaluate_mvp.py": "44346ea2587c91de839e6c50f5807bb0e4444fce3682d677f5e2558cbd6e9732",
+    "src/finsight/evidence_audit.py": "059f4ef4c566e7fadf124d4059381a9c6797d72b7a271cf8dc0c570198a6dc78",
+    "src/finsight/facts.py": "2d8e723dbed9fe9820541a8912529e736f95c3b001c782677a0485f60db2bd82",
+    "src/finsight/facts_cli.py": "f38a2b71edb8ec6e758f9c7cdb8a3b238422d5339bb0cfd1f524c7dea827aa68",
+    "src/finsight/lifecycle.py": "f915a13f187e531bebf21dd77b80948d267f1736cb7861b162adc0d5796ed3b6",
+    "src/finsight/llamaparse.py": "690612e49fd540b4c1e41ab2159655a91e6d371c8107ddd148713e53e8078dfa",
+    "src/finsight/models.py": "c7632ab588842c0e15f068caf31e3accc1516d1bcacb785439a6f9b6f9665aa8",
+    "src/finsight/prepare.py": "34fb1710a06fdbed71f7fefee34b43561253b242ec1e7c1b663188d6eb359a36",
+    "src/finsight/ragas_eval.py": "1291438eeac5c8b30eb22a5368d9786c76c4c6b2345fd1dc2da3e7862299f7bb",
+    "src/finsight/readiness.py": "211bf2c5f9f2909b6446cd4ecc5449566de3ff977c07a4a32b8b8a81217ef9d8",
+    "src/finsight/research.py": "123641a97b8eda49b981bd2a70b2e4181202a5c87cc40fe8db2e57288f48fe86",
+    "src/finsight/responses.py": "0f45d73ae2bc912176ac1090f84817b745430836d604957aa8421994df425fde",
+    "src/finsight/retrieval.py": "6bae0be9006c28efe6dffc0c66b6cb6a2e5e490ab3f40fdbc23b6dea7b83c9cf",
+    "src/finsight/sec.py": "107e7ba91849d798944a51c58439c24693961420443332831408f0b5b5967eff",
+    "src/finsight/serve.py": "78f012fc572145eefae399dc4cb1449f4b419f451d622a32f8407659604f7374",
+    "src/finsight/text_spans.py": "4adc70c48d89077d13ea9e81f3f6090c9bdfd8a7c57ca8a8ac7ee1e6696318f6",
+    "src/finsight/ui.py": "b3b52cee0919dd70d344b96565cd8452dd0e6b8944fe08b738a209571cfe5b95",
+    "src/finsight/vector_store.py": "1d18b87dc085e6a1ca49314e66d73bf4e01f5a5106071f6a4305e1e46b027f68",
+    "streamlit_app.py": "b8822cb7f63a686835ffc9db68e7625150bdf46426198f0c94d2b3c6e18662c3"
+  }
+}

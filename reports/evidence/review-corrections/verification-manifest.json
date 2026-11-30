@@ -1,0 +1,35 @@
+{
+  "implementation_commit": "4be1413d38f822bacac338c57709ba33e7362e68",
+  "previous_local_candidate": "e78647e41c71f7315db0287c5b567544fe9e38a6",
+  "branch": "codex/independent-review-corrections",
+  "origin_main_at_check": "0fc80a566319c208dedac8d7ffd405c880e31ff3",
+  "runtime_source_files_match_implementation": 37,
+  "scan_metadata_matches_release_lock": true,
+  "native_pytest": {
+    "passed": 193,
+    "warnings": 1,
+    "seconds": 3.49
+  },
+  "arm64_pytest": {
+    "passed": 193,
+    "warnings": 1,
+    "seconds": 5.93
+  },
+  "http_checks": {
+    "existing": 18,
+    "corrections": 8
+  },
+  "cache_checks": 10,
+  "numerical_cases": 7,
+  "citation_integrity_checks": 27,
+  "final_runtime_images": {
+    "application": "sha256:cffaeaf6eaa188920953cd5ab90806ddd71d8285896caf18dcd0cb748a66e82e",
+    "qdrant": "sha256:f10c11bbc1f74a2c6b4a7ccd09a62a6975899bd6761a6a998983abd5ef1096d4"
+  },
+  "security_approval_inherited": false,
+  "risk_accepted": false,
+  "aws_provisioned": false,
+  "external_push_performed": false,
+  "new_zip_created": false,
+  "evidence_checkpoint": "The subsequent evidence-only commit contains this manifest; its exact hash is delivered in the final handoff message."
+}
